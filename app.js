@@ -767,7 +767,11 @@
     document.querySelectorAll('.print-value-source').forEach((field) => field.classList.remove('print-value-source'));
   });
 
-  window.addEventListener('hashchange', render);
+  window.addEventListener('hashchange', () => {
+    const quizNotices = ['Teste aprovado e progresso atualizado neste navegador.', 'Resposta registrada. Revise e tente novamente.'];
+    if (quizNotices.includes(saveStatus.textContent)) saveStatus.textContent = 'Seu progresso fica salvo neste navegador.';
+    render();
+  });
   fetch('./data/cursos.json')
     .then((response) => { if (!response.ok) throw new Error('Não foi possível carregar o manifesto dos cursos.'); return response.json(); })
     .then(async (manifest) => {
