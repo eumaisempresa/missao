@@ -1,0 +1,22 @@
+{
+  "number": 3,
+  "title": "Checagem e contexto: o que a evidência realmente permite dizer",
+  "outcome": "Checar afirmações, rastrear números e contextualizar recortes, distinguindo fato, inferência, opinião e incerteza antes da publicação.",
+  "lesson": "Checar não é apenas procurar uma segunda página que repita a primeira. É decompor a frase em afirmações menores e perguntar que tipo de evidência poderia sustentá-las. “A iniciativa cresceu 40%” exige saber 40% de quê, em qual período, segundo qual base e com que comparação. “Causou melhoria” exige um desenho de investigação muito mais forte do que uma associação temporal. Separe fato documentado, interpretação, hipótese, opinião e ausência de informação. Essa separação muda o verbo: “o relatório registra”, “os dados sugerem”, “não foi possível determinar”.\n\n\n\nUse uma ficha de checagem com afirmação, fonte original, trecho ou dado, data, unidade de análise, denominador, recorte e conclusão autorizada. Tente encontrar o documento primário, leia além do título e procure notas metodológicas, definições e limitações. Em imagens e gráficos, confira legenda, escala, edição e data. Em depoimentos, preserve que se trata de experiência relatada, não de medida universal. Contexto inclui o que foi omitido: população não observada, comparação indisponível, mudança de definição ou condição que não se repete.\n\n\n\nA checagem também é ética porque um erro bem formatado pode circular por anos e afetar reputações, decisões e memória institucional. Se duas fontes divergem, não esconda a divergência para parecer seguro; explique o motivo possível e reduza o alcance da frase. Se a correção ocorrer depois da publicação, registre o que foi alterado e por quê, conforme a prática institucional aplicável. Não transforme este método em investigação sobre pessoas privadas nem publique dados identificáveis para “provar” um ponto. A aplicação consiste em desmontar uma frase tentadora, localizar a fonte primária e reescrever a conclusão com a força proporcional à evidência.",
+  "activity": "Em 30 minutos, selecione uma afirmação numérica ou causal de um conteúdo público. Quebre-a em subafirmações, localize a fonte original, confira período, unidade, denominador, método e limitações, e reescreva a frase em uma versão comprovada e outra explicitamente incerta. Produto observável: ficha de checagem com trilha de evidências e decisão de publicar, ajustar ou retirar.",
+  "book_prompt": "No registro 3 do seu Book, escolha uma afirmação relevante, decomponha-a e registre fonte original, trecho ou dado, data, unidade, denominador, recorte, limitações e conclusão permitida. Documente uma divergência ou lacuna, decida se reduzirá, corrigirá ou retirará a frase e indique o próximo passo e o critério que faria você revisá-la.",
+  "quiz": {
+    "question": "Qual reescrita respeita melhor a diferença entre associação e causalidade?",
+    "options": [
+      "O resultado prova que a metodologia funciona para qualquer grupo e contexto.",
+      "A ação elevou o indicador, pois a melhora apareceu logo depois da implementação.",
+      "Após a ação, o indicador subiu; os dados disponíveis não isolam a causa da mudança.",
+      "Como não há números contrários, é seguro afirmar que a ação foi decisiva."
+    ],
+    "answer_index": 2,
+    "explanation": "A frase registra a sequência observada e declara que os dados não permitem atribuir causa isolada. As demais transformam proximidade temporal ou ausência de dado contrário em prova causal e generalização ampla."
+  },
+  "references": [],
+  "course_id": "curso-05",
+  "course_title": "Repertório, Curadoria e Ética do Conteúdo"
+}

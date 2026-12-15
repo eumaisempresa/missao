@@ -1,0 +1,33 @@
+{
+  "number": 5,
+  "title": "Sinais e evidências da transformação",
+  "outcome": "Quadro de sinais quantitativos e qualitativos, fontes, limitações e cuidados de privacidade, sem confundir correlação com causalidade.",
+  "lesson": "Evidência de impacto não é sinônimo de número alto. Um sinal é uma observação que ajuda a saber se uma hipótese está se confirmando, enfraquecendo ou permanecendo inconclusiva. Evidência pode ser quantitativa, como presença, tempo de espera ou conclusão de uma etapa; qualitativa, como relatos e mudanças descritas; documental, como decisões registradas; ou participativa, quando as pessoas interpretam juntas o que ocorreu. O método deve combinar adequação ao contexto, custo razoável e respeito às pessoas.\n\nPara cada resultado, formule um indicador com população, período, fonte, unidade de observação e limitação. “Mais autonomia” precisa ser traduzido em algo como “participantes identificam opções e justificam uma escolha em uma situação simulada”, sem afirmar que a simulação representa toda a vida. Compare, quando fizer sentido, um antes e depois, grupos de participação ou momentos diferentes, mas reconheça que associação não prova causalidade. Registre ausências e respostas negativas; selecionar apenas histórias de sucesso produz uma narrativa enganosa.\n\nA coleta também é uma decisão de impacto. Pergunte se o dado é necessário, quem terá acesso, por quanto tempo, como será protegido e como a pessoa poderá entender ou recusar a participação. A LGPD estabelece princípios como finalidade, necessidade, transparência, segurança e responsabilização; a ANPD oferece orientação e checklist para agentes de pequeno porte. Use essas referências como educação geral, não como parecer jurídico. Um bom sistema de sinais inclui um protocolo de pausa: se houver dano, exclusão, confusão recorrente ou custo desproporcional, a equipe interrompe, comunica e revisa antes de coletar mais.",
+  "activity": "Em 35 minutos, para três resultados, crie indicadores com população, período, fonte, unidade e limitação; inclua um relato qualitativo e uma regra de pausa. Produto: plano de evidências de uma página.",
+  "book_prompt": "No registro 5 do seu Book, associe três resultados a sinais, fontes, período, limitações e proteção de dados. Inclua evidência que poderia contrariar a hipótese, uma decisão de coleta e o próximo passo, com critério para pausar ou revisar.",
+  "quiz": {
+    "question": "Qual plano de evidências é mais adequado a uma missão?",
+    "options": [
+      "Medir apenas o número de atividades e concluir impacto quando a agenda estiver cheia.",
+      "Coletar todo dado possível para preservar opções futuras de interpretação.",
+      "Combinar sinais pertinentes, limites explícitos e participação sem prometer causalidade.",
+      "Usar apenas depoimentos positivos para comunicar uma narrativa coerente aos parceiros."
+    ],
+    "answer_index": 2,
+    "explanation": "A combinação de sinais pertinentes, limites e participação preserva utilidade e honestidade, reconhecendo que associação não prova causalidade. As demais confundem atividade com impacto, coletam excessivamente ou selecionam apenas confirmações."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto oficial da Lei nº 13.709/2018 sobre finalidade, necessidade, transparência, segurança, prevenção e responsabilização."
+    },
+    {
+      "label": "Guia orientativo da ANPD sobre segurança da informação para agentes de tratamento de pequeno porte",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Página oficial com guia, checklist e modelos para medidas de segurança da informação e registros de riscos."
+    }
+  ],
+  "course_id": "curso-03",
+  "course_title": "Transformação e Impacto da Missão"
+}

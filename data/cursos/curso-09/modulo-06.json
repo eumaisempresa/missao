@@ -1,0 +1,33 @@
+{
+  "number": 6,
+  "title": "Prestação de contas que preserva confiança",
+  "outcome": "Modelo de prestação de contas proporcional, legível e cuidadoso com evidências, privacidade, limites e perguntas abertas.",
+  "lesson": "Prestar contas é tornar compreensível o que foi prometido, o que foi feito, quais recursos foram usados, quais efeitos foram observados e o que permanece incerto. Não é apenas produzir um documento para satisfazer quem financia. Uma prestação responsável serve a participantes, equipe, apoiadores, parceiros e à própria memória institucional. Comece delimitando período, compromisso e público. Depois separe atividade de resultado: realizar quatro encontros é uma atividade; mudança percebida por participantes é um resultado que exige evidência adequada e não pode ser presumido.\n\nUse uma estrutura proporcional: compromisso, ação, evidência, diferença em relação ao plano, explicação, decisão seguinte e pergunta aberta. Evidência pode ser registro de presença, relato voluntário, documento produzido, observação ou indicador definido previamente. Não colete dados pessoais desnecessários para provar valor. A Lei Geral de Proteção de Dados apresenta princípios como finalidade, necessidade, segurança, transparência e responsabilização; isso orienta perguntas institucionais, mas não substitui análise jurídica. A ANPD oferece guia e checklist para agentes de pequeno porte, úteis como referência pública de medidas de segurança contextualizadas.\n\nTransparência não significa publicar tudo. Remova identificadores quando não forem necessários, combine consentimento e finalidade, controle acesso e explique limitações. Se um resultado não foi alcançado, descreva o fato sem maquiar nem culpar pessoas; indique o que será ajustado. Também registre quem revisou e como responder a dúvidas. Uma prestação de contas confiável admite incerteza, distingue relato de inferência e não promete efeitos que a evidência não sustenta. Quando houver incidente, obrigação específica ou risco relevante, procure orientação competente e os canais aplicáveis.",
+  "activity": "Em 30 minutos, transforme uma entrega recente em um relatório de uma página com compromisso, ação, evidências, limites, diferença em relação ao plano, decisão seguinte e pergunta aberta. Revise para remover dados pessoais desnecessários. Produto claro: rascunho de prestação de contas e checklist de privacidade e legibilidade.",
+  "book_prompt": "No registro 6 do seu Book, produza uma prestação de contas sobre uma entrega, separando compromisso, atividade, resultado observado, evidência, incerteza e próximo passo. Registre a finalidade de cada dado usado, remova identificadores desnecessários, explique quem revisou e decida como comunicar limites e perguntas abertas sem prometer impacto não demonstrado.",
+  "quiz": {
+    "question": "O que caracteriza uma prestação de contas institucional confiável?",
+    "options": [
+      "Mostrar apenas resultados positivos, preservando a imagem e evitando dúvidas de apoiadores.",
+      "Separar compromissos, ações, evidências, incertezas e decisões, com divulgação proporcional e cuidadosa.",
+      "Publicar todos os dados disponíveis, pois transparência exige exposição completa das pessoas.",
+      "Substituir evidências por depoimentos emocionais, que comunicam melhor o valor da missão."
+    ],
+    "answer_index": 1,
+    "explanation": "A resposta correta combina rastreabilidade, incerteza e cuidado com dados, permitindo compreender decisões sem exposição excessiva. As demais omitem falhas, confundem transparência com publicação total ou trocam evidência contextual por emoção isolada."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto oficial da Lei nº 13.709/2018, consultado para finalidade, necessidade, segurança, transparência, responsabilização e prestação de contas; não substitui orientação jurídica."
+    },
+    {
+      "label": "Guia de Segurança da Informação para Agentes de Tratamento de Pequeno Porte (ANPD)",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Guia, checklist e modelos públicos da ANPD para medidas de segurança e registro, a serem adaptados ao contexto institucional."
+    }
+  ],
+  "course_id": "curso-09",
+  "course_title": "Sustentabilidade Institucional e Recursos"
+}

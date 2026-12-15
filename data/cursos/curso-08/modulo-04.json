@@ -1,0 +1,22 @@
+{
+  "number": 4,
+  "title": "Conflitos de interesse e decisões íntegras",
+  "outcome": "Procedimento para identificar, declarar, tratar e registrar conflitos de interesse reais, potenciais ou aparentes sem estigmatizar pessoas.",
+  "lesson": "Conflito de interesse ocorre quando uma relação, benefício, lealdade ou interesse pessoal pode influenciar, ou parecer influenciar, uma decisão institucional. O conflito não prova má-fé. Uma pessoa pode ter competência relevante e, ao mesmo tempo, vínculo com uma candidata, fornecedor, financiador ou causa beneficiada. A integridade está em reconhecer a situação, avaliar o risco e definir tratamento antes que a decisão avance. Ignorar o conflito porque “todos confiam” deixa a instituição vulnerável e pode deslegitimar uma escolha correta.\n\nDistinga três situações. O conflito real envolve interesse atual e relevante na decisão. O potencial pode surgir se uma condição futura se concretizar. O aparente é aquele que uma pessoa razoável perceberia como capaz de comprometer a imparcialidade, ainda que a pessoa se considere neutra. O tratamento deve ser proporcional: declaração pública interna, consulta a outra pessoa, impedimento de votar, saída da discussão, revisão independente ou substituição temporária. Não existe uma resposta única; o risco, a importância da decisão e a capacidade da instituição importam.\n\nImagine que uma conselheira participe da escolha de um projeto de uma organização dirigida por seu irmão. Ela pode apresentar informação factual se isso for necessário, mas não deveria definir critérios, pontuar a proposta e aprovar o repasse sem salvaguarda. O registro pode indicar o vínculo, a decisão de afastamento parcial, quem assumiu a análise e se a conselheira recebeu a mesma informação que as demais. Evite exigir que a pessoa revele detalhes íntimos além do necessário; registre o fato relevante e o tratamento adotado, não uma narrativa moral sobre seu caráter.\n\nUm bom procedimento também trata conflitos de quem denuncia, revisa ou executa. Estabeleça quando a declaração deve ocorrer, quem recebe, como se preserva confidencialidade e como se contesta uma decisão. Se a instituição não tiver conselho ou equipe suficiente, uma revisão por par externo, ata resumida ou consulta a órgão competente pode ser uma solução proporcional. Conflito de interesse não é assunto para investigação informal ou exposição pública automática. Em situações reguladas, trabalhistas ou com suspeita de fraude, procure orientação especializada; este curso oferece governança preventiva, não parecer jurídico.",
+  "activity": "Em 30 minutos, use um caso de seleção de projeto, contratação de fornecedor ou concessão de apoio. Mapeie interesses e relações, classifique o conflito como real, potencial ou aparente, proponha tratamento proporcional e redija um registro sem detalhes íntimos desnecessários. Produto claro: formulário de declaração e decisão de impedimento ou revisão.",
+  "book_prompt": "No registro 4 do seu Book, descreva um possível conflito de interesse, os interesses relevantes e a evidência que o torna real, potencial ou aparente. Registre quem deve ser informado, qual tratamento proporcional será adotado, como a privacidade será preservada e qual decisão será tomada. Indique o próximo passo, responsável e critério para revisar se a salvaguarda foi suficiente.",
+  "quiz": {
+    "question": "Qual resposta protege melhor a integridade de uma decisão diante de um conflito de interesse?",
+    "options": [
+      "Manter a pessoa na decisão, pois confiança pessoal elimina qualquer risco percebido.",
+      "Exigir a exposição pública de todos os detalhes pessoais para impedir suspeitas futuras.",
+      "Declarar o vínculo, avaliar o risco e definir impedimento ou revisão proporcional antes do voto.",
+      "Cancelar automaticamente toda decisão que envolva alguém com qualquer relação externa."
+    ],
+    "answer_index": 2,
+    "explanation": "Declarar, avaliar e tratar o conflito antes da decisão protege imparcialidade sem presumir má-fé ou impor exposição excessiva. As demais ignoram o risco, violam privacidade ou aplicam uma punição automática sem proporcionalidade."
+  },
+  "references": [],
+  "course_id": "curso-08",
+  "course_title": "Governança, Ética e Responsabilidade Institucional"
+}

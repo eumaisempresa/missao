@@ -1,0 +1,22 @@
+{
+  "number": 7,
+  "title": "Plano institucional de continuidade",
+  "outcome": "Plano integrado de continuidade com propósito protegido, prioridades, responsáveis, gatilhos, comunicação, revisão e limites.",
+  "lesson": "Um plano institucional de continuidade traduz os seis mapas anteriores em escolhas ordenadas: o que precisa continuar, em qual nível mínimo, sob quais condições e com que revisão. Ele não é um manual de operação diária, plano de negócios ou promessa de que a instituição resistirá a qualquer evento. Seu centro é o propósito e o legado que a instituição quer preservar, mesmo quando forma, escala ou ritmo precisam mudar. Comece pela frase de continuidade: qual valor não pode desaparecer sem que a missão se desfigure?\n\nEm seguida, escolha de três a cinco prioridades e associe a cada uma uma evidência de capacidade, uma dependência, um gatilho de atenção e uma resposta proporcional. Integre custos, apoios, conflitos, pessoas, cenários e prestação de contas. Inclua alternativas: pausar, reduzir, transferir, compartilhar, encerrar uma frente ou buscar apoio. Para cada decisão, nomeie autoridade, consulta necessária, comunicação e data de revisão. Um plano sem critérios de ativação vira arquivo; um plano com critérios rígidos demais não acompanha o contexto.\n\nA continuidade também exige memória e legitimidade. Guarde versões, registre por que uma prioridade mudou e permita que pessoas afetadas façam perguntas. Identifique o que não será feito agora para evitar que o plano seja uma lista de desejos. Defina um teste pequeno, como simular a ausência de uma pessoa-chave ou revisar um relatório com alguém que não participou da execução. Não prometa impacto, independência absoluta ou sustentabilidade indefinida. O plano é uma hipótese institucional que deve ser revisada com evidências, cuidado e participação. Para temas jurídicos, financeiros, trabalhistas, de segurança ou proteção de pessoas, procure orientação especializada.",
+  "activity": "Em 35 minutos, consolide os seis registros em um plano de uma a duas páginas: propósito protegido, três prioridades, dependências, gatilhos, respostas, responsáveis, comunicação, não prioridades e revisão. Faça uma simulação de um gatilho e corrija uma lacuna. Produto claro: versão 1.0 do plano com data e histórico da revisão.",
+  "book_prompt": "No registro 7 do seu Book, integre os seis registros em um plano de continuidade: propósito protegido, prioridades, custos, apoios e condições, limites de independência, capacidade, cenários, prestação de contas e lacunas. Para cada prioridade, defina evidência, gatilho, decisão, responsável, comunicação e próximo passo; registre o que faria revisar ou suspender o plano.",
+  "quiz": {
+    "question": "Qual elemento torna um plano institucional de continuidade realmente utilizável?",
+    "options": [
+      "Uma lista extensa de atividades diárias, para que qualquer pessoa siga o roteiro sem perguntar.",
+      "Uma promessa de manter todas as frentes, mesmo quando recursos e capacidade mudarem.",
+      "Prioridades ligadas a propósito, gatilhos, respostas proporcionais, comunicação e revisão datada.",
+      "Uma declaração inspiradora de legado, sem responsáveis, critérios ou escolhas de redução."
+    ],
+    "answer_index": 2,
+    "explanation": "Um plano utilizável conecta propósito a prioridades e critérios de ação, reconhecendo limites e estabelecendo revisão. As demais confundem continuidade com operação detalhada, promessa irreal de manter tudo ou inspiração sem mecanismos de decisão."
+  },
+  "references": [],
+  "course_id": "curso-09",
+  "course_title": "Sustentabilidade Institucional e Recursos"
+}

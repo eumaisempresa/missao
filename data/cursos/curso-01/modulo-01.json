@@ -1,0 +1,22 @@
+{
+  "number": 1,
+  "title": "História e contribuição: de onde vem o que você sustenta",
+  "outcome": "Linha do tempo de experiências, pessoas e efeitos que ajuda a reconhecer uma contribuição sem transformar o passado em destino.",
+  "lesson": "Propósito não começa necessariamente com uma frase inspiradora. Muitas vezes ele aparece, ainda sem nome, na história de situações em que você cuidou de algo, abriu uma possibilidade para alguém ou ajudou um grupo a atravessar uma dificuldade. Reconstituir essa história não serve para fabricar uma narrativa heroica; serve para identificar continuidades, rupturas e condições. Uma contribuição pode ser discreta, coletiva, remunerada ou voluntária. Ela também pode ter surgido de uma necessidade que não deveria ser romantizada.\n\nEscolha três episódios significativos e descreva-os com data aproximada, contexto, pessoas afetadas, ação realizada, efeito percebido e custo envolvido. Diferencie o que você sabe do que ouviu depois e do que está interpretando agora. Por exemplo, \"organizei uma roda de leitura para oito adolescentes e duas voltaram na semana seguinte\" é mais preciso que \"transformei a comunidade\". A história também inclui heranças e limites: quem ensinou você, quais oportunidades foram negadas, quais recursos tornaram a ação possível e quem pode ter ficado de fora. Reconhecer dependências evita apropriar-se sozinho de resultados coletivos.\n\nUma leitura histórica responsável não obriga você a repetir o passado. Um episódio de cuidado não cria um dever permanente de cuidar de todos; uma conquista não prova que o mesmo caminho será adequado hoje. Procure padrões de contribuição, mas registre também contradições e consequências não desejadas. Pergunte: que tipo de diferença consigo sustentar, em quais contextos e com quais alianças? O resultado desta sessão é um conjunto de pistas, não uma sentença identitária. Ele será confrontado com valores, necessidades concretas, limites e escolhas nos módulos seguintes.",
+  "activity": "Em 30 minutos, construa uma linha do tempo com três episódios de contribuição. Para cada episódio, registre contexto, pessoas afetadas, ação, evidência do efeito, apoio recebido, custo e algo que permaneceu fora do seu alcance. Produto observável: uma tabela de três linhas e um parágrafo de 100 a 150 palavras identificando duas continuidades e uma ruptura, sem transformar nenhuma experiência em destino.",
+  "book_prompt": "No registro 1 do seu Book, documente três episódios datados ou situados de contribuição, incluindo contexto, pessoas afetadas, ação, evidência do efeito, apoios, custos, limites e o que ainda é interpretação. Compare os episódios, decida qual pista merece investigação sem obrigação de repeti-la e defina um próximo passo concreto para observar essa pista em outro contexto.",
+  "quiz": {
+    "question": "Qual registro histórico oferece uma pista responsável sobre contribuição?",
+    "options": [
+      "Em 2022, facilitei uma oficina, recebi apoio de duas pessoas e três participantes retornaram.",
+      "Minha missão sempre foi mudar vidas, mesmo quando não há evidência observável.",
+      "O episódio prova que devo continuar cuidando de qualquer pessoa que pedir ajuda.",
+      "Minha história mostra uma essência generosa que explica todas as minhas escolhas atuais."
+    ],
+    "answer_index": 0,
+    "explanation": "O registro delimita contexto, ação, apoio e uma evidência observável, deixando espaço para limites e revisão. As outras opções transformam uma narrativa em essência, obrigação permanente ou grandeza sem base suficiente."
+  },
+  "references": [],
+  "course_id": "curso-01",
+  "course_title": "Propósito e Princípios de Contribuição"
+}

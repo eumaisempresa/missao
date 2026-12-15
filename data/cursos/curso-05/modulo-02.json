@@ -1,0 +1,22 @@
+{
+  "number": 2,
+  "title": "Fontes confiáveis: origem, autoridade e finalidade",
+  "outcome": "Montar uma hierarquia contextual de fontes, registrar autoria e finalidade e justificar por que cada fonte é adequada ao tipo de afirmação.",
+  "lesson": "Fonte confiável não é sinônimo de fonte famosa, recente ou alinhada ao que você já pensa. Confiabilidade depende da pergunta e da afirmação que se quer sustentar. Uma lei é fonte primária para o texto legal; não necessariamente explica suas consequências sociais. Uma pesquisa acadêmica pode discutir evidências, mas talvez não descreva a versão atual de uma política pública. Uma organização comunitária pode oferecer conhecimento situado que não aparece em um relatório nacional. Curadoria madura identifica o papel de cada fonte em vez de ordenar tudo em uma escala única.\n\n\n\nPara cada item, registre autoria ou instituição, data, método ou base apresentada, finalidade, público, vínculos relevantes, escopo geográfico e possibilidade de verificação. Diferencie fonte primária, síntese especializada, reportagem, depoimento, dado administrativo e comentário. A ausência de uma informação não prova que a fonte seja falsa, mas reduz o que você pode afirmar com segurança. Compare duas fontes independentes e procure convergências, divergências e silêncios. Uma página que apenas repete números sem metodologia pode ser pista de busca, não evidência final.\n\n\n\nTambém examine a linguagem. Promessas absolutas, números sem denominador, apelos à urgência e citações sem acesso ao original são sinais para desacelerar. Não descarte automaticamente uma fonte por ter linguagem simples, nem aceite automaticamente uma fonte institucional: órgãos e entidades também possuem escopo, interesses e limites. Quando a informação for sensível, prefira documentos oficiais e fontes especializadas, cite a data de consulta e escreva a conclusão na mesma escala da evidência. O objetivo não é criar uma bibliografia ornamental, mas uma trilha que outra pessoa consiga auditar. Na atividade, construa uma matriz curta e classifique cada fonte por função, não por prestígio abstrato.",
+  "activity": "Em 30 minutos, reúna quatro fontes sobre a pergunta do módulo 1: uma primária, uma síntese especializada, uma fonte situada e uma fonte inicialmente encontrada em busca aberta. Para cada uma, registre autoria, data, finalidade, evidência apresentada, limites e função no conteúdo. Produto observável: matriz comparativa e uma justificativa de quais fontes sustentam quais afirmações.",
+  "book_prompt": "No registro 2 do seu Book, avalie quatro fontes ligadas à pergunta delimitada: identifique origem, autoria, data, finalidade, método ou evidência, escopo e limites. Registre uma convergência, uma divergência e uma lacuna entre elas; tome a decisão de incluir, excluir ou usar cada fonte como pista, justifique-a e indique o próximo passo de verificação.",
+  "quiz": {
+    "question": "Qual prática avalia uma fonte de modo mais responsável para uma afirmação específica?",
+    "options": [
+      "Preferir sempre a página mais compartilhada e com maior número de comentários.",
+      "Verificar autoria, finalidade, método, data, escopo e possibilidade de conferência.",
+      "Escolher a fonte mais recente, mesmo que não apresente dados ou contexto.",
+      "Usar apenas instituições conhecidas para evitar qualquer perspectiva situada."
+    ],
+    "answer_index": 1,
+    "explanation": "A avaliação precisa combinar origem, propósito, evidência, recorte e possibilidade de conferência; popularidade, novidade isolada ou prestígio institucional não bastam. As outras práticas eliminam critérios importantes ou confundem visibilidade com adequação."
+  },
+  "references": [],
+  "course_id": "curso-05",
+  "course_title": "Repertório, Curadoria e Ética do Conteúdo"
+}

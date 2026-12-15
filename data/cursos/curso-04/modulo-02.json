@@ -1,0 +1,22 @@
+{
+  "number": 2,
+  "title": "Público e contexto",
+  "outcome": "Mapa de públicos prioritários, contextos de escuta, necessidades narrativas e relações de poder.",
+  "lesson": "Público não é apenas categoria demográfica. É um conjunto de pessoas situado em condições concretas, com repertórios, interesses, barreiras e formas próprias de interpretar uma mensagem. Uma biblioteca pode falar com jovens, famílias, educadores, artistas, financiadores e vizinhos; cada grupo traz expectativa diferente. Escolher um prioritário não apaga os demais: ajuda a decidir para quem a frase precisa ser imediatamente compreensível.\n\nContexto inclui momento, lugar, canal, relação anterior e assimetria de poder. Investigue que problema o público nomeia, o que já tentou, que desconfiança tem razão para carregar e que consequência sofreria se acreditasse numa promessa descumprida. Escuta não é coleta de frases para decorar texto; é oportunidade de ajustar intenção, vocabulário e limites.\n\nEvite falar por um grupo inteiro a partir de uma única voz. Registre divergências e preserve o direito de não participar. Não transforme vulnerabilidade em recurso persuasivo. Uma matriz relaciona público, situação, expectativa, risco de mal-entendido, evidência valorizada e linguagem a evitar. O objetivo é reduzir distância entre compromisso real e interpretação possível, mantendo espaço para discordância e revisão. Inclua ainda o que o público já sabe e o que não deve ser presumido. Uma pessoa pode reconhecer o problema e discordar da solução proposta. Essa diferença é dado narrativo relevante: ela ajuda a ajustar o convite, explicitar contrapartidas e evitar que a instituição trate sua própria linguagem como universal.",
+  "activity": "Em 30 minutos, construa matriz com três públicos. Registre contexto, pergunta de escuta, expectativa, mal-entendido, barreira e evidência de confiança. Escreva uma frase para cada público. Produto: matriz e três perguntas.",
+  "book_prompt": "No registro 2 do seu Book, descreva três públicos e contextos. Reúna evidências de escuta ou lacunas, registre expectativas, barreiras, riscos e relações de poder. Decida qual será prioritário, explique sem apagar os demais e defina o próximo passo para validar a linguagem.",
+  "quiz": {
+    "question": "O que caracteriza definição responsável de público?",
+    "options": [
+      "Um grupo situado, com contexto, expectativas, barreiras e formas de escuta.",
+      "Um perfil fixo definido apenas por idade, renda e localização.",
+      "Uma audiência idealizada que confirma a intenção sem questioná-la.",
+      "Uma categoria ampla escolhida para alcançar o maior número possível."
+    ],
+    "answer_index": 0,
+    "explanation": "A definição correta considera pessoas em contexto, expectativas, barreiras e escuta, evitando tratá-las como categoria imóvel. As demais priorizam alcance, reduzem pessoas a dados ou eliminam discordâncias."
+  },
+  "references": [],
+  "course_id": "curso-04",
+  "course_title": "Narrativa, Identidade e Posicionamento"
+}

@@ -1,0 +1,38 @@
+{
+  "number": 7,
+  "title": "Carta e plano de legado revisável",
+  "outcome": "Carta de legado e plano integrado, com decisões, evidências, limites, responsáveis, cenários e ciclos de revisão.",
+  "lesson": "A carta de legado é uma orientação humana, não um documento mágico que controla o futuro. Ela pode explicar o que você considera importante, que histórias ou conhecimentos gostaria de preservar, para quem, sob quais condições e o que prefere não compartilhar. O plano complementar transforma a intenção em registros: onde estão os materiais, quem conhece o contexto, quais acessos existem, como responder a uma interrupção e quando revisar. Carta e plano devem conversar, mas não se substituir: uma carta sem localização é difícil de executar; um inventário sem valores pode autorizar escolhas incoerentes.\n\nIntegre os seis registros anteriores sem apagar suas incertezas. Comece com uma síntese de propósito e escopo; depois liste conjuntos prioritários, contexto e versões; em seguida indique permissões, restrições, responsabilidades, substitutos e cenários. Diferencie instrução, preferência e decisão que depende de confirmação. Inclua uma tabela de “se acontecer..., então...” e uma seção “o que não deve ser feito”. Para cada escolha, cite evidência, reconheça quem pode ser afetado e informe quando a decisão será reaberta. Uma carta pode usar primeira pessoa e linguagem afetiva, desde que não atribua consentimento a terceiros.\n\nRevise em ciclos modestos, por exemplo, após uma mudança de guardião, plataforma, relação ou finalidade, e não apenas em uma data fixa. Convide leitores adequados a apontar ambiguidades, mas não distribua cópias sensíveis indiscriminadamente. A UNESCO lembra que preservar e dar acesso ao patrimônio documental envolve responsabilidade cultural; a proteção de dados acrescenta necessidade, transparência e segurança quando pessoas são identificáveis. O plano final não promete permanência, reconhecimento ou ausência de conflito. Ele oferece um ponto de partida legível, uma decisão atual e condições explícitas para mudar de ideia.",
+  "activity": "Em 35 minutos, redija uma carta de 180 a 250 palavras e um plano de uma página. Inclua propósito, materiais prioritários, limites, acessos, responsáveis, substitutos, dois cenários de interrupção e revisão. Leia para detectar ordens impossíveis ou autorizações vagas. Produto: carta assinável, plano tabelado e três pendências.",
+  "book_prompt": "No registro 7 do seu Book, integre propósito, evidências, materiais, limites, acessos, responsabilidades, cenários e revisão em uma carta e um plano. Explique a decisão central, cite registros que a sustentam, reconheça pendências e defina o próximo passo de validação, quem será consultado e o evento ou data que reabrirá o documento.",
+  "quiz": {
+    "question": "O que torna uma carta e um plano de legado revisáveis?",
+    "options": [
+      "Uma declaração emotiva que não identifica materiais nem responsáveis.",
+      "Um inventário fechado que não admite novas evidências ou mudanças de contexto.",
+      "Uma promessa de permanência e acesso amplo, independentemente de direitos.",
+      "Intenção, evidências, limites, responsabilidades e critérios explícitos para revisão."
+    ],
+    "answer_index": 3,
+    "explanation": "A combinação torna a orientação executável e aberta a mudança, sem prometer permanência ou ignorar direitos. As demais separam emoção de ação, congelam o contexto ou ampliam acesso sem critério."
+  },
+  "references": [
+    {
+      "label": "UNESCO — Memory of the World",
+      "url": "https://www.unesco.org/en/memory-world",
+      "description": "Programa sobre preservação, proteção, acesso e consciência do patrimônio documental, respeitando contextos culturais."
+    },
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto legal sobre princípios, direitos dos titulares e segurança; referência educativa, não aconselhamento jurídico."
+    },
+    {
+      "label": "ANPD — Guia de segurança para agentes de pequeno porte",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Guia e checklist oficiais para medidas proporcionais de segurança da informação."
+    }
+  ],
+  "course_id": "curso-10",
+  "course_title": "Legado, Memória e Continuidade"
+}

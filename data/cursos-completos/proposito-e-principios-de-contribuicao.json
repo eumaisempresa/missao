@@ -1,0 +1,194 @@
+{
+  "course_id": "curso-01",
+  "slug": "proposito-e-principios-de-contribuicao",
+  "title": "Propósito e Princípios de Contribuição",
+  "summary": "Um percurso aplicado para reconhecer contribuições, transformar valores em critérios, compreender necessidades e contexto, delimitar força e responsabilidade, formular propósito e convertê-lo em escolhas coerentes e uma carta revisável.",
+  "objective": "Ao final, produzir uma carta de propósito revisável, fundamentada em sete registros progressivos, que conecte história, valores, necessidades, capacidades, limites, escolhas e sustentabilidade institucional sem reduzir propósito a cargo, produtividade ou empreendimento.",
+  "estimated_workload_hours": 9,
+  "modules": [
+    {
+      "number": 1,
+      "title": "História e contribuição: de onde vem o que você sustenta",
+      "outcome": "Linha do tempo de experiências, pessoas e efeitos que ajuda a reconhecer uma contribuição sem transformar o passado em destino.",
+      "lesson": "Propósito não começa necessariamente com uma frase inspiradora. Muitas vezes ele aparece, ainda sem nome, na história de situações em que você cuidou de algo, abriu uma possibilidade para alguém ou ajudou um grupo a atravessar uma dificuldade. Reconstituir essa história não serve para fabricar uma narrativa heroica; serve para identificar continuidades, rupturas e condições. Uma contribuição pode ser discreta, coletiva, remunerada ou voluntária. Ela também pode ter surgido de uma necessidade que não deveria ser romantizada.\n\nEscolha três episódios significativos e descreva-os com data aproximada, contexto, pessoas afetadas, ação realizada, efeito percebido e custo envolvido. Diferencie o que você sabe do que ouviu depois e do que está interpretando agora. Por exemplo, \"organizei uma roda de leitura para oito adolescentes e duas voltaram na semana seguinte\" é mais preciso que \"transformei a comunidade\". A história também inclui heranças e limites: quem ensinou você, quais oportunidades foram negadas, quais recursos tornaram a ação possível e quem pode ter ficado de fora. Reconhecer dependências evita apropriar-se sozinho de resultados coletivos.\n\nUma leitura histórica responsável não obriga você a repetir o passado. Um episódio de cuidado não cria um dever permanente de cuidar de todos; uma conquista não prova que o mesmo caminho será adequado hoje. Procure padrões de contribuição, mas registre também contradições e consequências não desejadas. Pergunte: que tipo de diferença consigo sustentar, em quais contextos e com quais alianças? O resultado desta sessão é um conjunto de pistas, não uma sentença identitária. Ele será confrontado com valores, necessidades concretas, limites e escolhas nos módulos seguintes.",
+      "activity": "Em 30 minutos, construa uma linha do tempo com três episódios de contribuição. Para cada episódio, registre contexto, pessoas afetadas, ação, evidência do efeito, apoio recebido, custo e algo que permaneceu fora do seu alcance. Produto observável: uma tabela de três linhas e um parágrafo de 100 a 150 palavras identificando duas continuidades e uma ruptura, sem transformar nenhuma experiência em destino.",
+      "book_prompt": "No registro 1 do seu Book, documente três episódios datados ou situados de contribuição, incluindo contexto, pessoas afetadas, ação, evidência do efeito, apoios, custos, limites e o que ainda é interpretação. Compare os episódios, decida qual pista merece investigação sem obrigação de repeti-la e defina um próximo passo concreto para observar essa pista em outro contexto.",
+      "quiz": {
+        "question": "Qual registro histórico oferece uma pista responsável sobre contribuição?",
+        "options": [
+          "Em 2022, facilitei uma oficina, recebi apoio de duas pessoas e três participantes retornaram.",
+          "Minha missão sempre foi mudar vidas, mesmo quando não há evidência observável.",
+          "O episódio prova que devo continuar cuidando de qualquer pessoa que pedir ajuda.",
+          "Minha história mostra uma essência generosa que explica todas as minhas escolhas atuais."
+        ],
+        "answer_index": 0,
+        "explanation": "O registro delimita contexto, ação, apoio e uma evidência observável, deixando espaço para limites e revisão. As outras opções transformam uma narrativa em essência, obrigação permanente ou grandeza sem base suficiente."
+      },
+      "references": []
+    },
+    {
+      "number": 2,
+      "title": "Valores em ação: princípios que orientam escolhas",
+      "outcome": "Matriz de valores observáveis, conflitos e critérios de decisão que traduz princípios em comportamentos verificáveis.",
+      "lesson": "Valor não é apenas uma palavra admirável escrita numa lista. É um princípio que ganha significado quando orienta uma escolha com custo, tensão ou renúncia. Justiça, cuidado, autonomia, honestidade, beleza, aprendizagem e responsabilidade podem conviver, mas não garantem respostas idênticas em todos os contextos. Para estudar valores, comece por situações em que você precisou escolher entre duas coisas boas ou entre uma conveniência e um compromisso. A pergunta não é qual valor soa mais bonito, mas qual critério foi usado, por quem e com que efeito.\n\nTraduza cada valor em sinais de ação. Se você escolhe transparência, talvez informe limites antes de aceitar uma tarefa; se escolhe cuidado, talvez considere a vulnerabilidade de quem receberá uma decisão; se escolhe autonomia, talvez ofereça informação sem decidir pelo outro. Esses sinais não são regras universais. Eles ajudam a testar coerência e revelam conflitos: transparência pode colidir com confidencialidade; rapidez pode colidir com consulta; lealdade pode colidir com justiça. Em vez de esconder o conflito, nomeie-o e explicite qual critério pesou.\n\nValores também têm fronteiras. Uma pessoa pode valorizar contribuição e ainda recusar uma demanda que produziria exaustão, dependência ou dano. Pode defender sustentabilidade e aceitar uma solução provisória quando recursos são escassos, desde que reconheça a transição e revise seus efeitos. Evite usar valores para julgar pessoas inteiras ou para ganhar uma discussão. Um princípio é útil quando melhora uma decisão concreta, torna uma expectativa comunicável e permite avaliar consequências. Nesta sessão, a matriz servirá como ponte entre a história registrada e um propósito que não seja apenas desejo abstrato.",
+      "activity": "Em 30 minutos, escolha quatro valores e descreva, para cada um, dois comportamentos observáveis, uma situação em que ele entrou em conflito com outro valor e um critério de desempate. Produto observável: uma matriz de quatro linhas, seguida de uma escolha real recente reanalisada com os critérios, incluindo uma consequência positiva e uma consequência indesejada.",
+      "book_prompt": "No registro 2 do seu Book, transforme quatro valores em sinais de ação, registre um conflito real entre eles, explique o critério usado e reconheça uma consequência indesejada. Decida qual princípio deve orientar uma escolha futura, descreva a evidência que mostrará coerência e indique o próximo passo e a data de revisão dessa decisão.",
+      "quiz": {
+        "question": "O que torna um valor utilizável como princípio de contribuição?",
+        "options": [
+          "Uma palavra positiva escolhida por parecer admirável e universalmente aceita.",
+          "Um comportamento observável, um conflito reconhecido e um critério para escolher.",
+          "Uma regra fixa que elimina a necessidade de considerar contexto ou consequências.",
+          "Uma convicção pessoal usada para provar que outras prioridades são inferiores."
+        ],
+        "answer_index": 1,
+        "explanation": "Um valor se torna critério quando pode ser traduzido em ação, comparado a outros valores e aplicado considerando contexto e efeitos. As demais alternativas confundem valor com slogan, regra cega ou instrumento de superioridade moral."
+      },
+      "references": []
+    },
+    {
+      "number": 3,
+      "title": "Necessidades humanas e contexto: contribuir sem presumir",
+      "outcome": "Mapa contextual de necessidades, vozes, barreiras e riscos, distinguindo observação, hipótese e escuta responsável.",
+      "lesson": "Contribuição relevante começa por uma necessidade real, mas necessidades não são adivinhadas a partir de boa intenção. Elas aparecem em contextos: pessoas têm recursos, restrições, histórias, preferências e poderes diferentes. Uma mesma oferta pode ser apoio em um lugar e intrusão em outro. Por isso, substitua a pergunta \"o que eu acho que falta?\" por uma investigação proporcional: quem descreve o problema, que evidência existe, quem decide, quem arca com custos e quais alternativas já foram tentadas?\n\nFaça um mapa com quatro camadas. A primeira é a situação observável: o que acontece, quando e para quem. A segunda é a voz das pessoas afetadas, preservando suas palavras apenas com autorização e evitando coletar detalhes desnecessários. A terceira são barreiras e recursos, incluindo regras, acesso, tempo, linguagem, dinheiro, confiança e relações de poder. A quarta reúne hipóteses de contribuição, que precisam ser confirmadas antes de virar compromisso. Uma hipótese como \"falta informação\" pode estar errada se o obstáculo principal for transporte, medo de exposição ou uma regra institucional.\n\nEscuta não significa concordar com tudo nem prometer solução. Significa criar condições para que a pessoa corrija sua leitura e dizer o que você pode ou não pode fazer. Quando a investigação envolve dados pessoais, use finalidade clara, minimização e proteção adequada; este curso não oferece parecer jurídico. A LGPD estabelece princípios como finalidade, adequação, necessidade, transparência, segurança e não discriminação. Na prática pedagógica, isso recomenda registrar somente o necessário, explicar o uso e evitar transformar relatos íntimos em prova de legitimidade. O propósito se torna mais ético quando responde a necessidades contextualizadas e aceita ser corrigido por quem vive a situação.",
+      "activity": "Em 30 minutos, escolha uma situação de contribuição de baixo risco e faça um mapa com situação, vozes autorizadas, barreiras, recursos, hipótese e pergunta de confirmação. Não registre nomes ou dados sensíveis desnecessários. Produto observável: um quadro contextual de uma página e uma pergunta de escuta que possa alterar sua hipótese inicial.",
+      "book_prompt": "No registro 3 do seu Book, descreva uma necessidade contextualizada, quem a nomeia, quais evidências e barreiras existem, o que ainda é hipótese e como a privacidade será protegida. Decida uma pergunta de confirmação ou uma consulta voluntária, defina o próximo passo sem prometer solução e estabeleça o que faria você revisar sua leitura.",
+      "quiz": {
+        "question": "Qual prática reduz o risco de presumir uma necessidade alheia?",
+        "options": [
+          "Oferecer imediatamente a solução que funcionou em sua própria história.",
+          "Escolher a necessidade mais visível e ignorar barreiras menos aparentes.",
+          "Perguntar a pessoas afetadas, registrar apenas o necessário e testar a hipótese.",
+          "Coletar todos os relatos possíveis para garantir uma compreensão completa."
+        ],
+        "answer_index": 2,
+        "explanation": "A escuta voluntária, a minimização de registros e o teste da hipótese preservam contexto e possibilidade de correção. As outras práticas projetam experiências, apagam barreiras ou acumulam informações sem necessidade, aumentando riscos."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (LGPD) — Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Fonte oficial para princípios de finalidade, adequação, necessidade, transparência, segurança, prevenção e responsabilização no tratamento de dados pessoais."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Força e limites: capacidade situada, responsabilidade compartilhada",
+      "outcome": "Inventário de capacidades demonstradas, apoios, limites de transferência e riscos de assumir responsabilidades indevidas.",
+      "lesson": "Uma força de contribuição não é uma característica mágica nem uma obrigação de estar disponível. É uma capacidade demonstrada em determinado contexto, com recursos e apoios que ajudaram a produzir um efeito. Facilitar uma conversa, traduzir um assunto, cuidar de uma relação, pesquisar, articular pessoas ou sustentar uma pergunta difícil são exemplos diferentes de força. Descreva a situação, a ação, o resultado e o que tornou a ação possível. Assim você evita tanto a falsa modéstia quanto a autopromoção sem evidência.\n\nTodo recurso tem limites de transferência. Uma pessoa pode ser excelente em acolher pequenos grupos e não ter condições de atuar em crise; pode saber pesquisar e não estar autorizada a oferecer orientação profissional; pode mobilizar voluntários e ainda depender de uma instituição para garantir continuidade. Limites não diminuem a contribuição: eles informam escopo, pedem colaboração e protegem quem recebe a ação. Inclua também riscos de poder, conflito de interesse, exposição e dependência. Contribuir não autoriza decidir sozinho sobre a vida de outras pessoas.\n\nA sustentabilidade institucional aparece quando a contribuição não depende de heroísmo individual. Pergunte que conhecimento precisa ser compartilhado, qual decisão deve permanecer com a comunidade, que recurso precisa de manutenção e como uma iniciativa pode parar sem deixar dano. A ONU apresenta os Objetivos de Desenvolvimento Sustentável como uma agenda de ação coletiva, instituições responsáveis e parcerias; isso reforça que legado não é apenas marca pessoal. Use essa referência como horizonte, não como selo para qualquer projeto. Um propósito maduro inclui o que você faz, o que não faz, quem participa e como o impacto será revisto.",
+      "activity": "Em 30 minutos, escolha três episódios de capacidade demonstrada e registre situação, ação, efeito, apoio, limite de transferência e risco. Para um deles, desenhe uma continuidade que envolva outra pessoa ou instituição sem transferir a ela uma obrigação não combinada. Produto observável: inventário de três linhas e um plano de colaboração de cinco passos.",
+      "book_prompt": "No registro 4 do seu Book, documente três capacidades demonstradas com evidências, apoios, limites de transferência e riscos de poder ou dependência. Decida qual capacidade pode servir ao propósito sem heroísmo, indique quem precisa participar, descreva o próximo passo de colaboração e defina um sinal de que o escopo ficou grande demais.",
+      "quiz": {
+        "question": "Qual descrição trata força e limite de modo responsável?",
+        "options": [
+          "Reconhecer limites enfraquece o legado, então é melhor aceitar toda oportunidade.",
+          "Como sei escutar, posso assumir qualquer situação que envolva sofrimento humano.",
+          "Meu resultado anterior prova que consigo repetir a mesma contribuição sem recursos externos.",
+          "Facilitei uma reunião com apoio de uma colega, mas não devo conduzir casos que exigem especialista."
+        ],
+        "answer_index": 3,
+        "explanation": "A formulação liga capacidade a contexto, apoio e limite de escopo, evitando promessas indevidas. As demais transformam uma habilidade em autorização ilimitada, ignoram dependências ou tratam limite como fraqueza."
+      },
+      "references": [
+        {
+          "label": "Objetivos de Desenvolvimento Sustentável — Nações Unidas",
+          "url": "https://sdgs.un.org/goals",
+          "description": "Fonte oficial sobre a Agenda 2030, ação coletiva, instituições responsáveis e parcerias para o desenvolvimento sustentável."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Formulação de propósito: verbo, destinatário, mudança e condição",
+      "outcome": "Rascunho de propósito específico, verificável e limitado, com destinatários, transformação buscada e condições de integridade.",
+      "lesson": "Uma formulação de propósito útil não precisa explicar toda a sua vida. Ela deve orientar escolhas e permitir que outras pessoas entendam que contribuição está sendo oferecida. Uma estrutura prática é: verbo de contribuição, para quem ou para qual sistema, mudança buscada e condições que não podem ser violadas. \"Ampliar o acesso de jovens periféricos a repertórios culturais por meio de mediação cuidadosa, sem expor histórias pessoais sem consentimento\" é mais orientador que \"inspirar pessoas\". A frase ainda é provisória e precisa de evidências.\n\nComece com verbos que descrevam ação ou cuidado: traduzir, conectar, preservar, ensinar, investigar, facilitar, proteger, criar, fortalecer, tornar visível. Depois delimite destinatário e contexto. \"Para todos\" quase sempre esconde uma escolha; nomear um grupo não significa que ele seja homogêneo. Especifique a mudança em termos de possibilidade ou condição, não de controle total: aumentar acesso, apoiar decisão, preservar memória, tornar uma conversa mais segura. Inclua uma condição de integridade, como autonomia, privacidade, equidade, qualidade ou sustentabilidade.\n\nTeste o rascunho contra quatro perguntas: ele nasce de registros anteriores? alguém afetado reconheceria a necessidade? ele cabe nos seus limites e recursos? ele permite dizer não a oportunidades incompatíveis? Evite confundir propósito com cargo, meta numérica, reputação ou plano de negócio. Uma instituição pode usar a frase para orientar conteúdo, alianças e manutenção, mas não para prometer resultados que dependem de fatores externos. O propósito é uma bússola com campo de visão delimitado; sua força vem da combinação entre direção e responsabilidade, não de grandiosidade.",
+      "activity": "Em 30 minutos, escreva cinco rascunhos usando a estrutura verbo–destinatário–mudança–condição. Peça a uma pessoa de confiança que identifique ambiguidades, sem pedir que escolha por você. Produto observável: cinco versões, uma tabela de critérios e uma versão revisada de até 40 palavras com duas perguntas ainda abertas.",
+      "book_prompt": "No registro 5 do seu Book, apresente cinco formulações de propósito ligadas aos registros anteriores, cada uma com verbo, destinatário, mudança e condição de integridade. Compare evidências, limites e possíveis efeitos; decida qual versão orientarás escolhas agora, indique o próximo passo de teste e registre o que faria você revisá-la.",
+      "quiz": {
+        "question": "Qual formulação tem maior poder de orientar escolhas sem prometer controle total?",
+        "options": [
+          "Conectar jovens a repertórios culturais, preservando autonomia e privacidade.",
+          "Ser reconhecido como alguém que sempre escolhe o caminho mais humano.",
+          "Inspirar absolutamente todas as pessoas e garantir uma sociedade melhor.",
+          "Construir um projeto rentável que organize todas as áreas da minha vida."
+        ],
+        "answer_index": 0,
+        "explanation": "A formulação combina verbo, destinatários explicitamente delimitados (jovens), mudança orientadora e condições de integridade, sem garantir um resultado total. As demais priorizam grandiosidade, reputação ou empreendimento e não delimitam responsabilidade."
+      },
+      "references": []
+    },
+    {
+      "number": 6,
+      "title": "Escolhas coerentes: propósito como critério, não como slogan",
+      "outcome": "Quadro de decisão que compara alternativas por coerência, efeitos, custos, limites, alianças e possibilidade de recusa.",
+      "lesson": "Propósito só ganha realidade quando ajuda a escolher. Uma oportunidade pode parecer alinhada porque usa palavras nobres, mas contrariar o propósito na prática: exigir exposição indevida, depender de urgência permanente, excluir as pessoas que deveria atender ou consumir recursos necessários para manter a contribuição. Para decidir, descreva as alternativas sem embelezamento e compare direção, destinatários, efeitos prováveis, custos, condições de integridade e reversibilidade.\n\nUm quadro simples pode usar três níveis: coerente, possível com ajustes e incompatível por enquanto. Não transforme a classificação em julgamento moral de pessoas ou organizações. Registre incertezas e pergunte que informação mudaria a decisão. Uma escolha coerente pode ser adiar, reduzir escopo, pedir parceria, cobrar condições ou recusar. Recusa não é falta de propósito; pode ser a forma de preservar qualidade, autonomia e sustentabilidade. Da mesma forma, aceitar uma alternativa provisória não é traição automática, desde que o desvio seja nomeado e tenha critério de encerramento.\n\nConsidere efeitos de segunda ordem. Uma ação que entrega conteúdo gratuito pode ampliar acesso, mas também criar dependência de trabalho invisível; uma campanha que dá visibilidade a um tema pode expor pessoas; uma parceria pode ampliar alcance e comprometer independência. Quando houver dados pessoais ou registros de participantes, adote prudência: a LGPD e as orientações da ANPD destacam finalidade, necessidade, segurança e medidas técnicas e administrativas adequadas. Isso não substitui análise específica nem assessoria jurídica. O exercício é aprender a fazer escolhas proporcionais, com alternativas e revisão, em vez de usar a palavra propósito para justificar qualquer oportunidade.",
+      "activity": "Em 30 minutos, escolha uma decisão real com três alternativas. Compare-as em uma matriz com direção, destinatários, efeitos, custos, integridade, reversibilidade e informação faltante. Produto observável: matriz preenchida, decisão provisória, uma condição de negociação e uma regra clara de recusa ou revisão.",
+      "book_prompt": "No registro 6 do seu Book, compare três alternativas reais usando propósito, destinatários, efeitos, custos, limites, privacidade, alianças e reversibilidade. Decida entre aceitar, ajustar, adiar ou recusar, explicando a evidência e a condição de integridade; registre o próximo passo e o critério que fará você revisar a escolha.",
+      "quiz": {
+        "question": "Qual decisão demonstra propósito como critério prático?",
+        "options": [
+          "Aceitar toda oportunidade que use palavras como impacto, cuidado ou transformação.",
+          "Recusar uma parceria que exige exposição não autorizada, embora amplie muito o alcance.",
+          "Escolher a alternativa mais visível para tornar a marca pessoal mais conhecida.",
+          "Manter qualquer compromisso assumido, mesmo quando as condições originais mudaram."
+        ],
+        "answer_index": 1,
+        "explanation": "A decisão aplica uma condição de integridade e reconhece que alcance não compensa violação de privacidade ou autonomia. As outras confundem linguagem com coerência, priorizam visibilidade ou tratam compromisso como imutável."
+      },
+      "references": [
+        {
+          "label": "Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte — ANPD",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Material oficial com orientações e recursos de segurança da informação para operações de pequeno porte; usado como referência de cuidado, não como checklist jurídico exaustivo."
+        },
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (LGPD) — Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Fonte oficial para princípios de finalidade, necessidade, transparência, segurança e prevenção aplicáveis à reflexão sobre registros e participantes."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Carta de propósito revisável: legado, conteúdo e sustentabilidade",
+      "outcome": "Carta de propósito datada e revisável, com contribuição, princípios, destinatários, limites, escolhas, legado e condições de continuidade.",
+      "lesson": "Uma carta de propósito revisável é um compromisso de orientação, não um juramento de identidade. Ela reúne a história que você examinou, os valores que traduziu em ações, as necessidades que escutou, as forças e limites que reconheceu e as escolhas que decidiu fazer. A carta pode ser pessoal, institucional ou compartilhada por um grupo, mas precisa deixar claro quem fala, para quem, em que horizonte e com quais condições. Uma frase forte não compensa evidência fraca; o documento deve mostrar de onde vieram suas afirmações.\n\nOrganize a carta em sete blocos: contexto e origem; contribuição oferecida; pessoas ou sistemas destinatários; princípios em ação; limites e recusas; próximos compromissos; revisão e legado. No bloco de legado, não prometa permanência da sua autoria. Pergunte o que precisa continuar útil quando você não estiver presente: critérios, memória, conteúdo acessível, relações de confiança, formação de outras pessoas ou capacidade de interromper uma prática danosa. Sustentabilidade institucional inclui recursos, governança, cuidado com dados, distribuição de conhecimento e possibilidade de sucessão, não apenas crescimento ou visibilidade.\n\nA revisão é parte da carta, não uma falha. Defina uma data ou evento de revisão, evidências que serão observadas e quem poderá contestar a formulação. Se a carta orientar uma instituição, publique somente o necessário e combine como mudanças serão registradas. Ao usar relatos, imagens ou dados de pessoas, confirme autorização e proteja informações; as fontes oficiais consultadas sobre LGPD e segurança ajudam a lembrar que finalidade, necessidade e prevenção são responsabilidades concretas. Esta sessão encerra o percurso com uma direção suficientemente clara para uma próxima decisão e suficientemente humilde para mudar diante de contexto, aprendizado e vozes afetadas.",
+      "activity": "Em 35 minutos, escreva uma carta de 400 a 700 palavras com os sete blocos indicados. Leia em voz alta e marque frases que prometem demais, escondem custos ou não indicam destinatários. Produto observável: carta datada, uma versão editada, três critérios de revisão e uma lista de conteúdo que deliberadamente não será coletado ou publicado.",
+      "book_prompt": "No registro 7 do seu Book, consolide história, valores, necessidades, capacidades, limites e escolhas em uma carta datada de propósito. Inclua contribuição, destinatários, princípios, recusas, legado, sustentabilidade e critérios de revisão; decida o primeiro compromisso aplicável, descreva o próximo passo com prazo e indique quais evidências ou vozes poderiam mudar a carta.",
+      "quiz": {
+        "question": "O que caracteriza uma carta de propósito revisável e sustentável?",
+        "options": [
+          "Uma declaração definitiva que preserve a mesma identidade e direção para sempre.",
+          "Uma promessa ampla de impacto, sem limites para não reduzir a ambição do legado.",
+          "Um texto datado que conecta evidências, princípios, limites, compromissos e revisão.",
+          "Um manifesto de marca que substitui escuta, governança e cuidado com informações."
+        ],
+        "answer_index": 2,
+        "explanation": "A carta revisável conecta os registros a compromissos concretos, explicita limites e prevê evidências, vozes e datas de revisão. As demais fecham a identidade, removem limites ou trocam responsabilidade por manifesto."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (LGPD) — Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Fonte oficial para orientar cautela com finalidade, necessidade, transparência, segurança, prevenção e responsabilização em registros de pessoas."
+        },
+        {
+          "label": "Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte — ANPD",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Material oficial para apoiar práticas básicas de segurança da informação e proteção de registros em contextos pequenos."
+        }
+      ]
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: carta de propósito, escolhas e legado",
+    "challenge": "Integre os sete registros do Book para produzir uma carta de propósito revisável. Mostre como sua história informa uma contribuição, como valores viram critérios, quais necessidades e vozes delimitam o contexto, que forças e limites definem o escopo, quais escolhas são coerentes e como conteúdo, legado e sustentabilidade institucional serão cuidados. Não trate propósito como diagnóstico, promessa de impacto garantido, plano de negócio ou obrigação de disponibilidade permanente.",
+    "deliverable": "Entregue uma carta de propósito datada de 2 a 4 páginas, com resposta principal de no mínimo 150 caracteres, integrando os sete registros: história e contribuição; valores em ação; necessidades e contexto; força e limites; formulação de propósito; escolhas coerentes; e carta revisável. Inclua pelo menos quatro evidências concretas, destinatários, dois princípios traduzidos em ações, uma recusa ou limite, uma escolha atual, um compromisso de conteúdo ou legado, condições de sustentabilidade, cuidados de privacidade e um critério de revisão. Acrescente uma justificativa separada de no mínimo 80 caracteres explicando por que o primeiro compromisso é proporcional às evidências, às necessidades escutadas e aos limites reconhecidos.",
+    "rubric": [
+      "Integração e evidência: conecta os sete registros, distingue fatos de interpretações, identifica destinatários e sustenta a formulação com exemplos concretos, sem grandiosidade não demonstrada.",
+      "Coerência e responsabilidade: transforma valores, necessidades, forças e limites em uma escolha e um compromisso aplicáveis, reconhece custos, recusas, privacidade e dependências institucionais.",
+      "Revisabilidade e sustentabilidade: define data ou condição de revisão, evidências e vozes que podem alterar a carta, além de indicar como conteúdo, legado, recursos e continuidade serão cuidados."
+    ]
+  }
+}

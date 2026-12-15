@@ -1,0 +1,22 @@
+{
+  "number": 5,
+  "title": "Responsabilidades e sucessão",
+  "outcome": "Quadro de responsabilidades, autoridade, substituição e critérios de decisão para que o legado não dependa de uma única pessoa.",
+  "lesson": "Continuidade não é apenas deixar arquivos; é deixar claro quem pode cuidar deles, quem pode decidir sobre acesso e quem deve ser consultado. Responsabilidade significa uma tarefa delimitada, como verificar a integridade de uma cópia ou responder a um pedido de correção. Autoridade é a permissão para agir naquela tarefa. Consulta é ouvir alguém afetado ou detentor de conhecimento, sem necessariamente transferir a decisão. Misturar esses papéis cria tanto abandono quanto concentração indevida.\n\nMonte uma matriz com item ou decisão, responsável primário, substituto, autoridade, pessoa a consultar, informação necessária, limite e data de revisão. Evite escolher alguém apenas por proximidade afetiva ou disponibilidade atual. Pergunte se a pessoa entende o compromisso, tem acesso ao suporte e pode recusar. Para conhecimento comunitário, a sucessão pode ser compartilhada: duas pessoas aprendem o contexto, uma instituição guarda cópia e um grupo define condições de uso. Para uma coleção íntima, a melhor continuidade talvez seja um guardião restrito e uma instrução de não publicação.\n\nSucessão não é delegação irreversível nem autorização para alterar a história em nome do autor. Defina o que pode ser corrigido, o que requer consulta e o que deve permanecer lacrado. Inclua uma rota para ausência, conflito de interesses, incapacidade técnica ou mudança de contexto. Conversas sobre morte, afastamento ou encerramento podem ser sensíveis; convide participantes, respeite o tempo e não pressione ninguém a revelar informações. Este curso não substitui testamento, contrato, procuração, política institucional ou aconselhamento profissional. Seu produto é um arranjo conversável e revisável que reduz dependência sem fingir resolver direitos ou obrigações legais.",
+  "activity": "Em 30 minutos, escolha três decisões de continuidade e preencha uma matriz com responsável, substituto, autoridade, consulta, limite e revisão. Converse ou simule uma conversa de consentimento do substituto. Produto: matriz de sucessão com três linhas, uma recusa ou lacuna registrada e uma regra de escalonamento para conflito.",
+  "book_prompt": "No registro 5 do seu Book, escolha três decisões de continuidade e nomeie responsável, substituto, autoridade, pessoa a consultar, informação necessária, limite e revisão. Registre a evidência de disponibilidade ou a lacuna, a decisão de convidar ou não cada pessoa e o próximo passo. Explique quais questões devem ser confirmadas por instrumento ou orientação profissional.",
+  "quiz": {
+    "question": "Qual arranjo reduz dependência sem concentrar poder indevido?",
+    "options": [
+      "Uma pessoa decide tudo, inclusive publicar materiais de terceiros.",
+      "Um responsável e um substituto conhecem limites, consultas e critérios de revisão.",
+      "Qualquer pessoa com a senha pode alterar o acervo para mantê-lo atualizado.",
+      "Nenhuma responsabilidade é registrada para preservar espontaneidade futura."
+    ],
+    "answer_index": 1,
+    "explanation": "Responsável, substituto, limites, consultas e revisão tornam a continuidade praticável sem autorizar mudanças ilimitadas. As demais concentram poder, confundem acesso técnico com autoridade ou deixam o legado sem cuidado definido."
+  },
+  "references": [],
+  "course_id": "curso-10",
+  "course_title": "Legado, Memória e Continuidade"
+}

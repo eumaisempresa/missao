@@ -1,0 +1,22 @@
+{
+  "number": 1,
+  "title": "Perguntas e lacunas: antes de procurar, delimitar",
+  "outcome": "Transformar uma intenção ampla de conteúdo em pergunta delimitada, público, escopo, termos de busca e lacunas explicitamente registradas.",
+  "lesson": "Curadoria começa antes da busca. Quando alguém decide produzir um texto sobre “sustentabilidade”, “memória institucional” ou “educação”, ainda não existe uma pergunta suficientemente delimitada. Há um campo de possibilidades, com públicos, finalidades e riscos diferentes. Uma pergunta operacional explicita quem precisa saber o quê, para qual decisão ou compreensão, em qual contexto e até onde a resposta deve ir. “Quais práticas de preservação de memória são viáveis para um arquivo comunitário sem expor dados pessoais?” orienta uma busca muito diferente de “o que é memória?”. A delimitação não empobrece o repertório; ela evita acumular links sem critério.\n\n\n\nUse um quadro com cinco elementos: pergunta principal, público afetado, finalidade do conteúdo, termos e sinônimos, e o que ainda não se sabe. Inclua também uma hipótese inicial, marcada como hipótese, e um limite de escopo. A hipótese ajuda a procurar evidência que confirme ou contrarie uma expectativa, mas não deve virar conclusão antecipada. Registre vocabulário alternativo, inclusive termos usados por grupos diferentes; isso reduz o risco de pesquisar apenas com a linguagem de quem já domina o tema. Quando a pergunta envolver pessoas, cultura, território ou vulnerabilidade, acrescente quais danos poderiam resultar de uma resposta simplista.\n\n\n\nUma lacuna não é um fracasso da pesquisa. É uma informação sobre o que ainda não foi localizado, medido ou compreendido. Diferencie “não encontrei” de “não existe evidência” e “não tenho competência para concluir”. A decisão de publicar pode ser adiada, estreitada ou assumida como exploratória. Na prática, escolha uma pergunta real de um conteúdo futuro, produza três versões mais específicas e compare o que cada uma permitiria afirmar. Evite usar esta etapa para planejar calendário, produtividade ou negócio; o foco é a responsabilidade intelectual e institucional do que será compartilhado. Uma boa delimitação já antecipa qual evidência seria suficiente, insuficiente ou contraditória.",
+  "activity": "Em 30 minutos, escolha um tema institucional real e preencha um mapa com pergunta principal, público, finalidade, contexto, seis termos ou sinônimos, hipótese inicial, limite de escopo e pelo menos três lacunas. Reescreva a pergunta em três níveis de especificidade e selecione uma versão final. Produto observável: uma folha de escopo com justificativa da escolha e riscos de uma resposta simplista.",
+  "book_prompt": "No registro 1 do seu Book, documente uma pergunta real de conteúdo, o público afetado, a finalidade, o contexto, termos de busca, hipótese inicial, limite de escopo e lacunas ainda abertas. Compare três formulações e explique qual decisão de delimitação você tomou, qual evidência pretende procurar e qual será o próximo passo concreto para testar ou revisar a pergunta.",
+  "quiz": {
+    "question": "Qual formulação transforma melhor um tema amplo em pergunta de curadoria investigável?",
+    "options": [
+      "Quais práticas de preservação de memória reduzem exposição de dados em arquivos comunitários?",
+      "O que toda instituição deveria saber sobre memória e sustentabilidade?",
+      "Como produzir conteúdo interessante sobre arquivos, pessoas e histórias?",
+      "Por que a memória institucional é sempre essencial para qualquer projeto? em qualquer situação semelhante"
+    ],
+    "answer_index": 0,
+    "explanation": "A formulação delimita objeto, contexto e aspecto a investigar, permitindo buscar evidências e reconhecer limites. As demais permanecem genéricas, pressupõem uma conclusão ou usam critérios vagos que não orientam uma checagem responsável."
+  },
+  "references": [],
+  "course_id": "curso-05",
+  "course_title": "Repertório, Curadoria e Ética do Conteúdo"
+}

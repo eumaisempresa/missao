@@ -1,0 +1,22 @@
+{
+  "number": 2,
+  "title": "Públicos e contexto",
+  "outcome": "Mapa de públicos prioritários, afetados, parceiros e ausentes, com contexto e lacunas de participação explicitados.",
+  "lesson": "Uma missão nunca age sobre um público abstrato. Ela encontra pessoas situadas em territórios, instituições, relações de poder, repertórios culturais e condições materiais diferentes. “Beneficiários” pode esconder quem decide, quem participa, quem executa, quem sustenta o esforço e quem absorve efeitos não planejados. O público prioritário é aquele cuja condição a missão pretende transformar; públicos afetados incluem também parceiros, trabalhadores, famílias, comunidades vizinhas, órgãos públicos e pessoas que podem enfrentar riscos ou exclusão.\n\nConstrua um mapa de públicos com quatro perguntas: quem vive o problema; quem tem conhecimento situado; quem pode abrir ou bloquear caminhos; e quem pode sofrer efeitos não intencionais? Não trate uma entrevista como representação de toda uma comunidade. Registre como a informação foi obtida, o que permanece desconhecido e quais vozes não conseguiram participar. Contexto inclui idioma, acessibilidade, horários, renda, conectividade, segurança, raça, gênero, idade e relações institucionais, mas não autoriza inferir características individuais a partir de categorias amplas.\n\nUma iniciativa de leitura pode alcançar adultos com internet estável e deixar de fora quem mais precisa de apoio. Um programa de memória local pode fortalecer pertencimento e, se não houver cuidado, expor histórias pessoais ou disputar narrativas entre grupos. Por isso, a decisão não é apenas “para quem faremos”; é “com quem aprenderemos, quem autoriza, quem pode recusar e como distribuiremos benefícios e encargos”. Desenhe o contexto como hipótese revisável, definindo um próximo passo de escuta ou observação que seja proporcional, voluntário e atento à assimetria de poder.",
+  "activity": "Em 30 minutos, mapeie cinco públicos, seus interesses, poder de decisão, possíveis encargos e formas éticas de escuta. Produto: quadro com fontes, vozes ausentes e uma decisão sobre quem será consultado antes de avançar.",
+  "book_prompt": "No registro 2 do seu Book, descreva públicos prioritários e afetados, contexto, vozes ausentes e evidência de como cada grupo foi identificado. Registre a decisão de escuta, o próximo passo voluntário e como você evitará representar uma comunidade inteira por poucos relatos.",
+  "quiz": {
+    "question": "Qual prática produz um mapa de públicos mais responsável?",
+    "options": [
+      "Definir o público apenas pela faixa etária e pelo canal usado na campanha.",
+      "Tratar participantes atuais como representantes automáticos de toda a comunidade.",
+      "Priorizar quem confirma a solução e retirar do mapa quem apresenta objeções.",
+      "Distinguir públicos, registrar ausências e investigar quem recebe custos ou riscos."
+    ],
+    "answer_index": 3,
+    "explanation": "Essa prática amplia a análise para participação, ausência, custos e riscos, evitando que categorias ou participantes convenientes substituam a diversidade contextual. As demais simplificam identidades, silenciam divergências ou confundem amostra com representação."
+  },
+  "references": [],
+  "course_id": "curso-03",
+  "course_title": "Transformação e Impacto da Missão"
+}

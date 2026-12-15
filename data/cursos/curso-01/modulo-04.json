@@ -1,0 +1,28 @@
+{
+  "number": 4,
+  "title": "Força e limites: capacidade situada, responsabilidade compartilhada",
+  "outcome": "Inventário de capacidades demonstradas, apoios, limites de transferência e riscos de assumir responsabilidades indevidas.",
+  "lesson": "Uma força de contribuição não é uma característica mágica nem uma obrigação de estar disponível. É uma capacidade demonstrada em determinado contexto, com recursos e apoios que ajudaram a produzir um efeito. Facilitar uma conversa, traduzir um assunto, cuidar de uma relação, pesquisar, articular pessoas ou sustentar uma pergunta difícil são exemplos diferentes de força. Descreva a situação, a ação, o resultado e o que tornou a ação possível. Assim você evita tanto a falsa modéstia quanto a autopromoção sem evidência.\n\nTodo recurso tem limites de transferência. Uma pessoa pode ser excelente em acolher pequenos grupos e não ter condições de atuar em crise; pode saber pesquisar e não estar autorizada a oferecer orientação profissional; pode mobilizar voluntários e ainda depender de uma instituição para garantir continuidade. Limites não diminuem a contribuição: eles informam escopo, pedem colaboração e protegem quem recebe a ação. Inclua também riscos de poder, conflito de interesse, exposição e dependência. Contribuir não autoriza decidir sozinho sobre a vida de outras pessoas.\n\nA sustentabilidade institucional aparece quando a contribuição não depende de heroísmo individual. Pergunte que conhecimento precisa ser compartilhado, qual decisão deve permanecer com a comunidade, que recurso precisa de manutenção e como uma iniciativa pode parar sem deixar dano. A ONU apresenta os Objetivos de Desenvolvimento Sustentável como uma agenda de ação coletiva, instituições responsáveis e parcerias; isso reforça que legado não é apenas marca pessoal. Use essa referência como horizonte, não como selo para qualquer projeto. Um propósito maduro inclui o que você faz, o que não faz, quem participa e como o impacto será revisto.",
+  "activity": "Em 30 minutos, escolha três episódios de capacidade demonstrada e registre situação, ação, efeito, apoio, limite de transferência e risco. Para um deles, desenhe uma continuidade que envolva outra pessoa ou instituição sem transferir a ela uma obrigação não combinada. Produto observável: inventário de três linhas e um plano de colaboração de cinco passos.",
+  "book_prompt": "No registro 4 do seu Book, documente três capacidades demonstradas com evidências, apoios, limites de transferência e riscos de poder ou dependência. Decida qual capacidade pode servir ao propósito sem heroísmo, indique quem precisa participar, descreva o próximo passo de colaboração e defina um sinal de que o escopo ficou grande demais.",
+  "quiz": {
+    "question": "Qual descrição trata força e limite de modo responsável?",
+    "options": [
+      "Reconhecer limites enfraquece o legado, então é melhor aceitar toda oportunidade.",
+      "Como sei escutar, posso assumir qualquer situação que envolva sofrimento humano.",
+      "Meu resultado anterior prova que consigo repetir a mesma contribuição sem recursos externos.",
+      "Facilitei uma reunião com apoio de uma colega, mas não devo conduzir casos que exigem especialista."
+    ],
+    "answer_index": 3,
+    "explanation": "A formulação liga capacidade a contexto, apoio e limite de escopo, evitando promessas indevidas. As demais transformam uma habilidade em autorização ilimitada, ignoram dependências ou tratam limite como fraqueza."
+  },
+  "references": [
+    {
+      "label": "Objetivos de Desenvolvimento Sustentável — Nações Unidas",
+      "url": "https://sdgs.un.org/goals",
+      "description": "Fonte oficial sobre a Agenda 2030, ação coletiva, instituições responsáveis e parcerias para o desenvolvimento sustentável."
+    }
+  ],
+  "course_id": "curso-01",
+  "course_title": "Propósito e Princípios de Contribuição"
+}

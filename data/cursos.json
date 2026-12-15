@@ -1,0 +1,272 @@
+[
+  {
+    "course_id": "curso-01",
+    "slug": "proposito-e-principios-de-contribuicao",
+    "title": "Propósito e Princípios de Contribuição",
+    "summary": "Um percurso aplicado para reconhecer contribuições, transformar valores em critérios, compreender necessidades e contexto, delimitar força e responsabilidade, formular propósito e convertê-lo em escolhas coerentes e uma carta revisável.",
+    "objective": "Ao final, produzir uma carta de propósito revisável, fundamentada em sete registros progressivos, que conecte história, valores, necessidades, capacidades, limites, escolhas e sustentabilidade institucional sem reduzir propósito a cargo, produtividade ou empreendimento.",
+    "estimated_workload_hours": 9,
+    "final_assessment": {
+      "title": "Mini-prova: carta de propósito, escolhas e legado",
+      "challenge": "Integre os sete registros do Book para produzir uma carta de propósito revisável. Mostre como sua história informa uma contribuição, como valores viram critérios, quais necessidades e vozes delimitam o contexto, que forças e limites definem o escopo, quais escolhas são coerentes e como conteúdo, legado e sustentabilidade institucional serão cuidados. Não trate propósito como diagnóstico, promessa de impacto garantido, plano de negócio ou obrigação de disponibilidade permanente.",
+      "deliverable": "Entregue uma carta de propósito datada de 2 a 4 páginas, com resposta principal de no mínimo 150 caracteres, integrando os sete registros: história e contribuição; valores em ação; necessidades e contexto; força e limites; formulação de propósito; escolhas coerentes; e carta revisável. Inclua pelo menos quatro evidências concretas, destinatários, dois princípios traduzidos em ações, uma recusa ou limite, uma escolha atual, um compromisso de conteúdo ou legado, condições de sustentabilidade, cuidados de privacidade e um critério de revisão. Acrescente uma justificativa separada de no mínimo 80 caracteres explicando por que o primeiro compromisso é proporcional às evidências, às necessidades escutadas e aos limites reconhecidos.",
+      "rubric": [
+        "Integração e evidência: conecta os sete registros, distingue fatos de interpretações, identifica destinatários e sustenta a formulação com exemplos concretos, sem grandiosidade não demonstrada.",
+        "Coerência e responsabilidade: transforma valores, necessidades, forças e limites em uma escolha e um compromisso aplicáveis, reconhece custos, recusas, privacidade e dependências institucionais.",
+        "Revisabilidade e sustentabilidade: define data ou condição de revisão, evidências e vozes que podem alterar a carta, além de indicar como conteúdo, legado, recursos e continuidade serão cuidados."
+      ]
+    },
+    "module_files": [
+      "cursos/curso-01/modulo-01.json",
+      "cursos/curso-01/modulo-02.json",
+      "cursos/curso-01/modulo-03.json",
+      "cursos/curso-01/modulo-04.json",
+      "cursos/curso-01/modulo-05.json",
+      "cursos/curso-01/modulo-06.json",
+      "cursos/curso-01/modulo-07.json"
+    ]
+  },
+  {
+    "course_id": "curso-02",
+    "slug": "escuta-publicos-e-necessidades-reais",
+    "title": "Escuta, Públicos e Necessidades Reais",
+    "summary": "Percurso prático para compreender públicos em contexto, formular perguntas abertas, escutar com voluntariedade, ampliar acessibilidade, proteger dados, organizar achados sem exposição e transformar necessidades em decisões institucionais responsáveis.",
+    "objective": "Ao final, produzir um mapa revisável de públicos e necessidades reais baseado em sete registros de escuta, conectando evidências, acessibilidade, consentimento, proteção, divergências, decisões de propósito e próximos passos sem expor pessoas ou prometer efeitos automáticos.",
+    "estimated_workload_hours": 9,
+    "final_assessment": {
+      "title": "Mini-prova: mapa de necessidades e decisão institucional responsável",
+      "challenge": "Use os sete registros do Book para integrar uma situação real de escuta: públicos e contexto, perguntas abertas, participação voluntária, acessibilidade, consentimento, proteção, síntese sem exposição e mapa de necessidades ligado a decisão de propósito ou legado. Diferencie evidência, interpretação, lacuna e promessa; inclua devolutiva e próximo passo revisável.",
+      "deliverable": "Entregue resposta integrada de pelo menos 150 caracteres e justificativa separada de pelo menos 80 caracteres. Inclua os sete registros, quatro evidências situadas, uma divergência, duas lacunas, cuidados de privacidade, decisão, próximo passo, devolutiva e critério de revisão.",
+      "rubric": [
+        "Contexto e evidência: integra os sete registros, situa públicos e necessidades, distingue evidência de interpretação e explicita divergências e lacunas.",
+        "Cuidado e acessibilidade: demonstra voluntariedade, adaptações escolhidas com participantes, finalidade proporcional, proteção de dados e síntese sem reidentificação.",
+        "Decisão e revisão: conecta o mapa a decisão de propósito ou legado, declara limites e devolutiva, e define próximo passo e critérios para revisar ou interromper."
+      ]
+    },
+    "module_files": [
+      "cursos/curso-02/modulo-01.json",
+      "cursos/curso-02/modulo-02.json",
+      "cursos/curso-02/modulo-03.json",
+      "cursos/curso-02/modulo-04.json",
+      "cursos/curso-02/modulo-05.json",
+      "cursos/curso-02/modulo-06.json",
+      "cursos/curso-02/modulo-07.json"
+    ]
+  },
+  {
+    "course_id": "curso-03",
+    "slug": "transformacao-e-impacto-da-missao",
+    "title": "Transformação e Impacto da Missão",
+    "summary": "Percurso autoral para transformar propósito em uma hipótese de impacto revisável, conectando problema, públicos, cadeia de transformação, premissas, evidências, limites e sustentabilidade institucional sem confundir atividade com mudança ou prometer efeitos.",
+    "objective": "Ao final, produzir um mapa de impacto revisável baseado nos sete registros do Book, com problema e resultado delimitados, públicos e contexto, cadeia de transformação, premissas, sinais e evidências, limites, efeitos indesejados, decisão proporcional e critérios explícitos para adaptação, pausa ou encerramento.",
+    "estimated_workload_hours": 9,
+    "final_assessment": {
+      "title": "Mini-prova: mapa de impacto revisável da missão",
+      "challenge": "Integre os sete registros do Book para analisar uma missão real ou uma iniciativa institucional escolhida por você. Formule problema e resultado, situe públicos e contexto, conecte a cadeia de transformação, explicite premissas, selecione sinais e evidências, reconheça limites e efeitos indesejados e proponha uma decisão revisável. Não apresente o mapa como prova de causalidade, diagnóstico social, parecer jurídico ou promessa de legado.",
+      "deliverable": "Entregue um mapa de impacto datado de 2 a 4 páginas, ou equivalente visual, com resposta de no mínimo 150 caracteres e justificativa separada de no mínimo 80 caracteres. Integre os sete registros: problema e resultado; públicos e contexto; cadeia; premissas; sinais e evidências; limites e efeitos indesejados; mapa revisável. Inclua ao menos quatro evidências concretas, fontes e lacunas, vozes ausentes, cuidados de privacidade quando houver dados pessoais, uma decisão, próximo passo, critério de revisão, sinal de pausa e o que faria você mudar de ideia.",
+      "rubric": [
+        "Evidência e coerência: integra os sete registros, distingue atividades, resultados, hipóteses e causalidade, e conecta afirmações a observações, fontes e lacunas.",
+        "Responsabilidade e cuidado: identifica públicos afetados, custos, privacidade, limites e efeitos indesejados, propondo prevenção, mitigação ou pausa proporcional.",
+        "Revisabilidade e sustentabilidade: define decisão, próximo passo, critério de revisão e condição de mudança, preservando confiança, recursos institucionais e possibilidade de encerramento."
+      ]
+    },
+    "module_files": [
+      "cursos/curso-03/modulo-01.json",
+      "cursos/curso-03/modulo-02.json",
+      "cursos/curso-03/modulo-03.json",
+      "cursos/curso-03/modulo-04.json",
+      "cursos/curso-03/modulo-05.json",
+      "cursos/curso-03/modulo-06.json",
+      "cursos/curso-03/modulo-07.json"
+    ]
+  },
+  {
+    "course_id": "curso-04",
+    "slug": "narrativa-identidade-e-posicionamento",
+    "title": "Narrativa, Identidade e Posicionamento",
+    "summary": "Percurso autoral para transformar propósito, legado e práticas em narrativa institucional honesta e revisável, sem confundir posicionamento com gestão operacional.",
+    "objective": "Ao final, produzir manifesto narrativo integrado, apoiado por evidências, consentimentos, limites e revisão.",
+    "estimated_workload_hours": 9,
+    "final_assessment": {
+      "title": "Mini-prova: manifesto narrativo integrado",
+      "challenge": "Use os sete registros do Book para produzir um manifesto narrativo aplicável a uma iniciativa, coletivo ou frente institucional real. Conecte identidade e promessa honesta, público e contexto, mensagem central, histórias com consentimento, voz, coerência entre frentes e sustentabilidade institucional. Diferencie evidência, interpretação e aspiração; reconheça tensões e limites; não apresente o texto como assessoria jurídica, financeira ou diagnóstico.",
+      "deliverable": "Entregue um manifesto narrativo datado de 2 a 4 páginas, com resposta principal de no mínimo 150 caracteres, integrando os sete registros: identidade e promessa; público e contexto; mensagem central; história autorizada, anonimizada ou fictícia; guia de voz; mapa de coerência; e manifesto revisável. Inclua ao menos quatro evidências concretas, uma tensão institucional, limites explícitos, decisão de publicação ou revisão e próximo passo. Acrescente uma justificativa separada de no mínimo 80 caracteres explicando por que a narrativa é proporcional às evidências, aos consentimentos e às condições de sustentabilidade.",
+      "rubric": [
+        "Integração e evidência: conecta os sete registros, distingue fatos, interpretações e aspirações e formula promessa e mensagem adequadas ao público e contexto.",
+        "Cuidado e responsabilidade: trata histórias, autoria, consentimento, privacidade, voz e tensões institucionais com limites concretos, sem promessas indevidas.",
+        "Aplicação e revisão: transforma a narrativa em decisão, convite e próximo passo verificáveis, explicita condições de sustentabilidade e define quando novas evidências poderão alterar o manifesto."
+      ]
+    },
+    "module_files": [
+      "cursos/curso-04/modulo-01.json",
+      "cursos/curso-04/modulo-02.json",
+      "cursos/curso-04/modulo-03.json",
+      "cursos/curso-04/modulo-04.json",
+      "cursos/curso-04/modulo-05.json",
+      "cursos/curso-04/modulo-06.json",
+      "cursos/curso-04/modulo-07.json"
+    ]
+  },
+  {
+    "course_id": "curso-05",
+    "slug": "repertorio-curadoria-e-etica-do-conteudo",
+    "title": "Repertório, Curadoria e Ética do Conteúdo",
+    "summary": "Um percurso prático para transformar perguntas em repertório confiável, contextualizado e responsável. O curso acompanha a seleção de fontes, checagem, direitos autorais, privacidade, consentimento, inteligência artificial e revisão humana até a criação de uma política de curadoria aplicável à sustentabilidade institucional.",
+    "objective": "Ao final, produzir um dossiê de curadoria de conteúdo com pergunta delimitada, fontes avaliadas, checagens documentadas, contexto, decisões sobre direitos autorais, privacidade e consentimento, registro de uso de inteligência artificial, revisão humana e uma política institucional curta de curadoria.",
+    "estimated_workload_hours": 9,
+    "final_assessment": {
+      "title": "Mini-prova: dossiê de curadoria ética e política institucional",
+      "challenge": "Integre os sete registros do Book para avaliar uma proposta real de conteúdo institucional. Delimite a pergunta e as lacunas; selecione e compare fontes; cheque uma afirmação; resolva direitos autorais; avalie privacidade e consentimento; documente eventual uso de IA e revisão humana; e transforme as decisões em uma política de curadoria breve, revisável e coerente com propósito, legado e sustentabilidade institucional. Não trate a entrega como parecer jurídico, financeiro ou diagnóstico.",
+      "deliverable": "Entregue um dossiê de 3 a 5 páginas, ou equivalente digital, com resposta principal de no mínimo 150 caracteres e justificativa separada de no mínimo 80 caracteres. Integre os sete registros: pergunta e lacunas; matriz de fontes; ficha de checagem e contexto; auditoria de direitos autorais; mapa de privacidade e consentimento; protocolo de IA e revisão humana; política de curadoria. Inclua ao menos uma decisão de publicar, editar, restringir ou retirar, evidências que a sustentem, incertezas, próximo passo, versão e data de revisão. Identifique claramente quais afirmações são fatos, inferências ou hipóteses e indique o que faria você mudar de decisão.",
+      "rubric": [
+        "Evidência e contexto: delimita a pergunta, usa fontes adequadas, registra checagem e diferencia fato, inferência, hipótese e lacuna, sem extrapolar o que os materiais permitem afirmar.",
+        "Direitos e cuidado: toma decisões concretas sobre autoria, licenças, privacidade, consentimento, minimização e segurança, reconhecendo limites e evitando exposição desnecessária.",
+        "Governança e revisão: documenta uso de IA e revisão humana, propõe política aplicável com rastreabilidade, correção e data de revisão, e explicita critérios que poderiam alterar a decisão."
+      ]
+    },
+    "module_files": [
+      "cursos/curso-05/modulo-01.json",
+      "cursos/curso-05/modulo-02.json",
+      "cursos/curso-05/modulo-03.json",
+      "cursos/curso-05/modulo-04.json",
+      "cursos/curso-05/modulo-05.json",
+      "cursos/curso-05/modulo-06.json",
+      "cursos/curso-05/modulo-07.json"
+    ]
+  },
+  {
+    "course_id": "curso-06",
+    "slug": "producao-acessibilidade-e-distribuicao",
+    "title": "Produção, Acessibilidade e Distribuição de Conteúdo",
+    "summary": "Um percurso prático para transformar propósito institucional em conteúdo claro, acessível, factual e distribuído com responsabilidade, preservando memória, participação e sustentabilidade editorial sem confundir alcance com valor.",
+    "objective": "Ao final, produzir um pacote editorial revisável com objetivo, pauta, roteiro, formatos acessíveis, revisão factual e inclusiva, plano de canais, critérios de resposta e rotina de revisão, apoiado em evidências e limites explícitos.",
+    "estimated_workload_hours": 9,
+    "final_assessment": {
+      "title": "Mini-prova: pacote editorial responsável e revisável",
+      "challenge": "Integre os sete registros do Book para transformar uma pauta real em um pacote editorial completo. Explique o propósito e o público, apresente pauta e roteiro, justifique formatos acessíveis, mostre revisão factual e inclusiva, escolha canais e salvaguardas de distribuição, defina como avaliar resposta sem vaidade e proponha uma rotina editorial revisável. A proposta deve declarar limites, incertezas, proteção de dados e o que faria você suspender ou corrigir a publicação.",
+      "deliverable": "Entregue um pacote editorial datado de 4 a 7 páginas, ou equivalente digital, com resposta principal de no mínimo 150 caracteres e justificativa separada de no mínimo 80 caracteres. Integre os sete registros: objetivo; pauta e roteiro; formatos e acessibilidade; revisão factual e inclusiva; canais e distribuição responsável; avaliação da resposta; rotina revisável. Inclua pelo menos quatro evidências concretas, fontes com URL quando pertinentes, uma decisão de publicação, um próximo passo, critérios de pausa ou correção e uma explicação de como reduzir dados e preservar privacidade. A justificativa deve explicar por que as escolhas são proporcionais ao propósito, ao público e aos riscos, sem oferecer assessoria jurídica, financeira ou diagnóstico.",
+      "rubric": [
+        "Coerência editorial: conecta propósito, pauta, roteiro, formato e canal a um público e uma contribuição definidos, com exemplos e evidências concretas.",
+        "Acesso e responsabilidade: demonstra adaptações acessíveis, revisão factual e inclusiva, minimização de dados, transparência, moderação e limites claramente reconhecidos.",
+        "Aprendizagem e continuidade: propõe sinais de resposta ligados ao objetivo, decisões de ajuste, critérios de pausa ou correção e rotina compartilhada que pode ser revisada."
+      ]
+    },
+    "module_files": [
+      "cursos/curso-06/modulo-01.json",
+      "cursos/curso-06/modulo-02.json",
+      "cursos/curso-06/modulo-03.json",
+      "cursos/curso-06/modulo-04.json",
+      "cursos/curso-06/modulo-05.json",
+      "cursos/curso-06/modulo-06.json",
+      "cursos/curso-06/modulo-07.json"
+    ]
+  },
+  {
+    "course_id": "curso-07",
+    "slug": "comunidade-redes-e-parcerias-de-missao",
+    "title": "Comunidade, Redes e Parcerias de Missão",
+    "summary": "Percurso para transformar propósito em relações cuidadas, participação segura, acordos, parcerias íntegras, reparação e continuidade institucional, sem reduzir missão a negócio ou produtividade.",
+    "objective": "Produzir plano de rede e comunidade de 90 dias baseado nos sete registros, explicitando propósito, legado, mapa, convites, participação, acordos, parcerias, conflito, dados, responsabilidades e revisão.",
+    "estimated_workload_hours": 9,
+    "final_assessment": {
+      "title": "Mini-prova: plano integrado de rede e comunidade",
+      "challenge": "Integre os sete registros em plano autoral para uma missão real, mostrando vínculos, convites, participação, acordos, parcerias, conflito, reparação e continuidade. Reconheça limites, assimetrias, privacidade, incertezas e saída; não prometa efeitos nem apresente assessoria jurídica, financeira ou diagnóstico.",
+      "deliverable": "Entregue resposta de pelo menos 150 caracteres e justificativa separada de pelo menos 80. Integre mapa; convite; ambiente; acordo; parceria; conflito e reparação; plano de rede. Inclua propósito, quatro evidências, vozes ausentes, decisão de 90 dias, responsabilidades, dados, dignidade, pausa, reparação, próximo passo, revisão e o que mudaria sua decisão. Justifique por que escolhas são proporcionais às evidências e às pessoas afetadas.",
+      "rubric": [
+        "Integração e evidência: conecta os sete registros a fatos, contextos e vozes, distinguindo observação, hipótese, decisão e lacuna.",
+        "Cuidado e reciprocidade: propõe participação, acordos, parcerias e reparação com atenção a assimetrias, privacidade, dignidade, recusa, limites e saída.",
+        "Sustentabilidade e revisão: distribui responsabilidades, define ciclo de 90 dias, indicador relacional, pausa, devolutiva e evidências para revisar o plano."
+      ]
+    },
+    "module_files": [
+      "cursos/curso-07/modulo-01.json",
+      "cursos/curso-07/modulo-02.json",
+      "cursos/curso-07/modulo-03.json",
+      "cursos/curso-07/modulo-04.json",
+      "cursos/curso-07/modulo-05.json",
+      "cursos/curso-07/modulo-06.json",
+      "cursos/curso-07/modulo-07.json"
+    ]
+  },
+  {
+    "course_id": "curso-08",
+    "slug": "governanca-etica-e-responsabilidade-institucional",
+    "title": "Governança, Ética e Responsabilidade Institucional",
+    "summary": "Percurso prático para alinhar propósito, papéis, princípios, transparência, conflitos, proteção de dados, registros e prestação de contas, culminando em um protocolo de governança proporcional e revisável.",
+    "objective": "Ao final, produzir um protocolo institucional proporcional, sustentado por sete registros, que explicite papéis e decisões, princípios éticos, transparência, conflitos de interesse, proteção de dados, prestação de contas, resposta a riscos e critérios de revisão sem substituir orientação jurídica ou profissional.",
+    "estimated_workload_hours": 9,
+    "final_assessment": {
+      "title": "Mini-prova: protocolo integrado de governança institucional",
+      "challenge": "Use os sete registros do Book para construir um protocolo de governança proporcional para uma instituição real ou um caso plausível. Integre propósito, papéis e mandatos; análise ética; transparência; conflitos de interesse; proteção de dados; registro e prestação de contas; e um procedimento de revisão e resposta a riscos. Mostre como o protocolo seria aplicado a um cenário adverso e reconheça limites, lacunas e necessidade de orientação especializada quando pertinente.",
+      "deliverable": "Entregue um protocolo versionado de 3 a 5 páginas, ou equivalente digital editável, com resposta principal de ao menos 150 caracteres e justificativa separada de ao menos 80 caracteres. Inclua os sete registros do Book ou síntese rastreável deles; papéis, mandatos e critérios; princípios e impactos; plano de transparência; declaração e tratamento de conflitos; inventário proporcional de dados e salvaguardas; trilha de decisão e prestação de contas; canal de questionamento; cenário adverso; responsável, prazo e critério de revisão. Na justificativa, explique por que os controles são proporcionais às evidências, aos riscos e à capacidade institucional, sem afirmar conformidade jurídica automática.",
+      "rubric": [
+        "Integração e evidência: conecta os sete registros a decisões, critérios, fontes, impactos e lacunas, distinguindo fatos, hipóteses e limites sem prometer aconselhamento jurídico ou conformidade automática.",
+        "Proporcionalidade e proteção: define papéis, salvaguardas, transparência, conflitos, dados, resposta e prestação de contas de modo executável, com atenção a privacidade, poder e pessoas afetadas.",
+        "Revisão e responsabilidade: apresenta cenário de teste, responsáveis, prazos, canal de questionamento, evidências de acompanhamento e critérios concretos para corrigir, pausar ou revisar o protocolo."
+      ]
+    },
+    "module_files": [
+      "cursos/curso-08/modulo-01.json",
+      "cursos/curso-08/modulo-02.json",
+      "cursos/curso-08/modulo-03.json",
+      "cursos/curso-08/modulo-04.json",
+      "cursos/curso-08/modulo-05.json",
+      "cursos/curso-08/modulo-06.json",
+      "cursos/curso-08/modulo-07.json"
+    ]
+  },
+  {
+    "course_id": "curso-09",
+    "slug": "sustentabilidade-institucional-e-recursos",
+    "title": "Sustentabilidade Institucional e Recursos",
+    "summary": "Um percurso prático para reconhecer os custos de cumprir uma missão, avaliar apoios e dependências, proteger a independência institucional, dimensionar capacidade humana, construir cenários e reservas sem recomendações financeiras, prestar contas e formular um plano de continuidade revisável.",
+    "objective": "Ao final, produzir um plano institucional de continuidade de 2 a 4 páginas, baseado em sete registros, que conecte missão, custos, apoios, independência, capacidade de pessoas, cenários, prestação de contas e decisões de continuidade sem se confundir com gestão operacional de negócio ou aconselhamento financeiro.",
+    "estimated_workload_hours": 9,
+    "final_assessment": {
+      "title": "Mini-prova: continuidade institucional baseada em evidências",
+      "challenge": "Integre os sete registros do Book para analisar uma instituição, coletivo ou iniciativa real. Explique como a missão é cumprida, quais custos e dependências existem, como apoios e conflitos afetam a independência, qual capacidade humana está disponível, que cenários e reservas de margem importam, como a prestação de contas protegerá confiança e qual plano de continuidade será adotado. Diferencie evidência, hipótese e decisão; não ofereça recomendação financeira, jurídica ou diagnóstico.",
+      "deliverable": "Entregue um plano institucional de continuidade datado de 2 a 4 páginas, com resposta principal de no mínimo 150 caracteres e justificativa separada de no mínimo 80 caracteres. Integre os sete registros: mapa de custos da missão; fontes de apoio e condições; independência e conflitos; pessoas e carga; cenários e reservas não financeiras; prestação de contas; plano de continuidade. Inclua ao menos quatro evidências concretas, três prioridades, dois gatilhos, responsáveis ou instâncias de decisão, comunicação, limites de privacidade, uma não prioridade, próximo passo e critério de revisão. A justificativa deve explicar por que as escolhas são proporcionais às evidências, à capacidade e às incertezas.",
+      "rubric": [
+        "Integração e evidência: conecta os sete registros a exemplos datados, distingue fatos, hipóteses e decisões e explicita custos, dependências e lacunas sem prometer efeitos garantidos.",
+        "Cuidado institucional: protege propósito, pessoas, independência, privacidade e prestação de contas; reconhece limites e evita recomendações financeiras, jurídicas ou diagnósticas.",
+        "Continuidade revisável: define prioridades, gatilhos, respostas proporcionais, instâncias de decisão, comunicação, não prioridade, próximo passo e critérios concretos para revisar ou suspender o plano."
+      ]
+    },
+    "module_files": [
+      "cursos/curso-09/modulo-01.json",
+      "cursos/curso-09/modulo-02.json",
+      "cursos/curso-09/modulo-03.json",
+      "cursos/curso-09/modulo-04.json",
+      "cursos/curso-09/modulo-05.json",
+      "cursos/curso-09/modulo-06.json",
+      "cursos/curso-09/modulo-07.json"
+    ]
+  },
+  {
+    "course_id": "curso-10",
+    "slug": "legado-memoria-e-continuidade",
+    "title": "Legado, Memória e Continuidade",
+    "summary": "Percurso prático para definir um legado desejado, mapear conhecimentos, documentar contextos, proteger dados e direitos de memória, distribuir responsabilidades, preparar interrupções e produzir uma carta e um plano de legado revisáveis.",
+    "objective": "Ao final, produzir uma carta e um plano de legado revisáveis, baseados em sete registros, com evidências, limites, documentação, proteção de dados, responsabilidades, cenários de interrupção e critérios claros de revisão, sem substituir orientação jurídica, financeira ou profissional especializada.",
+    "estimated_workload_hours": 9,
+    "final_assessment": {
+      "title": "Mini-prova: carta e plano de legado revisáveis",
+      "challenge": "Integre os sete registros do Book para construir uma carta e um plano de legado aplicáveis a uma coleção, conhecimento, prática ou memória real. Explique o legado desejado e seus limites; mostre como mapeou e documentou materiais; aplique minimização e proteção; atribua responsabilidades e sucessão; descreva respostas a um cenário técnico e um humano; e defina revisão. Respeite a privacidade, reconheça incertezas e não apresente o trabalho como aconselhamento jurídico ou garantia de continuidade.",
+      "deliverable": "Entregue uma carta de 180 a 250 palavras e um plano de 2 a 4 páginas, ou equivalente editável, integrando os sete registros. Inclua no mínimo 150 caracteres de resposta substantiva e uma justificativa separada de pelo menos 80 caracteres explicando por que as decisões são proporcionais às evidências, aos limites e às pessoas afetadas. O plano deve conter: materiais e contexto; finalidades e níveis de acesso; lacunas; responsáveis e substitutos; duas fichas de interrupção; próxima revisão; três pendências e o evento ou data que reabrirá o documento.",
+      "rubric": [
+        "Evidência e integração: Integra os sete registros com exemplos concretos, contexto e versões, distinguindo intenção, fato, hipótese, lacuna e preferência.",
+        "Cuidado e aplicabilidade: Define limites de exposição, minimização, acessos, responsabilidades, sucessão e respostas proporcionais, sem autorizar direitos de terceiros nem prometer invulnerabilidade.",
+        "Revisabilidade e continuidade: Apresenta próximos passos, teste ou simulação, critérios de revisão, cenários técnico e humano e condições explícitas para alterar ou interromper o plano."
+      ]
+    },
+    "module_files": [
+      "cursos/curso-10/modulo-01.json",
+      "cursos/curso-10/modulo-02.json",
+      "cursos/curso-10/modulo-03.json",
+      "cursos/curso-10/modulo-04.json",
+      "cursos/curso-10/modulo-05.json",
+      "cursos/curso-10/modulo-06.json",
+      "cursos/curso-10/modulo-07.json"
+    ]
+  }
+]

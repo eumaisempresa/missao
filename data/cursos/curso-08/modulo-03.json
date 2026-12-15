@@ -1,0 +1,28 @@
+{
+  "number": 3,
+  "title": "Transparência que informa e protege",
+  "outcome": "Plano de transparência proporcional, distinguindo informação pública, restrita e confidencial e explicando decisões sem exposição indevida.",
+  "lesson": "Transparência institucional é tornar compreensíveis as informações necessárias para que pessoas afetadas possam entender, questionar e acompanhar uma decisão. Não significa publicar tudo, nem confundir acesso com exposição. Uma instituição transparente explica propósito, critérios, responsáveis, recursos envolvidos, prazos, resultados e canais de contestação em linguagem acessível. Também informa limites: o que não pode ser divulgado, por qual razão, por quanto tempo e quem pode acessar. A transparência é uma relação de confiança verificável, não uma coleção de documentos difíceis de ler.\n\nClassifique cada informação por função e risco. Informações públicas podem incluir missão, critérios de seleção, decisões gerais, calendário e relatório agregado. Informações de acesso restrito podem ser necessárias para uma comissão, como documentação de avaliação ou dados financeiros detalhados. Informações confidenciais, como dados pessoais, relatos de violência ou estratégia de segurança, exigem proteção e não devem aparecer em um relatório apenas para demonstrar abertura. Sempre que possível, prefira agregação, anonimização e minimização; explique a existência do limite sem revelar o conteúdo protegido.\n\nPense em uma instituição que distribui microbolsas. Um aviso transparente apresenta finalidade, elegibilidade, critérios, etapas, prazo, composição da comissão e forma de recurso. O resultado pode divulgar número de inscrições, faixas de apoio e justificativa geral, sem publicar nomes ou histórias identificáveis de quem não autorizou. Se houver uma mudança de critério, a instituição deve registrar quando ocorreu, por que foi necessária e como tratou candidaturas já recebidas. Transparência posterior não corrige uma decisão que nasceu com informação incompleta, mas permite aprender e reparar.\n\nPara revisar uma comunicação, pergunte: quem precisa saber, para fazer qual escolha, em qual momento, com que nível de detalhe e por qual canal? Verifique se a linguagem é compreensível para pessoas com diferentes formações. Não prometa acesso irrestrito quando houver segredo legal, segurança ou privacidade envolvidos; também não use “confidencialidade” como justificativa vaga para ocultar critérios. Este curso não determina obrigações específicas de publicidade ou sigilo: normas aplicáveis dependem do tipo de instituição e da situação concreta.",
+  "activity": "Em 30 minutos, transforme uma decisão institucional em um quadro de transparência. Liste finalidade, critérios, responsáveis, prazos, resultado que será divulgado, canal de recurso e três categorias de informação: pública, restrita e confidencial. Produto claro: uma comunicação de até 400 palavras, com justificativa para cada limite de acesso.",
+  "book_prompt": "No registro 3 do seu Book, escolha uma decisão e produza um plano de transparência com público destinatário, momento, canal, finalidade, critérios, responsáveis, resultado esperado e recurso. Classifique as informações por acesso, registre a evidência que sustenta cada limite, indique como proteger dados pessoais e escolha um próximo passo datado para testar a clareza da comunicação.",
+  "quiz": {
+    "question": "Qual prática combina transparência institucional com proteção de informações sensíveis?",
+    "options": [
+      "Publicar todos os documentos originais para provar que nada foi omitido.",
+      "Explicar finalidade, critérios e limites de acesso, usando agregação quando a identificação gerar risco.",
+      "Divulgar apenas o resultado final, sem critérios, responsáveis ou possibilidade de questionamento.",
+      "Restringir qualquer informação até que todas as pessoas afetadas autorizem cada frase."
+    ],
+    "answer_index": 1,
+    "explanation": "A prática correta informa o que permite compreensão e contestação, mas reduz exposição por agregação e limites justificados. As demais confundem transparência com publicação integral, ocultação de critérios ou bloqueio indiscriminado de informação."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto oficial da Lei nº 13.709/2018, com princípios de finalidade, necessidade, transparência, segurança, prevenção, responsabilização e prestação de contas."
+    }
+  ],
+  "course_id": "curso-08",
+  "course_title": "Governança, Ética e Responsabilidade Institucional"
+}

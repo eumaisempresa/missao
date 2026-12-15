@@ -1,0 +1,22 @@
+{
+  "number": 5,
+  "title": "Formulação de propósito: verbo, destinatário, mudança e condição",
+  "outcome": "Rascunho de propósito específico, verificável e limitado, com destinatários, transformação buscada e condições de integridade.",
+  "lesson": "Uma formulação de propósito útil não precisa explicar toda a sua vida. Ela deve orientar escolhas e permitir que outras pessoas entendam que contribuição está sendo oferecida. Uma estrutura prática é: verbo de contribuição, para quem ou para qual sistema, mudança buscada e condições que não podem ser violadas. \"Ampliar o acesso de jovens periféricos a repertórios culturais por meio de mediação cuidadosa, sem expor histórias pessoais sem consentimento\" é mais orientador que \"inspirar pessoas\". A frase ainda é provisória e precisa de evidências.\n\nComece com verbos que descrevam ação ou cuidado: traduzir, conectar, preservar, ensinar, investigar, facilitar, proteger, criar, fortalecer, tornar visível. Depois delimite destinatário e contexto. \"Para todos\" quase sempre esconde uma escolha; nomear um grupo não significa que ele seja homogêneo. Especifique a mudança em termos de possibilidade ou condição, não de controle total: aumentar acesso, apoiar decisão, preservar memória, tornar uma conversa mais segura. Inclua uma condição de integridade, como autonomia, privacidade, equidade, qualidade ou sustentabilidade.\n\nTeste o rascunho contra quatro perguntas: ele nasce de registros anteriores? alguém afetado reconheceria a necessidade? ele cabe nos seus limites e recursos? ele permite dizer não a oportunidades incompatíveis? Evite confundir propósito com cargo, meta numérica, reputação ou plano de negócio. Uma instituição pode usar a frase para orientar conteúdo, alianças e manutenção, mas não para prometer resultados que dependem de fatores externos. O propósito é uma bússola com campo de visão delimitado; sua força vem da combinação entre direção e responsabilidade, não de grandiosidade.",
+  "activity": "Em 30 minutos, escreva cinco rascunhos usando a estrutura verbo–destinatário–mudança–condição. Peça a uma pessoa de confiança que identifique ambiguidades, sem pedir que escolha por você. Produto observável: cinco versões, uma tabela de critérios e uma versão revisada de até 40 palavras com duas perguntas ainda abertas.",
+  "book_prompt": "No registro 5 do seu Book, apresente cinco formulações de propósito ligadas aos registros anteriores, cada uma com verbo, destinatário, mudança e condição de integridade. Compare evidências, limites e possíveis efeitos; decida qual versão orientarás escolhas agora, indique o próximo passo de teste e registre o que faria você revisá-la.",
+  "quiz": {
+    "question": "Qual formulação tem maior poder de orientar escolhas sem prometer controle total?",
+    "options": [
+      "Conectar jovens a repertórios culturais, preservando autonomia e privacidade.",
+      "Ser reconhecido como alguém que sempre escolhe o caminho mais humano.",
+      "Inspirar absolutamente todas as pessoas e garantir uma sociedade melhor.",
+      "Construir um projeto rentável que organize todas as áreas da minha vida."
+    ],
+    "answer_index": 0,
+    "explanation": "A formulação combina verbo, destinatários explicitamente delimitados (jovens), mudança orientadora e condições de integridade, sem garantir um resultado total. As demais priorizam grandiosidade, reputação ou empreendimento e não delimitam responsabilidade."
+  },
+  "references": [],
+  "course_id": "curso-01",
+  "course_title": "Propósito e Princípios de Contribuição"
+}

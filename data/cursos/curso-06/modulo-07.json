@@ -1,0 +1,28 @@
+{
+  "number": 7,
+  "title": "Rotina editorial revisável: preservar o que pode continuar",
+  "outcome": "Protocolo editorial leve com papéis, critérios de entrada, revisão, publicação, resposta, arquivo e reavaliação.",
+  "lesson": "Uma rotina editorial sustentável é um acordo revisável sobre como uma ideia passa de observação a conteúdo e depois retorna como aprendizagem. Ela não é uma agenda pessoal de produtividade nem uma promessa de publicar sempre. O protocolo deve responder: quem pode propor, que objetivo precisa existir, quais fontes e consentimentos serão verificados, quem revisa, quem decide publicar, como acessibilidade será testada, onde a versão final será arquivada e quando o conteúdo será revisitado. Papéis claros protegem a qualidade sem concentrar toda a memória em uma pessoa.\n\nFaça o fluxo caber na capacidade real da instituição. Pode haver uma triagem semanal de pautas, uma revisão antes de publicação, um período de acompanhamento e uma revisão trimestral de conteúdo sensível. Cada etapa precisa ter saída observável: cartão aprovado, roteiro com fontes, checklist preenchido, versão publicada, registro de correção ou decisão de arquivar. Diferencie conteúdo perene, conteúdo datado e conteúdo que pode causar dano se ficar fora de contexto. Registre data, autoria, versão e motivo de alterações. Arquivo não é depósito neutro; metadados ajudam futuras pessoas a entenderem o que foi dito e por quê.\n\nA rotina deve incluir exceções. Uma emergência, uma contestação ou uma mudança de fonte pode exigir pausa e decisão extraordinária. Defina quem aciona a pausa e qual evidência autoriza republicar. Após um ciclo, reúna fatos, respostas, acessibilidade, correções e carga institucional. Preserve o que funcionou, retire o que criou risco e altere o protocolo sem transformá-lo em dogma. Sustentabilidade aqui significa continuidade com limites, memória compartilhada e disposição para corrigir; não significa produção incessante, crescimento de audiência ou disponibilidade permanente.",
+  "activity": "Em 35 minutos, desenhe um fluxo de sete etapas, da pauta ao arquivo, com responsável ou papel, entrada, saída e critério de pausa. Inclua revisão factual, acessibilidade, resposta e reavaliação. Produto: protocolo de uma página e uma regra de exceção para contestação ou risco.",
+  "book_prompt": "No registro 7 do seu Book, integre os seis registros anteriores em um protocolo editorial revisável. Registre contexto institucional, evidências que justificam cada etapa, decisão sobre papéis e limites, próximo passo de implementação e data ou condição de revisão. Explique o que será arquivado, corrigido, pausado ou descartado e por qual evidência.",
+  "quiz": {
+    "question": "O que torna uma rotina editorial revisável e sustentável?",
+    "options": [
+      "Publicar em frequência fixa, mesmo quando faltam fontes ou capacidade.",
+      "Concentrar decisões em uma pessoa para reduzir divergências internas.",
+      "Manter o protocolo imutável para proteger a identidade institucional.",
+      "Definir etapas, evidências, pausas, arquivo e critérios para alterar o fluxo."
+    ],
+    "answer_index": 3,
+    "explanation": "Etapas observáveis, critérios de pausa, arquivo e revisão permitem continuidade sem exigir produção incessante. Frequência fixa pode ignorar capacidade; concentração fragiliza memória; imutabilidade impede aprender com evidências e riscos."
+  },
+  "references": [
+    {
+      "label": "Recommendation on the Ethics of Artificial Intelligence",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "description": "Recomendação da UNESCO sobre direitos humanos, transparência, responsabilidade e avaliação de impactos no uso de inteligência artificial."
+    }
+  ],
+  "course_id": "curso-06",
+  "course_title": "Produção, Acessibilidade e Distribuição de Conteúdo"
+}

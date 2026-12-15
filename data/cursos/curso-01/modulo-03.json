@@ -1,0 +1,28 @@
+{
+  "number": 3,
+  "title": "Necessidades humanas e contexto: contribuir sem presumir",
+  "outcome": "Mapa contextual de necessidades, vozes, barreiras e riscos, distinguindo observação, hipótese e escuta responsável.",
+  "lesson": "Contribuição relevante começa por uma necessidade real, mas necessidades não são adivinhadas a partir de boa intenção. Elas aparecem em contextos: pessoas têm recursos, restrições, histórias, preferências e poderes diferentes. Uma mesma oferta pode ser apoio em um lugar e intrusão em outro. Por isso, substitua a pergunta \"o que eu acho que falta?\" por uma investigação proporcional: quem descreve o problema, que evidência existe, quem decide, quem arca com custos e quais alternativas já foram tentadas?\n\nFaça um mapa com quatro camadas. A primeira é a situação observável: o que acontece, quando e para quem. A segunda é a voz das pessoas afetadas, preservando suas palavras apenas com autorização e evitando coletar detalhes desnecessários. A terceira são barreiras e recursos, incluindo regras, acesso, tempo, linguagem, dinheiro, confiança e relações de poder. A quarta reúne hipóteses de contribuição, que precisam ser confirmadas antes de virar compromisso. Uma hipótese como \"falta informação\" pode estar errada se o obstáculo principal for transporte, medo de exposição ou uma regra institucional.\n\nEscuta não significa concordar com tudo nem prometer solução. Significa criar condições para que a pessoa corrija sua leitura e dizer o que você pode ou não pode fazer. Quando a investigação envolve dados pessoais, use finalidade clara, minimização e proteção adequada; este curso não oferece parecer jurídico. A LGPD estabelece princípios como finalidade, adequação, necessidade, transparência, segurança e não discriminação. Na prática pedagógica, isso recomenda registrar somente o necessário, explicar o uso e evitar transformar relatos íntimos em prova de legitimidade. O propósito se torna mais ético quando responde a necessidades contextualizadas e aceita ser corrigido por quem vive a situação.",
+  "activity": "Em 30 minutos, escolha uma situação de contribuição de baixo risco e faça um mapa com situação, vozes autorizadas, barreiras, recursos, hipótese e pergunta de confirmação. Não registre nomes ou dados sensíveis desnecessários. Produto observável: um quadro contextual de uma página e uma pergunta de escuta que possa alterar sua hipótese inicial.",
+  "book_prompt": "No registro 3 do seu Book, descreva uma necessidade contextualizada, quem a nomeia, quais evidências e barreiras existem, o que ainda é hipótese e como a privacidade será protegida. Decida uma pergunta de confirmação ou uma consulta voluntária, defina o próximo passo sem prometer solução e estabeleça o que faria você revisar sua leitura.",
+  "quiz": {
+    "question": "Qual prática reduz o risco de presumir uma necessidade alheia?",
+    "options": [
+      "Oferecer imediatamente a solução que funcionou em sua própria história.",
+      "Escolher a necessidade mais visível e ignorar barreiras menos aparentes.",
+      "Perguntar a pessoas afetadas, registrar apenas o necessário e testar a hipótese.",
+      "Coletar todos os relatos possíveis para garantir uma compreensão completa."
+    ],
+    "answer_index": 2,
+    "explanation": "A escuta voluntária, a minimização de registros e o teste da hipótese preservam contexto e possibilidade de correção. As outras práticas projetam experiências, apagam barreiras ou acumulam informações sem necessidade, aumentando riscos."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (LGPD) — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Fonte oficial para princípios de finalidade, adequação, necessidade, transparência, segurança, prevenção e responsabilização no tratamento de dados pessoais."
+    }
+  ],
+  "course_id": "curso-01",
+  "course_title": "Propósito e Princípios de Contribuição"
+}

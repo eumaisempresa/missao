@@ -1,0 +1,33 @@
+{
+  "number": 7,
+  "title": "Mapa de necessidades e decisões",
+  "outcome": "Mapa priorizado de necessidades, evidências, tensões, decisões, devolutiva e próximos experimentos institucionais.",
+  "lesson": "Necessidade não é preferência isolada nem solução pronta. Descreve condição importante para participar, cuidar, aprender, acessar ou reconhecer-se numa iniciativa. “Precisamos de sala maior” pode significar privacidade, circulação, acústica, segurança ou levar crianças. Volte às evidências: qual condição aparece, para quem, em qual contexto e com qual consequência? Reconhecer uma necessidade não equivale a prometer atendê-la.\n\nMonte linhas com público situado, necessidade, evidências, barreiras, impacto, decisão, tensão e próximo passo. Priorizar não é escolher quem merece cuidado; é explicitar critérios e limites. Uma decisão pode preservar o que funciona, testar canal, encaminhar demanda ou declarar falta de dados. Inclua divergências e efeitos para ausentes. Se o mapa virar ranking de pessoas, retorne ao contexto e aos direitos.\n\nFeche com devolutiva: o que ouvimos, decidiremos, não faremos agora, por quê e quando revisaremos. Experimento institucional precisa de duração, responsável, proteção e interrupção; não é promessa de impacto. Compare decisão com propósito e legado: amplia dignidade, acesso e continuidade ou apenas torna o relatório convincente? Necessidades mudam e entram em conflito; sustentabilidade depende de aprender sem extrair, corrigir sem culpar e manter canais proporcionais.\n\nO mapa não termina no documento: ele orienta conversa institucional e retorno aos públicos. Nomeie quem decidirá, qual recurso está disponível e qual pergunta será reaberta. Uma decisão revisável aceita que a escuta produza limites, inclusive a conclusão de não avançar ainda. Assim, propósito e legado se sustentam por responsabilidade, não por certeza artificial.",
+  "activity": "Em 35 minutos, integre registros anteriores num mapa com quatro necessidades situadas. Para cada uma, registre evidências, público, tensão, decisão, próximo passo, proteção e revisão. Produto: mapa priorizado e devolutiva que diferencie ouvir, decidir, não fazer e revisar.",
+  "book_prompt": "No registro 7, integre públicos, perguntas, participação, acessibilidade, proteção e síntese em quatro necessidades. Para cada linha, indique contexto, evidência, incerteza, decisão e tensão. Feche com devolutiva honesta, próximo passo e critérios que alterem a decisão.",
+  "quiz": {
+    "question": "O que caracteriza um mapa de necessidades responsável?",
+    "options": [
+      "Lista de desejos ordenada por quem falou mais alto. sem considerar evidências nem necessidades diversas.",
+      "Promessa de atender integralmente cada relato. independentemente da capacidade ou do contexto.",
+      "Ranking fixo de públicos que substitui novas escutas. mesmo quando surgem evidências ou públicos ausentes.",
+      "Quadro que liga necessidades situadas a evidências, tensões, decisões e revisão."
+    ],
+    "answer_index": 3,
+    "explanation": "O quadro conecta contexto, evidência, limites e decisão, mantendo tensões e revisão abertas. As demais confundem volume com prioridade, transformam escuta em promessa ou congelam necessidades."
+  },
+  "references": [
+    {
+      "label": "Planalto — Lei Geral de Proteção de Dados Pessoais",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Fonte legal sobre finalidade, adequação, necessidade, transparência e segurança; não substitui orientação jurídica."
+    },
+    {
+      "label": "ANPD — Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Material oficial com orientações, checklist e registro de operações para proteção proporcional de dados."
+    }
+  ],
+  "course_id": "curso-02",
+  "course_title": "Escuta, Públicos e Necessidades Reais"
+}

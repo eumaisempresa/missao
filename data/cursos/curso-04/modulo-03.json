@@ -1,0 +1,22 @@
+{
+  "number": 3,
+  "title": "Mensagem central",
+  "outcome": "Mensagem central curta, expandida em razões, prova e convite, sem simplificar excessivamente.",
+  "lesson": "Mensagem central é a ideia que permanece reconhecível quando o texto muda de canal, tamanho ou audiência. Não é necessariamente publicidade; é uma âncora para apresentar propósito, prática e relevância. Responde por que a iniciativa existe, o que faz de modo particular, para quem importa e que participação torna possível. O núcleo cabe numa frase, enquanto nuances entram na expansão.\n\nTrabalhe em camadas: frase de até vinte palavras, parágrafo de contexto e parágrafo de evidências, limites e convite. Troque abstrações por verbos e cenas. Teste se a frase descreve escolha real ou valor que qualquer organização reivindicaria. Evite empilhar missão, visão e adjetivos numa sentença impossível de lembrar.\n\nClareza não exige apagar conflito ou converter causa complexa em solução instantânea. Reconheça que mudança depende de colaboração e que o alcance é limitado. Leia para alguém que não conhece o trabalho e peça que repita o entendido. Compare interpretação e intenção, ajuste ambiguidades e preserve versão anterior. A mensagem serve quando orienta escolhas entre exemplos, canais e convites, não quando é apenas texto bonito. Uma mensagem também tem silêncio: aquilo que decide não afirmar. Identifique uma promessa sedutora que será recusada porque não há capacidade ou evidência suficiente. Essa renúncia protege confiança e ajuda colaboradores a reconhecerem o sentido do trabalho mesmo quando o canal exige uma forma breve. Revise também o verbo principal antes de publicar.",
+  "activity": "Em 25 minutos, escreva cinco mensagens de até vinte palavras. Elimine as que não nomeiam prática ou público. Expanda a escolhida em dois parágrafos e teste com uma pessoa. Produto: três camadas e nota de revisão.",
+  "book_prompt": "No registro 3 do seu Book, apresente cinco tentativas, critérios de escolha e reação de leitor sem contexto. Registre compreensão, ambiguidades e limites. Decida a versão provisória, justifique e indique o próximo passo para adaptá-la a dois canais sem alterar o compromisso.",
+  "quiz": {
+    "question": "Qual é a função principal de mensagem central?",
+    "options": [
+      "Produzir frase impactante, mesmo que a prática ainda não exista.",
+      "Manter núcleo de sentido reconhecível ao adaptar a narrativa a contextos.",
+      "Substituir evidências, escuta e limites por uma declaração memorável.",
+      "Reunir todos os detalhes institucionais em um único parágrafo definitivo."
+    ],
+    "answer_index": 1,
+    "explanation": "A função correta é preservar compromisso e sentido enquanto exemplos e formatos mudam. As outras exigem excesso, aceitam promessa sem prática ou tratam impacto verbal como substituto de evidência."
+  },
+  "references": [],
+  "course_id": "curso-04",
+  "course_title": "Narrativa, Identidade e Posicionamento"
+}

@@ -1,0 +1,22 @@
+{
+  "number": 3,
+  "title": "Escuta voluntária",
+  "outcome": "Plano de convite, participação, recusa, pausa, registro e devolutiva, sem transformar pessoas em fonte de depoimentos.",
+  "lesson": "Escuta voluntária é relação em que a pessoa sabe por que foi convidada, pode decidir participar e não perde direito por recusar. Dizer “é opcional” não basta quando o convite vem de quem controla um serviço. Informe tema, duração, condutor, registro, uso e saída. Ofereça horário, canal ou mediador alternativo quando possível, sem fingir que isso elimina assimetrias.\n\nPresença é acompanhar sem disputar a narrativa. Faça pausas, não complete frases, registre palavras-chave em vez de transcrever por padrão e peça autorização antes de gravar. Se surgir emoção, não prometa solução que não controla. A pessoa pode corrigir, retirar uma fala ou pedir anonimização conforme o combinado. Recusa, silêncio e saída são dados sobre condições de participação, não falhas a vencer.\n\nReciprocidade não é pagar com exposição: é explicar o que será feito, oferecer síntese para revisão, informar o que mudou e dizer o que não mudou. Evite sempre as mesmas pessoas disponíveis. Não confunda escuta com terapia, investigação de denúncia ou diagnóstico. Se surgir risco, interrompa e encaminhe com cuidado, sem prometer atendimento. Qualidade é autonomia, compreensão e tratamento digno da contribuição.\n\nAntes de começar, combine se a pessoa prefere responder por fala, texto ou outro meio. Ao terminar, confirme quais pontos podem entrar na síntese e quais devem ficar fora. Esse fechamento reduz mal-entendidos e transforma a escuta em compromisso de cuidado, não em coleta unilateral. Registre a recusa como escolha legítima e não como ausência de colaboração.",
+  "activity": "Em 30 minutos, redija convite de uma página com propósito, duração, registro, uso, recusa, saída, contato e retorno. Simule duas recusas e revise respostas. Produto: convite acessível, abertura e plano de devolutiva.",
+  "book_prompt": "No registro 3, documente escuta voluntária com contexto, convite, evidência e decisão. Explique recusa, pausa, correção e saída sem prejuízo; defina devolutiva, próximo passo e condição para interromper se houver pressão ou dano.",
+  "quiz": {
+    "question": "Qual prática demonstra escuta voluntária e reciprocidade?",
+    "options": [
+      "Convidar os mesmos disponíveis até obter respostas consistentes. sem ampliar vozes nem considerar quem ainda não foi ouvido.",
+      "Gravar todas as falas para evitar perda de informação. mesmo quando registro não é necessário ou consentido.",
+      "Prometer que cada relato será convertido em mudança. mesmo sem garantir que a instituição possa cumprir a promessa.",
+      "Explicar finalidade e uso, permitir recusa ou saída e devolver síntese revisável."
+    ],
+    "answer_index": 3,
+    "explanation": "A prática combina informação, autonomia, proteção e retorno honesto, sem prometer resultado fora de controle. As outras normalizam repetição, registro excessivo ou promessa indevida."
+  },
+  "references": [],
+  "course_id": "curso-02",
+  "course_title": "Escuta, Públicos e Necessidades Reais"
+}

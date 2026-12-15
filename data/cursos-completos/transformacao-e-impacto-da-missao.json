@@ -1,0 +1,194 @@
+{
+  "course_id": "curso-03",
+  "slug": "transformacao-e-impacto-da-missao",
+  "title": "Transformação e Impacto da Missão",
+  "summary": "Percurso autoral para transformar propósito em uma hipótese de impacto revisável, conectando problema, públicos, cadeia de transformação, premissas, evidências, limites e sustentabilidade institucional sem confundir atividade com mudança ou prometer efeitos.",
+  "objective": "Ao final, produzir um mapa de impacto revisável baseado nos sete registros do Book, com problema e resultado delimitados, públicos e contexto, cadeia de transformação, premissas, sinais e evidências, limites, efeitos indesejados, decisão proporcional e critérios explícitos para adaptação, pausa ou encerramento.",
+  "estimated_workload_hours": 9,
+  "modules": [
+    {
+      "number": 1,
+      "title": "Problema e resultados desejados",
+      "outcome": "Formulação provisória de um problema situado e de um resultado desejado, distinguindo mudança de atividade.",
+      "lesson": "Uma missão começa com uma insatisfação, mas não se prova pela intensidade da intenção. Ela se torna analisável quando descrevemos um problema vivido por pessoas concretas, em determinado contexto, e o resultado que desejamos tornar mais possível. Problema não é simplesmente a falta do nosso produto, serviço ou projeto. É uma condição indesejada, como uma barreira de acesso, uma perda de autonomia, uma informação que não chega ou uma decisão que ocorre sem participação. Resultado desejado também não é a quantidade de atividades realizadas: é uma mudança observável ou uma condição melhorada para um público.\n\nPara formular o problema, pergunte quem vivencia a situação, quando ela aparece, quais mecanismos a mantêm e quem fica de fora da descrição. Diferencie sintoma, causa presumida e efeito. Uma associação comunitária pode dizer “precisamos de oficinas”, mas a investigação talvez revele que jovens não têm transporte seguro para chegar a serviços de orientação. A oficina pode ser um meio; o problema é a barreira de acesso e o resultado pode ser maior capacidade de escolher e utilizar apoio. Evite prometer transformação total. Delimitar o que a missão pretende influenciar é uma forma de responsabilidade, não de ambição reduzida.\n\nEscreva uma frase de problema com população, contexto, condição e consequência, e outra de resultado com mudança, horizonte e sinais iniciais. Procure contradições: um resultado pode beneficiar um grupo e deslocar custos para outro; uma solução pode melhorar acesso e aumentar exposição de dados. Neste curso, a primeira decisão é manter o problema aberto a revisão. Registros posteriores poderão mostrar que a formulação era estreita, que o resultado era indesejado ou que a missão deveria atuar por articulação, não por execução direta. O mapa começa com uma hipótese explicitamente provisória.",
+      "activity": "Em 30 minutos, escolha uma missão real, descreva população, contexto, condição e consequência, depois escreva um resultado observável com horizonte e limites. Produto: uma página com problema, resultado, fora de escopo e duas perguntas em aberto.",
+      "book_prompt": "No registro 1 do seu Book, documente problema e resultado desejado com público, contexto, consequência, horizonte e limite. Inclua evidência disponível, uma decisão provisória e o próximo passo de escuta ou observação, explicando o que ainda pode mudar.",
+      "quiz": {
+        "question": "Qual formulação distingue melhor problema, resultado e atividade?",
+        "options": [
+          "Realizar encontros mensais para demonstrar compromisso com a comunidade.",
+          "Aumentar o número de publicações para tornar a missão mais conhecida.",
+          "Adultos sem orientação encontram apoio confiável e comparam duas opções.",
+          "Criar uma equipe dedicada para coordenar todas as ações de impacto."
+        ],
+        "answer_index": 2,
+        "explanation": "A formulação descreve uma condição vivida e uma mudança observável para um público, sem confundir o meio com o resultado. As demais nomeiam atividades, volume de comunicação ou estrutura interna, mas não demonstram a transformação buscada."
+      },
+      "references": []
+    },
+    {
+      "number": 2,
+      "title": "Públicos e contexto",
+      "outcome": "Mapa de públicos prioritários, afetados, parceiros e ausentes, com contexto e lacunas de participação explicitados.",
+      "lesson": "Uma missão nunca age sobre um público abstrato. Ela encontra pessoas situadas em territórios, instituições, relações de poder, repertórios culturais e condições materiais diferentes. “Beneficiários” pode esconder quem decide, quem participa, quem executa, quem sustenta o esforço e quem absorve efeitos não planejados. O público prioritário é aquele cuja condição a missão pretende transformar; públicos afetados incluem também parceiros, trabalhadores, famílias, comunidades vizinhas, órgãos públicos e pessoas que podem enfrentar riscos ou exclusão.\n\nConstrua um mapa de públicos com quatro perguntas: quem vive o problema; quem tem conhecimento situado; quem pode abrir ou bloquear caminhos; e quem pode sofrer efeitos não intencionais? Não trate uma entrevista como representação de toda uma comunidade. Registre como a informação foi obtida, o que permanece desconhecido e quais vozes não conseguiram participar. Contexto inclui idioma, acessibilidade, horários, renda, conectividade, segurança, raça, gênero, idade e relações institucionais, mas não autoriza inferir características individuais a partir de categorias amplas.\n\nUma iniciativa de leitura pode alcançar adultos com internet estável e deixar de fora quem mais precisa de apoio. Um programa de memória local pode fortalecer pertencimento e, se não houver cuidado, expor histórias pessoais ou disputar narrativas entre grupos. Por isso, a decisão não é apenas “para quem faremos”; é “com quem aprenderemos, quem autoriza, quem pode recusar e como distribuiremos benefícios e encargos”. Desenhe o contexto como hipótese revisável, definindo um próximo passo de escuta ou observação que seja proporcional, voluntário e atento à assimetria de poder.",
+      "activity": "Em 30 minutos, mapeie cinco públicos, seus interesses, poder de decisão, possíveis encargos e formas éticas de escuta. Produto: quadro com fontes, vozes ausentes e uma decisão sobre quem será consultado antes de avançar.",
+      "book_prompt": "No registro 2 do seu Book, descreva públicos prioritários e afetados, contexto, vozes ausentes e evidência de como cada grupo foi identificado. Registre a decisão de escuta, o próximo passo voluntário e como você evitará representar uma comunidade inteira por poucos relatos.",
+      "quiz": {
+        "question": "Qual prática produz um mapa de públicos mais responsável?",
+        "options": [
+          "Definir o público apenas pela faixa etária e pelo canal usado na campanha.",
+          "Tratar participantes atuais como representantes automáticos de toda a comunidade.",
+          "Priorizar quem confirma a solução e retirar do mapa quem apresenta objeções.",
+          "Distinguir públicos, registrar ausências e investigar quem recebe custos ou riscos."
+        ],
+        "answer_index": 3,
+        "explanation": "Essa prática amplia a análise para participação, ausência, custos e riscos, evitando que categorias ou participantes convenientes substituam a diversidade contextual. As demais simplificam identidades, silenciam divergências ou confundem amostra com representação."
+      },
+      "references": []
+    },
+    {
+      "number": 3,
+      "title": "Cadeia de transformação",
+      "outcome": "Cadeia causal provisória que liga condições, ações, entregas, resultados e efeitos, com dependências e limites de atribuição.",
+      "lesson": "A cadeia de transformação conecta o que uma missão faz às mudanças que espera favorecer, sem fingir que existe uma linha causal automática. Comece pelos insumos e condições disponíveis, passe pelas ações e entregas, depois descreva resultados próximos, mudanças de comportamento ou capacidade e efeitos mais amplos. Uma biblioteca comunitária pode mobilizar acervo e mediadores, oferecer encontros e orientação, ampliar o uso de informação por participantes e contribuir para decisões mais autônomas. A contribuição da biblioteca não é a mesma coisa que atribuir a ela todo resultado social.\n\nUse verbos observáveis e indique dependências. “Oferecer escuta” é uma atividade; “participantes identificam ao menos duas opções de apoio” é um resultado próximo; “aumenta a capacidade de escolher apoio adequado em situações futuras” é uma mudança mais distante. Para cada seta, escreva a condição que precisa ser verdadeira: confiança, acesso, continuidade, disponibilidade de serviço ou adesão voluntária. Se a condição falhar, a cadeia não deve culpar automaticamente o público; deve indicar que a hipótese de desenho precisa ser revista.\n\nA cadeia também revela onde medir e onde parar. Uma missão pode acompanhar a participação e a compreensão sem alegar que produziu uma mudança estrutural. Pode ainda usar estratégias diferentes para públicos diferentes, em vez de um caminho único. Evite o diagrama decorativo: uma boa cadeia permite perguntar qual elo tem evidência, qual é apenas suposição e qual efeito adverso pode surgir. Registre uma alternativa plausível para cada elo frágil e escolha um teste pequeno, reversível e ético. O valor do modelo está em orientar aprendizagem e decisão, não em prometer certeza.",
+      "activity": "Em 35 minutos, desenhe seis elos de uma missão real e anote uma condição necessária, uma evidência possível e uma alternativa para o elo mais frágil. Produto: diagrama comentado de uma página.",
+      "book_prompt": "No registro 3 do seu Book, conecte insumos, ações, entregas, resultados e efeitos, indicando evidência, dependências e o que não pode ser atribuído à missão. Feche com a decisão de testar o elo mais incerto e seu próximo passo reversível.",
+      "quiz": {
+        "question": "Por que uma cadeia de transformação deve explicitar condições e atribuição?",
+        "options": [
+          "Para mostrar hipóteses, dependências e limites entre contribuição e causalidade.",
+          "Para trocar resultados complexos por uma lista fixa de tarefas executadas.",
+          "Para dispensar escuta quando as entregas previstas forem realizadas.",
+          "Para garantir que toda mudança social possa ser creditada à iniciativa."
+        ],
+        "answer_index": 0,
+        "explanation": "A cadeia é uma hipótese de contribuição: explicitar dependências ajuda a testar elos e evita atribuir à missão mudanças produzidas por muitos fatores. As demais prometem crédito total, reduzem mudança a tarefa ou eliminam aprendizagem."
+      },
+      "references": []
+    },
+    {
+      "number": 4,
+      "title": "Premissas e escolhas responsáveis",
+      "outcome": "Registro de premissas contextuais, comportamentais e institucionais, com evidências, incertezas e testes prudentes.",
+      "lesson": "Premissas são condições que tratamos como suficientemente prováveis para agir, embora ainda não estejam demonstradas. Uma cadeia de transformação pode parecer sólida e depender de várias premissas frágeis: que as pessoas confiem no convite, que a linguagem seja compreensível, que um serviço parceiro tenha capacidade, que a participação não produza exposição ou que o benefício não dependa de uma única pessoa. Tornar essas premissas explícitas evita que o fracasso seja atribuído ao público quando o desenho ignorou uma condição essencial.\n\nListe premissas em três grupos: sobre o contexto, sobre a resposta das pessoas e sobre a capacidade institucional. Para cada uma, escreva o que sustenta a crença, o que a contradiz e qual teste prudente pode produzir aprendizagem. “Participantes usarão a informação” é ampla demais; “em duas semanas, parte dos participantes conseguirá localizar um serviço e explicar por que o escolheu” é mais delimitada. O teste não deve exigir que alguém revele dados sensíveis nem criar uma barreira para quem não consegue responder.\n\nA missão precisa também declarar valores que orientam escolhas. Uma decisão pode aumentar alcance e reduzir profundidade; outra pode proteger privacidade e exigir mais tempo. Não há fórmula neutra que resolva todos os conflitos. Use uma matriz simples de importância, incerteza e reversibilidade: premissas importantes e incertas merecem atenção antes de escalar; decisões reversíveis podem ser testadas; decisões difíceis de desfazer pedem participação e cautela. Na análise de dados pessoais, finalidade, necessidade, transparência, segurança e prevenção são princípios relevantes da LGPD; este curso não presta assessoria jurídica. O produto do módulo é um registro honesto do que ainda precisa ser aprendido.",
+      "activity": "Em 30 minutos, liste oito premissas da cadeia, classifique importância e incerteza, e escolha duas para teste de baixo risco. Produto: matriz com sustentação, contradição, teste e condição de pausa.",
+      "book_prompt": "No registro 4 do seu Book, explicite pelo menos seis premissas da cadeia e, para cada uma, contexto, evidência, decisão e incerteza. Escolha um teste prudente, descreva o próximo passo, a condição de pausa e como finalidade, necessidade e proteção de dados serão consideradas.",
+      "quiz": {
+        "question": "Qual é uma boa maneira de lidar com uma premissa importante e incerta?",
+        "options": [
+          "Tratá-la como fato para evitar atrasos na execução da missão.",
+          "Formulá-la explicitamente e testá-la com evidência proporcional e baixo risco.",
+          "Substituí-la por uma meta numérica que pareça objetiva e definitiva.",
+          "Ignorá-la até que um efeito negativo torne a revisão inevitável."
+        ],
+        "answer_index": 1,
+        "explanation": "Formular e testar a premissa torna a incerteza visível e permite aprender sem escalar exposição ou dano. As demais escondem a dúvida, adiam responsabilidade ou confundem uma meta com evidência da condição necessária."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial da Lei nº 13.709/2018 sobre finalidade, necessidade, transparência, segurança, prevenção e responsabilização."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Sinais e evidências da transformação",
+      "outcome": "Quadro de sinais quantitativos e qualitativos, fontes, limitações e cuidados de privacidade, sem confundir correlação com causalidade.",
+      "lesson": "Evidência de impacto não é sinônimo de número alto. Um sinal é uma observação que ajuda a saber se uma hipótese está se confirmando, enfraquecendo ou permanecendo inconclusiva. Evidência pode ser quantitativa, como presença, tempo de espera ou conclusão de uma etapa; qualitativa, como relatos e mudanças descritas; documental, como decisões registradas; ou participativa, quando as pessoas interpretam juntas o que ocorreu. O método deve combinar adequação ao contexto, custo razoável e respeito às pessoas.\n\nPara cada resultado, formule um indicador com população, período, fonte, unidade de observação e limitação. “Mais autonomia” precisa ser traduzido em algo como “participantes identificam opções e justificam uma escolha em uma situação simulada”, sem afirmar que a simulação representa toda a vida. Compare, quando fizer sentido, um antes e depois, grupos de participação ou momentos diferentes, mas reconheça que associação não prova causalidade. Registre ausências e respostas negativas; selecionar apenas histórias de sucesso produz uma narrativa enganosa.\n\nA coleta também é uma decisão de impacto. Pergunte se o dado é necessário, quem terá acesso, por quanto tempo, como será protegido e como a pessoa poderá entender ou recusar a participação. A LGPD estabelece princípios como finalidade, necessidade, transparência, segurança e responsabilização; a ANPD oferece orientação e checklist para agentes de pequeno porte. Use essas referências como educação geral, não como parecer jurídico. Um bom sistema de sinais inclui um protocolo de pausa: se houver dano, exclusão, confusão recorrente ou custo desproporcional, a equipe interrompe, comunica e revisa antes de coletar mais.",
+      "activity": "Em 35 minutos, para três resultados, crie indicadores com população, período, fonte, unidade e limitação; inclua um relato qualitativo e uma regra de pausa. Produto: plano de evidências de uma página.",
+      "book_prompt": "No registro 5 do seu Book, associe três resultados a sinais, fontes, período, limitações e proteção de dados. Inclua evidência que poderia contrariar a hipótese, uma decisão de coleta e o próximo passo, com critério para pausar ou revisar.",
+      "quiz": {
+        "question": "Qual plano de evidências é mais adequado a uma missão?",
+        "options": [
+          "Medir apenas o número de atividades e concluir impacto quando a agenda estiver cheia.",
+          "Coletar todo dado possível para preservar opções futuras de interpretação.",
+          "Combinar sinais pertinentes, limites explícitos e participação sem prometer causalidade.",
+          "Usar apenas depoimentos positivos para comunicar uma narrativa coerente aos parceiros."
+        ],
+        "answer_index": 2,
+        "explanation": "A combinação de sinais pertinentes, limites e participação preserva utilidade e honestidade, reconhecendo que associação não prova causalidade. As demais confundem atividade com impacto, coletam excessivamente ou selecionam apenas confirmações."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial da Lei nº 13.709/2018 sobre finalidade, necessidade, transparência, segurança, prevenção e responsabilização."
+        },
+        {
+          "label": "Guia orientativo da ANPD sobre segurança da informação para agentes de tratamento de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Página oficial com guia, checklist e modelos para medidas de segurança da informação e registros de riscos."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Limites e efeitos indesejados",
+      "outcome": "Análise de benefícios, custos, riscos e efeitos sobre terceiros, com limites de promessa, alertas e autoridade de pausa.",
+      "lesson": "Nenhuma intervenção é boa apenas porque alcança um resultado desejado. Toda missão opera em sistemas e pode criar efeitos indesejados: deslocar trabalho invisível, aumentar dependência, expor histórias, reforçar estigmas, consumir recursos de um serviço público ou excluir quem não se encaixa no desenho. Limite é o contorno da promessa e da responsabilidade: o que a missão não afirma produzir, não pode controlar ou não deve fazer. Declarar limites protege expectativas e abre espaço para encaminhar necessidades que estão fora do escopo.\n\nFaça uma análise de efeitos em quatro campos: benefícios pretendidos, custos ou riscos para participantes, efeitos sobre terceiros e consequências institucionais. Pergunte quem ganha, quem paga, quem decide e quem pode contestar. Um projeto de comunicação pode dar visibilidade a uma causa e, ao mesmo tempo, revelar a identidade de pessoas vulneráveis. Uma plataforma de inscrições pode facilitar acesso e criar uma base de dados excessiva. Para cada risco plausível, escolha prevenção, mitigação, transferência responsável ou não realização; não transforme toda preocupação em certeza, mas também não espere um dano ocorrer para reconhecê-lo.\n\nDefina sinais de alerta e autoridade de pausa. Uma missão sustentável deve aceitar feedback negativo, registrar incidentes sem culpabilizar automaticamente indivíduos e explicar o que fará com a informação. Limites devem ser revisados quando o contexto muda ou quando novos públicos são afetados. A análise não é uma matriz burocrática para encerrar debate; é uma prática de humildade institucional. Ela pergunta se o resultado ainda merece ser buscado daquele modo, e se existe uma alternativa que preserve mais autonomia, privacidade, equidade e continuidade.",
+      "activity": "Em 30 minutos, analise uma missão em quatro campos: benefícios, custos para participantes, efeitos sobre terceiros e consequências institucionais. Produto: matriz de riscos com prevenção, mitigação, sinal de alerta e decisão de não realizar quando necessário.",
+      "book_prompt": "No registro 6 do seu Book, examine benefícios, custos, terceiros e instituição, identificando dois efeitos indesejados plausíveis. Registre evidência, decisão de prevenir ou mitigar, próximo passo, limite da promessa e sinal que acionará pausa ou encerramento.",
+      "quiz": {
+        "question": "O que caracteriza uma análise responsável de efeitos indesejados?",
+        "options": [
+          "Listar riscos apenas para cumprir documentação, sem alterar a decisão da missão.",
+          "Assumir que um benefício comprovado compensa qualquer custo distribuído.",
+          "Evitar críticas públicas para proteger a reputação e a continuidade institucional.",
+          "Perguntar quem ganha, quem arca com custos e quais respostas podem interromper danos."
+        ],
+        "answer_index": 3,
+        "explanation": "A análise responsável distribui atenção entre benefícios, encargos, terceiros e mecanismos de pausa, podendo alterar ou encerrar a estratégia. As demais tratam riscos como burocracia, justificam qualquer custo ou silenciam contestação."
+      },
+      "references": [
+        {
+          "label": "Objetivos de Desenvolvimento Sustentável (Nações Unidas Brasil)",
+          "url": "https://brasil.un.org/pt-br/sdgs",
+          "description": "Referência pública da ONU para relacionar impactos sociais, ambientais e institucionais a objetivos de desenvolvimento sustentável."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Mapa de impacto revisável e sustentabilidade da missão",
+      "outcome": "Mapa integrado dos sete registros, com hipóteses, sinais, limites, decisões e critérios para adaptar, pausar ou encerrar a missão.",
+      "lesson": "Um mapa de impacto revisável é uma síntese viva dos sete registros: problema e resultado desejado; públicos e contexto; cadeia de transformação; premissas; sinais e evidências; limites e efeitos indesejados; e decisão de revisão. Ele não é um quadro para justificar retrospectivamente uma escolha já tomada. Deve mostrar o que sabemos, o que inferimos, quais vozes participaram, quais dados sustentam cada hipótese, quais riscos permanecem e que decisão será tomada diante de evidência nova.\n\nOrganize o mapa em camadas legíveis. Na primeira, descreva a condição e o resultado sem confundir atividade com mudança. Na segunda, localize públicos prioritários, afetados e ausentes. Na terceira, desenhe elos da cadeia e premissas. Na quarta, associe sinais a fontes, periodicidade, limitações e proteção de dados quando aplicável. Na quinta, explicite limites, alertas, respostas e responsável por revisar. Inclua uma coluna “o que faria mudar de ideia”; ela evita que a missão selecione apenas confirmações.\n\nRevisão não significa abandonar propósito a cada variação. Significa distinguir um ruído pontual de um padrão relevante, ouvir interpretações diferentes e atualizar o desenho em proporção às evidências. Uma decisão pequena pode ser mantida, adaptada, pausada ou encerrada. Sustentabilidade institucional aqui não é crescer a qualquer custo: é preservar capacidade de cumprir a missão sem consumir pessoas, confiança, recursos ou dados além do justificável. Use a referência da ONU sobre ODS apenas como linguagem de alinhamento público, não como prova de impacto local. O mapa final deve ser compreensível para alguém que não participou do projeto e suficientemente honesto para admitir incerteza.",
+      "activity": "Em 45 minutos, integre os seis registros anteriores em um mapa com camadas de problema, públicos, cadeia, premissas, evidências, riscos e revisão. Produto: mapa de duas páginas acompanhado de uma decisão revisável e calendário de escuta.",
+      "book_prompt": "No registro 7 do seu Book, integre os seis registros anteriores em um mapa de impacto datado. Mostre contexto, evidências, lacunas, decisão, próximo passo, limites e o que faria você mudar de ideia; indique como preservar confiança, recursos e dados ao revisar.",
+      "quiz": {
+        "question": "O que torna um mapa de impacto uma ferramenta de sustentabilidade institucional?",
+        "options": [
+          "A possibilidade de revisar hipóteses, proteger recursos e interromper efeitos danosos.",
+          "A quantidade de indicadores, independentemente de utilidade ou custo de coleta.",
+          "A promessa de manter a mesma estratégia mesmo quando o contexto se altera.",
+          "A apresentação de resultados positivos como prova suficiente de legado duradouro."
+        ],
+        "answer_index": 0,
+        "explanation": "A sustentabilidade depende de aprender, ajustar e interromper quando necessário, preservando confiança, pessoas, recursos e dados. As demais confundem rigidez, volume ou narrativa positiva com continuidade responsável."
+      },
+      "references": [
+        {
+          "label": "Objetivos de Desenvolvimento Sustentável (Nações Unidas Brasil)",
+          "url": "https://brasil.un.org/pt-br/sdgs",
+          "description": "Referência pública da ONU para relacionar impactos sociais, ambientais e institucionais a objetivos de desenvolvimento sustentável."
+        },
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial da Lei nº 13.709/2018 sobre finalidade, necessidade, transparência, segurança, prevenção e responsabilização."
+        }
+      ]
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: mapa de impacto revisável da missão",
+    "challenge": "Integre os sete registros do Book para analisar uma missão real ou uma iniciativa institucional escolhida por você. Formule problema e resultado, situe públicos e contexto, conecte a cadeia de transformação, explicite premissas, selecione sinais e evidências, reconheça limites e efeitos indesejados e proponha uma decisão revisável. Não apresente o mapa como prova de causalidade, diagnóstico social, parecer jurídico ou promessa de legado.",
+    "deliverable": "Entregue um mapa de impacto datado de 2 a 4 páginas, ou equivalente visual, com resposta de no mínimo 150 caracteres e justificativa separada de no mínimo 80 caracteres. Integre os sete registros: problema e resultado; públicos e contexto; cadeia; premissas; sinais e evidências; limites e efeitos indesejados; mapa revisável. Inclua ao menos quatro evidências concretas, fontes e lacunas, vozes ausentes, cuidados de privacidade quando houver dados pessoais, uma decisão, próximo passo, critério de revisão, sinal de pausa e o que faria você mudar de ideia.",
+    "rubric": [
+      "Evidência e coerência: integra os sete registros, distingue atividades, resultados, hipóteses e causalidade, e conecta afirmações a observações, fontes e lacunas.",
+      "Responsabilidade e cuidado: identifica públicos afetados, custos, privacidade, limites e efeitos indesejados, propondo prevenção, mitigação ou pausa proporcional.",
+      "Revisabilidade e sustentabilidade: define decisão, próximo passo, critério de revisão e condição de mudança, preservando confiança, recursos institucionais e possibilidade de encerramento."
+    ]
+  }
+}

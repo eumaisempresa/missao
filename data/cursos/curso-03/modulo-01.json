@@ -1,0 +1,22 @@
+{
+  "number": 1,
+  "title": "Problema e resultados desejados",
+  "outcome": "Formulação provisória de um problema situado e de um resultado desejado, distinguindo mudança de atividade.",
+  "lesson": "Uma missão começa com uma insatisfação, mas não se prova pela intensidade da intenção. Ela se torna analisável quando descrevemos um problema vivido por pessoas concretas, em determinado contexto, e o resultado que desejamos tornar mais possível. Problema não é simplesmente a falta do nosso produto, serviço ou projeto. É uma condição indesejada, como uma barreira de acesso, uma perda de autonomia, uma informação que não chega ou uma decisão que ocorre sem participação. Resultado desejado também não é a quantidade de atividades realizadas: é uma mudança observável ou uma condição melhorada para um público.\n\nPara formular o problema, pergunte quem vivencia a situação, quando ela aparece, quais mecanismos a mantêm e quem fica de fora da descrição. Diferencie sintoma, causa presumida e efeito. Uma associação comunitária pode dizer “precisamos de oficinas”, mas a investigação talvez revele que jovens não têm transporte seguro para chegar a serviços de orientação. A oficina pode ser um meio; o problema é a barreira de acesso e o resultado pode ser maior capacidade de escolher e utilizar apoio. Evite prometer transformação total. Delimitar o que a missão pretende influenciar é uma forma de responsabilidade, não de ambição reduzida.\n\nEscreva uma frase de problema com população, contexto, condição e consequência, e outra de resultado com mudança, horizonte e sinais iniciais. Procure contradições: um resultado pode beneficiar um grupo e deslocar custos para outro; uma solução pode melhorar acesso e aumentar exposição de dados. Neste curso, a primeira decisão é manter o problema aberto a revisão. Registros posteriores poderão mostrar que a formulação era estreita, que o resultado era indesejado ou que a missão deveria atuar por articulação, não por execução direta. O mapa começa com uma hipótese explicitamente provisória.",
+  "activity": "Em 30 minutos, escolha uma missão real, descreva população, contexto, condição e consequência, depois escreva um resultado observável com horizonte e limites. Produto: uma página com problema, resultado, fora de escopo e duas perguntas em aberto.",
+  "book_prompt": "No registro 1 do seu Book, documente problema e resultado desejado com público, contexto, consequência, horizonte e limite. Inclua evidência disponível, uma decisão provisória e o próximo passo de escuta ou observação, explicando o que ainda pode mudar.",
+  "quiz": {
+    "question": "Qual formulação distingue melhor problema, resultado e atividade?",
+    "options": [
+      "Realizar encontros mensais para demonstrar compromisso com a comunidade.",
+      "Aumentar o número de publicações para tornar a missão mais conhecida.",
+      "Adultos sem orientação encontram apoio confiável e comparam duas opções.",
+      "Criar uma equipe dedicada para coordenar todas as ações de impacto."
+    ],
+    "answer_index": 2,
+    "explanation": "A formulação descreve uma condição vivida e uma mudança observável para um público, sem confundir o meio com o resultado. As demais nomeiam atividades, volume de comunicação ou estrutura interna, mas não demonstram a transformação buscada."
+  },
+  "references": [],
+  "course_id": "curso-03",
+  "course_title": "Transformação e Impacto da Missão"
+}

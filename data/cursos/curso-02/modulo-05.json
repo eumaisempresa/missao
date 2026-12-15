@@ -1,0 +1,28 @@
+{
+  "number": 5,
+  "title": "Consentimento e proteção de dados",
+  "outcome": "Protocolo proporcional de finalidade, consentimento, minimização, acesso, retenção, descarte e encaminhamento de dúvidas.",
+  "lesson": "Consentimento não é assinatura que encerra responsabilidade. É autorização informada e contextual quando for a base adequada, deixando claro o que ocorrerá com a contribuição. A LGPD traz finalidade, adequação, necessidade, transparência e segurança como lentes de prudência, não receita jurídica para todo caso. Antes de coletar nome, contato, áudio ou informação sensível, pergunte se é necessário, quem acessará, por quanto tempo e se há alternativa menos invasiva.\n\nUm aviso simples informa propósito específico, dados, uso, compartilhamentos, retenção, contato e possibilidades aplicáveis de revisão. Separe participar de autorizar citação identificável ou imagem. Em roda, não prometa anonimato absoluto se outras pessoas ouvirão. Dados sensíveis, crianças e vulnerabilidades exigem cuidado ampliado e, se necessário, orientação especializada.\n\nProteção inclui limitar acesso, armazenamento seguro, retirada precoce de identificadores e não enviar planilhas abertas. A ANPD oferece guia e checklist para pequeno porte; isso ajuda controles básicos, mas não substitui avaliação específica. Em incidente ou dúvida, não improvise promessa: registre, preserve evidências e busque canal competente. Este curso não presta assessoria jurídica. A decisão ética é coletar menos, explicar melhor e respeitar não participação.\n\nConsidere também a cadeia de terceiros: ferramenta, pessoa que transcreve e arquivo compartilhado podem ampliar o acesso. Defina papéis mínimos e elimine cópias desnecessárias. Ao explicar limites, use linguagem clara e deixe espaço para perguntas. Transparência não é despejar texto legal; é tornar a escolha compreensível para aquela participação concreta.",
+  "activity": "Em 30 minutos, crie ficha de proteção com finalidade, dados necessários, opção sem identificação, acessos, armazenamento, retenção, descarte, contato e riscos. Separe autorização de participação e citação. Produto: ficha, fluxo de acesso e pergunta em linguagem simples.",
+  "book_prompt": "No registro 5, liste dados estritamente necessários e vincule cada item a evidência e decisão. Explique consentimento, alternativas, acessos, retenção e descarte; diferencie participação de citação. Defina revisão e resposta a retirada de autorização ou risco.",
+  "quiz": {
+    "question": "Qual desenho aplica finalidade e necessidade ao registrar uma escuta?",
+    "options": [
+      "Coletar nomes, contatos e áudios para preservar possibilidades futuras.",
+      "Explicar uso e acesso, coletar só o necessário e separar participação de citação.",
+      "Pedir autorização geral para qualquer uso posterior, sem prazo.",
+      "Guardar registros indefinidamente, pois podem ser úteis."
+    ],
+    "answer_index": 1,
+    "explanation": "A opção limita coleta ao propósito explicado, informa acesso e preserva escolhas distintas. As outras ampliam dados sem finalidade, tornam autorização genérica ou ignoram retenção."
+  },
+  "references": [
+    {
+      "label": "Planalto — Lei Geral de Proteção de Dados Pessoais",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Fonte legal sobre finalidade, adequação, necessidade, transparência e segurança; não substitui orientação jurídica."
+    }
+  ],
+  "course_id": "curso-02",
+  "course_title": "Escuta, Públicos e Necessidades Reais"
+}

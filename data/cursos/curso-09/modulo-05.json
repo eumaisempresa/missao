@@ -1,0 +1,28 @@
+{
+  "number": 5,
+  "title": "Cenários, reservas e margem de escolha",
+  "outcome": "Três cenários institucionais com gatilhos, compromissos protegidos, margens de decisão e reservas descritas sem recomendação financeira.",
+  "lesson": "Pensar em cenários não é prever o futuro nem indicar investimentos, aplicações ou produtos financeiros. É ensaiar como a instituição responderia a condições diferentes para preservar propósito e reduzir decisões improvisadas. Construa pelo menos três cenários: continuidade provável, pressão relevante e interrupção de um apoio ou capacidade crítica. Em cada um, descreva o que mudou, quais compromissos são protegidos, quais atividades podem ser reduzidas e qual comunicação seria necessária. Trabalhe com intervalos e sinais observáveis, não com falsa precisão.\n\nReserva institucional pode significar margem de tempo, documentação, pessoas de substituição, materiais essenciais, relacionamento, espaço de decisão ou recursos financeiros mantidos conforme regras próprias. Neste curso, não se recomenda quanto guardar, onde guardar ou como aplicar dinheiro. O foco é explicitar a função da reserva: ganhar tempo para cumprir uma obrigação, atravessar uma transição, corrigir um erro ou manter uma entrega essencial. Uma reserva também pode ter custo, como manutenção, atualização e governança. Registre quem pode acioná-la, em que circunstância e como o uso será comunicado.\n\nUm bom cenário inclui gatilho, resposta inicial, limite e revisão. Por exemplo, se uma pessoa-chave ficar indisponível, a primeira resposta pode ser pausar uma entrega não essencial, consultar a dupla de referência e informar participantes. Não transforme o ensaio em plano de catástrofe permanente. Teste uma hipótese de baixo risco, observe o que faltou e revise. Para decisões financeiras, fiscais, trabalhistas ou regulatórias, consulte profissional habilitado e instrumentos aplicáveis. A finalidade aqui é ampliar margem de escolha e proteger a missão, não produzir segurança total.",
+  "activity": "Em 35 minutos, escreva três cenários para a mesma entrega: provável, pressão e interrupção crítica. Para cada um, registre gatilho, compromissos protegidos, redução possível, reserva acionável, comunicação e revisão. Produto claro: quadro de cenários com uma decisão preventiva que não envolva recomendação financeira.",
+  "book_prompt": "No registro 5 do seu Book, construa três cenários datados ou condicionais para uma entrega, com evidências que tornam cada um plausível. Para cada cenário, explicite gatilho, compromisso protegido, redução possível, reserva de tempo, pessoas, documentação ou recurso conforme regras internas, decisão de resposta e próximo passo de revisão; não recomende produtos financeiros.",
+  "quiz": {
+    "question": "Qual é o uso adequado de cenários e reservas neste curso?",
+    "options": [
+      "Ensaiar condições, gatilhos, compromissos, margens de escolha e respostas revisáveis sem prescrever finanças.",
+      "Definir uma reserva obrigatória igual para qualquer instituição, independentemente de sua missão.",
+      "Prever com exatidão a receita futura e escolher aplicações que maximizem o retorno institucional.",
+      "Manter todos os recursos intocados, pois qualquer utilização de reserva demonstra planejamento insuficiente."
+    ],
+    "answer_index": 0,
+    "explanation": "O uso correto é ensaiar condições e respostas, preservando compromissos e margem de escolha sem recomendar aplicação ou valor financeiro. As demais prometem previsão ou regra universal, ou tratam reserva como intocável, ignorando sua função institucional."
+  },
+  "references": [
+    {
+      "label": "Objetivos de Desenvolvimento Sustentável (ONU Brasil)",
+      "url": "https://brasil.un.org/pt-br/sdgs",
+      "description": "Fonte oficial para contextualizar sustentabilidade como continuidade responsável e cooperação; não constitui orientação financeira nem garantia de impacto."
+    }
+  ],
+  "course_id": "curso-09",
+  "course_title": "Sustentabilidade Institucional e Recursos"
+}

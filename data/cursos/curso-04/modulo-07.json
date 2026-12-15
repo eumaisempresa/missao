@@ -1,0 +1,22 @@
+{
+  "number": 7,
+  "title": "Manifesto narrativo",
+  "outcome": "Manifesto narrativo revisável que integra identidade, público, mensagem, histórias, voz, coerência e sustentabilidade institucional.",
+  "lesson": "Um manifesto narrativo não é uma declaração grandiosa sobre o futuro nem um texto para encerrar perguntas. É um documento de orientação pública: explica de onde a iniciativa fala, que compromisso assume, com quem deseja construir, quais práticas sustentam a promessa e quais limites ainda existem. Sua força vem da combinação entre convicção e verificabilidade. O leitor deve conseguir encontrar uma situação concreta, uma escolha, uma responsabilidade e um convite, não apenas adjetivos inspiradores.\n\nOrganize o manifesto em movimentos curtos. Comece pelo contexto e pelo problema como pessoas envolvidas o nomeiam; declare a identidade e a mensagem central; apresente duas histórias ou cenas com consentimento ou anonimização; explique práticas e voz; reconheça uma tensão; e finalize com convite, limite e próximo passo. Não use uma história para falar por um grupo inteiro. Dê crédito, restitua contexto e diga quando uma experiência não pode ser generalizada. Se o documento falar de dados, cuidado, saúde, direitos ou vulnerabilidade, revise com referência pública pertinente e apoio especializado quando necessário.\n\nAntes de publicar, faça três leituras: factual, ética e de recepção. Na factual, cada afirmação importante encontra evidência ou é marcada como intenção. Na ética, pessoas identificáveis, consentimentos, riscos e retiradas foram considerados. Na recepção, leitores de contextos diferentes conseguem dizer o que a iniciativa faz, para quem e com que limites. Defina uma data ou condição de revisão. Um manifesto sustentável não promete permanência absoluta; promete atenção continuada, prestação de contas e abertura para alterar a narrativa quando práticas e relações mudarem.",
+  "activity": "Em 35 minutos, escreva um manifesto de 500 a 800 palavras usando os seis registros anteriores. Inclua contexto, identidade, público prioritário, mensagem central, uma história consentida ou fictícia, escolhas de voz, uma tensão, práticas de coerência, limite e convite. Faça as três leituras factual, ética e de recepção. Produto: manifesto datado com lista de três revisões necessárias.",
+  "book_prompt": "No registro 7 do seu Book, integre os seis registros em um manifesto narrativo provisório. Inclua contexto, evidências, decisões, consentimentos ou anonimização, linguagem, tensões entre frentes, condições de sustentabilidade e um convite limitado. Registre quais leitores revisarão o texto, que evidência ainda falta, a decisão de publicar ou revisar e o próximo passo com data ou critério de revisão.",
+  "quiz": {
+    "question": "O que torna um manifesto narrativo responsável e revisável?",
+    "options": [
+      "Grande quantidade de histórias para provar impacto em qualquer contexto social.",
+      "Integração de compromisso, evidências, autoria, limites, convite e revisão futura.",
+      "Texto definitivo que substitui escuta, prática institucional e prestação de contas.",
+      "Convicção forte, linguagem inspiradora e nenhuma menção a limites ou dúvidas."
+    ],
+    "answer_index": 1,
+    "explanation": "A alternativa correta integra sentido e responsabilidade: mostra evidências, protege autoria, declara limites, convida sem impor e prevê revisão. As demais valorizam inspiração sem transparência, quantidade sem contexto ou um texto fechado que dispensaria prática e escuta."
+  },
+  "references": [],
+  "course_id": "curso-04",
+  "course_title": "Narrativa, Identidade e Posicionamento"
+}

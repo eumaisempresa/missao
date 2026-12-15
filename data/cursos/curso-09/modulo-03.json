@@ -1,0 +1,22 @@
+{
+  "number": 3,
+  "title": "Independência, conflitos e limites de influência",
+  "outcome": "Matriz de dependências e protocolo de decisão para reconhecer conflitos, preservar voz institucional e comunicar limites.",
+  "lesson": "Independência institucional não significa ausência de relações ou recusa de todo apoio. Significa conseguir explicar como decisões são tomadas, quais compromissos existem e onde a missão estabelece limites. Uma fonte pode ter influência legítima, como exigir um relatório do uso pactuado, e também tentar influência indevida, como condicionar apoio a uma posição pública alheia ao propósito acordado. O primeiro passo é distinguir prestação de contas, colaboração e controle.\n\nUma matriz simples cruza poder de influência com dependência da instituição. Para cada relação, registre quem decide, quem pode interromper o recurso, que informação circula, qual decisão pode ser afetada e qual salvaguarda existe. Salvaguardas podem incluir decisão colegiada, declaração de conflito, ata, regras de recusa, transparência sobre apoio e canais para discordância. Não basta dizer que alguém é imparcial; documente o processo e distribua a responsabilidade. Em coletivos pequenos, uma mesma pessoa pode apoiar, coordenar e avaliar, tornando a separação de papéis especialmente importante.\n\nConflito de interesse não prova má-fé e declarar um conflito não resolve tudo automaticamente. O cuidado é criar uma pausa antes da decisão, informar as pessoas relevantes e avaliar se a participação deve ser limitada. Também considere conflitos que afetam beneficiários, parceiros e trabalhadores, não apenas quem assina contratos. Este módulo não oferece orientação jurídica nem determina o que é permitido em cada caso. Quando houver obrigação legal, risco de retaliação ou impacto grave, consulte instâncias competentes. A aplicação concreta é uma decisão rastreável: qual influência foi reconhecida, qual limite foi comunicado e o que faria a instituição suspender ou revisar a relação.",
+  "activity": "Em 30 minutos, liste cinco relações de apoio ou influência e preencha poder, dependência, decisão afetada, salvaguarda existente e lacuna. Escolha uma situação e redija um protocolo de três passos para declarar, pausar e decidir. Produto claro: matriz datada e protocolo aplicável a uma decisão real.",
+  "book_prompt": "No registro 3 do seu Book, analise cinco relações institucionais quanto a dependência, poder de influência, decisões afetadas, evidências de transparência e salvaguardas. Escolha um conflito ou tensão real, registre a decisão que precisa de proteção, comunique um limite e defina o próximo passo, incluindo quando e por que revisar a relação.",
+  "quiz": {
+    "question": "Qual ação protege melhor a independência sem negar relações de apoio?",
+    "options": [
+      "Aceitar toda condição de apoiadores para demonstrar confiança e manter recursos disponíveis.",
+      "Recusar qualquer apoio externo, evitando relações que possam gerar influência sobre decisões.",
+      "Documentar influência, declarar conflitos, distribuir decisão e comunicar limites verificáveis.",
+      "Delegar decisões sensíveis à pessoa mais próxima do apoiador para acelerar a negociação."
+    ],
+    "answer_index": 2,
+    "explanation": "A prática correta reconhece que apoio e influência existem, criando transparência, distribuição de decisão e limites comunicáveis. As outras respostas aceitam controle, isolam a instituição de toda cooperação ou concentram poder justamente onde o conflito pode ser maior."
+  },
+  "references": [],
+  "course_id": "curso-09",
+  "course_title": "Sustentabilidade Institucional e Recursos"
+}

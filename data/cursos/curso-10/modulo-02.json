@@ -1,0 +1,28 @@
+{
+  "number": 2,
+  "title": "Mapear conhecimentos e arquivos",
+  "outcome": "Mapa de conhecimentos, suportes, localização, dependências e lacunas, distinguindo memória viva de arquivo documental.",
+  "lesson": "Mapear memória não é simplesmente listar pastas. É descobrir onde um conhecimento existe, em que formato, quem consegue interpretá-lo e o que se perderia se um suporte falhasse. Um procedimento pode estar em um arquivo digital, mas também na experiência de uma pessoa, em uma conversa gravada, em objetos, legendas ou decisões tomadas ao longo do tempo. O mapa precisa mostrar relações: “este conjunto explica aquele”, “esta senha depende daquela pessoa” e “este termo só faz sentido com a história do projeto”.\n\nUse campos simples: item ou conjunto, finalidade, suporte, localização, responsável pelo contexto, sensibilidade, dependência técnica, estado de conservação e próxima ação. Diferencie original, cópia, rascunho e versão publicada. Um arquivo sem data, autor ou contexto pode sobreviver como objeto e ainda assim perder valor interpretativo. Por isso, registre metadados mínimos sem inventar certezas: quando não souber, escreva “desconhecido” e indique como investigar. Faça também um inventário de conhecimentos não documentados, como uma sequência que só alguém sabe executar.\n\nO limite importante é não transformar o mapeamento em coleta indiscriminada. Não copie tudo para uma nova plataforma nem fotografe documentos sensíveis sem finalidade. Comece por amostra representativa e priorize aquilo que é único, difícil de reconstruir ou necessário para compreender uma decisão. O programa Memória do Mundo da UNESCO enfatiza preservação e acesso ao patrimônio documental, mas acesso responsável depende de contexto, condições e direitos. Neste módulo, o produto não é uma migração tecnológica nem um projeto de negócio: é um mapa legível que orienta escolhas futuras e revela lacunas.",
+  "activity": "Em 30 minutos, escolha um conjunto real de arquivos e faça um mapa com pelo menos oito itens ou grupos. Para cada um, registre suporte, localização, contexto, sensibilidade, dependência e estado. Marque três itens críticos e uma lacuna de conhecimento vivo. Produto: tabela datada e lista priorizada de três ações de baixo risco.",
+  "book_prompt": "No registro 2 do seu Book, mapeie pelo menos oito itens ou conjuntos reais, indicando suporte, localização, contexto, pessoa que sabe explicá-los, sensibilidade, dependência técnica e lacuna. Converta a evidência em uma decisão de prioridade, descreva o próximo passo reversível e indique o critério que fará você reordenar o mapa.",
+  "quiz": {
+    "question": "Qual prática produz um mapa de memória mais útil?",
+    "options": [
+      "Copiar todos os arquivos sem distinguir versões, contexto ou sensibilidade.",
+      "Manter o mapa apenas na memória de uma pessoa para evitar complexidade.",
+      "Priorizar itens únicos, registrar contexto e marcar desconhecimentos como lacunas.",
+      "Publicar o inventário inteiro para que qualquer visitante complete os dados."
+    ],
+    "answer_index": 2,
+    "explanation": "Um mapa útil relaciona item, contexto, localização, sensibilidade e lacunas, permitindo priorização sem fingir certeza. As outras opções ampliam risco, concentram dependência ou expõem informação sem finalidade clara."
+  },
+  "references": [
+    {
+      "label": "UNESCO — Memory of the World",
+      "url": "https://www.unesco.org/en/memory-world",
+      "description": "Programa sobre preservação, proteção, acesso e consciência do patrimônio documental, respeitando contextos culturais."
+    }
+  ],
+  "course_id": "curso-10",
+  "course_title": "Legado, Memória e Continuidade"
+}

@@ -1,0 +1,33 @@
+{
+  "number": 7,
+  "title": "Mapa de impacto revisável e sustentabilidade da missão",
+  "outcome": "Mapa integrado dos sete registros, com hipóteses, sinais, limites, decisões e critérios para adaptar, pausar ou encerrar a missão.",
+  "lesson": "Um mapa de impacto revisável é uma síntese viva dos sete registros: problema e resultado desejado; públicos e contexto; cadeia de transformação; premissas; sinais e evidências; limites e efeitos indesejados; e decisão de revisão. Ele não é um quadro para justificar retrospectivamente uma escolha já tomada. Deve mostrar o que sabemos, o que inferimos, quais vozes participaram, quais dados sustentam cada hipótese, quais riscos permanecem e que decisão será tomada diante de evidência nova.\n\nOrganize o mapa em camadas legíveis. Na primeira, descreva a condição e o resultado sem confundir atividade com mudança. Na segunda, localize públicos prioritários, afetados e ausentes. Na terceira, desenhe elos da cadeia e premissas. Na quarta, associe sinais a fontes, periodicidade, limitações e proteção de dados quando aplicável. Na quinta, explicite limites, alertas, respostas e responsável por revisar. Inclua uma coluna “o que faria mudar de ideia”; ela evita que a missão selecione apenas confirmações.\n\nRevisão não significa abandonar propósito a cada variação. Significa distinguir um ruído pontual de um padrão relevante, ouvir interpretações diferentes e atualizar o desenho em proporção às evidências. Uma decisão pequena pode ser mantida, adaptada, pausada ou encerrada. Sustentabilidade institucional aqui não é crescer a qualquer custo: é preservar capacidade de cumprir a missão sem consumir pessoas, confiança, recursos ou dados além do justificável. Use a referência da ONU sobre ODS apenas como linguagem de alinhamento público, não como prova de impacto local. O mapa final deve ser compreensível para alguém que não participou do projeto e suficientemente honesto para admitir incerteza.",
+  "activity": "Em 45 minutos, integre os seis registros anteriores em um mapa com camadas de problema, públicos, cadeia, premissas, evidências, riscos e revisão. Produto: mapa de duas páginas acompanhado de uma decisão revisável e calendário de escuta.",
+  "book_prompt": "No registro 7 do seu Book, integre os seis registros anteriores em um mapa de impacto datado. Mostre contexto, evidências, lacunas, decisão, próximo passo, limites e o que faria você mudar de ideia; indique como preservar confiança, recursos e dados ao revisar.",
+  "quiz": {
+    "question": "O que torna um mapa de impacto uma ferramenta de sustentabilidade institucional?",
+    "options": [
+      "A possibilidade de revisar hipóteses, proteger recursos e interromper efeitos danosos.",
+      "A quantidade de indicadores, independentemente de utilidade ou custo de coleta.",
+      "A promessa de manter a mesma estratégia mesmo quando o contexto se altera.",
+      "A apresentação de resultados positivos como prova suficiente de legado duradouro."
+    ],
+    "answer_index": 0,
+    "explanation": "A sustentabilidade depende de aprender, ajustar e interromper quando necessário, preservando confiança, pessoas, recursos e dados. As demais confundem rigidez, volume ou narrativa positiva com continuidade responsável."
+  },
+  "references": [
+    {
+      "label": "Objetivos de Desenvolvimento Sustentável (Nações Unidas Brasil)",
+      "url": "https://brasil.un.org/pt-br/sdgs",
+      "description": "Referência pública da ONU para relacionar impactos sociais, ambientais e institucionais a objetivos de desenvolvimento sustentável."
+    },
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto oficial da Lei nº 13.709/2018 sobre finalidade, necessidade, transparência, segurança, prevenção e responsabilização."
+    }
+  ],
+  "course_id": "curso-03",
+  "course_title": "Transformação e Impacto da Missão"
+}

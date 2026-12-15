@@ -1,0 +1,28 @@
+{
+  "number": 6,
+  "title": "Inteligência artificial e revisão humana",
+  "outcome": "Usar IA de modo transparente e limitado, protegendo dados, verificando saídas, detectando vieses e preservando responsabilidade humana editorial.",
+  "lesson": "Uma ferramenta de inteligência artificial pode resumir, sugerir títulos, comparar versões ou ajudar a encontrar perguntas, mas não é uma fonte por si só. Sua saída pode inventar referências, misturar contextos, reproduzir vieses e apresentar segurança verbal sem evidência. O primeiro cuidado é definir a tarefa e o limite: ideação, organização e revisão formal são diferentes de decidir fatos sensíveis, atribuir intenção a alguém ou publicar uma afirmação sem conferência. Registre qual ferramenta foi usada, para quê, em que data e quais partes da saída foram aproveitadas.\n\n\n\nProteja informações que não precisam ser enviadas. Não cole dados pessoais, depoimentos identificáveis, documentos confidenciais ou material protegido apenas para obter uma resposta mais conveniente. Mesmo quando uma plataforma oferece controles, a decisão de compartilhar deve considerar finalidade, necessidade, segurança e expectativas. Depois da geração, volte às fontes primárias: confira citações, números, nomes, datas, traduções e omissões. Leia o texto como editor responsável, não como aprovador automático. Uma revisão humana real precisa poder rejeitar a sugestão e explicar a decisão.\n\n\n\nA UNESCO destaca direitos humanos, transparência, responsabilidade, privacidade, não discriminação e supervisão humana como princípios para uso ético de IA. Isso não transforma uma recomendação internacional em manual jurídico ou garantia de ferramenta. No conteúdo institucional, informe o uso de IA quando isso for relevante para transparência e confiança, especialmente em imagens sintéticas, tradução, voz ou texto substancialmente gerado. Verifique acessibilidade e impacto sobre grupos pouco representados. Aplique um protocolo curto: classifique risco, minimize dados, gere apenas o necessário, confronte com fontes, faça leitura humana, registre alterações e defina quem responde pela publicação. Se a evidência não puder ser verificada, a resposta correta é não publicar aquela parte.",
+  "activity": "Em 30 minutos, use uma ferramenta de IA apenas com um tema não sensível para solicitar um resumo ou estrutura. Compare a saída com duas fontes confiáveis, marque erros, omissões, vieses e trechos sem apoio, reescreva o resultado e registre prompt, uso, revisão e decisão. Produto observável: ficha de auditoria humana com versão antes/depois.",
+  "book_prompt": "No registro 6 do seu Book, documente uma tarefa de IA de baixo risco, finalidade, ferramenta, data, dados enviados, saída aproveitada e fontes usadas na conferência. Registre pelo menos um erro, omissão ou incerteza, descreva a revisão humana, decida o que pode ser publicado e indique próximo passo e critério para interromper o uso.",
+  "quiz": {
+    "question": "Qual fluxo preserva melhor a responsabilidade humana ao usar IA em conteúdo?",
+    "options": [
+      "Pedir um texto, aceitar a fluidez da resposta e publicar sem informar a ferramenta.",
+      "Definir tarefa e limites, minimizar dados, conferir fontes, revisar e registrar decisões.",
+      "Enviar dados pessoais para obter um resultado mais contextualizado e preciso.",
+      "Usar a IA como fonte final quando a resposta trouxer citações com aparência acadêmica."
+    ],
+    "answer_index": 1,
+    "explanation": "O fluxo mantém finalidade, proteção de dados, verificação, supervisão e rastreabilidade editorial. As demais confundem fluência com verdade, ampliam exposição de dados ou tratam citações geradas como evidência automaticamente válida."
+  },
+  "references": [
+    {
+      "label": "Recommendation on the Ethics of Artificial Intelligence — UNESCO",
+      "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+      "description": "Página oficial com valores e princípios de direitos humanos, transparência, responsabilidade, supervisão humana, privacidade e não discriminação em IA."
+    }
+  ],
+  "course_id": "curso-05",
+  "course_title": "Repertório, Curadoria e Ética do Conteúdo"
+}

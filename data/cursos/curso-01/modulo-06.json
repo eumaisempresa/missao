@@ -1,0 +1,33 @@
+{
+  "number": 6,
+  "title": "Escolhas coerentes: propósito como critério, não como slogan",
+  "outcome": "Quadro de decisão que compara alternativas por coerência, efeitos, custos, limites, alianças e possibilidade de recusa.",
+  "lesson": "Propósito só ganha realidade quando ajuda a escolher. Uma oportunidade pode parecer alinhada porque usa palavras nobres, mas contrariar o propósito na prática: exigir exposição indevida, depender de urgência permanente, excluir as pessoas que deveria atender ou consumir recursos necessários para manter a contribuição. Para decidir, descreva as alternativas sem embelezamento e compare direção, destinatários, efeitos prováveis, custos, condições de integridade e reversibilidade.\n\nUm quadro simples pode usar três níveis: coerente, possível com ajustes e incompatível por enquanto. Não transforme a classificação em julgamento moral de pessoas ou organizações. Registre incertezas e pergunte que informação mudaria a decisão. Uma escolha coerente pode ser adiar, reduzir escopo, pedir parceria, cobrar condições ou recusar. Recusa não é falta de propósito; pode ser a forma de preservar qualidade, autonomia e sustentabilidade. Da mesma forma, aceitar uma alternativa provisória não é traição automática, desde que o desvio seja nomeado e tenha critério de encerramento.\n\nConsidere efeitos de segunda ordem. Uma ação que entrega conteúdo gratuito pode ampliar acesso, mas também criar dependência de trabalho invisível; uma campanha que dá visibilidade a um tema pode expor pessoas; uma parceria pode ampliar alcance e comprometer independência. Quando houver dados pessoais ou registros de participantes, adote prudência: a LGPD e as orientações da ANPD destacam finalidade, necessidade, segurança e medidas técnicas e administrativas adequadas. Isso não substitui análise específica nem assessoria jurídica. O exercício é aprender a fazer escolhas proporcionais, com alternativas e revisão, em vez de usar a palavra propósito para justificar qualquer oportunidade.",
+  "activity": "Em 30 minutos, escolha uma decisão real com três alternativas. Compare-as em uma matriz com direção, destinatários, efeitos, custos, integridade, reversibilidade e informação faltante. Produto observável: matriz preenchida, decisão provisória, uma condição de negociação e uma regra clara de recusa ou revisão.",
+  "book_prompt": "No registro 6 do seu Book, compare três alternativas reais usando propósito, destinatários, efeitos, custos, limites, privacidade, alianças e reversibilidade. Decida entre aceitar, ajustar, adiar ou recusar, explicando a evidência e a condição de integridade; registre o próximo passo e o critério que fará você revisar a escolha.",
+  "quiz": {
+    "question": "Qual decisão demonstra propósito como critério prático?",
+    "options": [
+      "Aceitar toda oportunidade que use palavras como impacto, cuidado ou transformação.",
+      "Recusar uma parceria que exige exposição não autorizada, embora amplie muito o alcance.",
+      "Escolher a alternativa mais visível para tornar a marca pessoal mais conhecida.",
+      "Manter qualquer compromisso assumido, mesmo quando as condições originais mudaram."
+    ],
+    "answer_index": 1,
+    "explanation": "A decisão aplica uma condição de integridade e reconhece que alcance não compensa violação de privacidade ou autonomia. As outras confundem linguagem com coerência, priorizam visibilidade ou tratam compromisso como imutável."
+  },
+  "references": [
+    {
+      "label": "Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte — ANPD",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Material oficial com orientações e recursos de segurança da informação para operações de pequeno porte; usado como referência de cuidado, não como checklist jurídico exaustivo."
+    },
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (LGPD) — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Fonte oficial para princípios de finalidade, necessidade, transparência, segurança e prevenção aplicáveis à reflexão sobre registros e participantes."
+    }
+  ],
+  "course_id": "curso-01",
+  "course_title": "Propósito e Princípios de Contribuição"
+}

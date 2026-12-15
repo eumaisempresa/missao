@@ -1,0 +1,28 @@
+{
+  "number": 6,
+  "title": "Registro e prestação de contas",
+  "outcome": "Sistema enxuto de registros que conecta decisão, recursos, evidências, resultados, correções e comunicação às partes interessadas.",
+  "lesson": "Registrar não é burocratizar tudo; é preservar a memória necessária para que uma instituição explique o que fez, aprenda e possa ser responsabilizada. Um registro de governança deve responder, com o nível de detalhe adequado, a perguntas como: qual era o propósito, quem decidiu, quais informações foram consideradas, quais recursos foram usados, quem foi afetado, qual resultado ocorreu e o que será corrigido? A prestação de contas é mais ampla que um relatório financeiro. Inclui assumir responsabilidades, tornar evidências acessíveis a quem tem legitimidade para pedir explicações e agir quando a realidade diverge do plano.\n\nEscolha o registro conforme a decisão. Uma ata pode documentar participantes, pauta, decisão, divergências, impedimentos e encaminhamentos. Um relatório de projeto pode conectar atividades, recursos, indicadores, limites e aprendizados. Um registro de incidente deve preservar horário, fato observado, contenção, comunicação, impacto estimado e próximos passos, sem especulação apresentada como certeza. Uma lista de presença não prova que uma decisão foi justa; um balanço financeiro não explica sozinho por que um grupo foi priorizado. Evidências diferentes respondem a perguntas diferentes.\n\nConsidere uma organização que recebeu recurso para restaurar um acervo. A prestação de contas pode mostrar valor recebido, despesas por categoria, fornecedores, etapas concluídas, imagens ou laudos apropriados, dificuldades e decisão sobre saldo. Não precisa publicar dados bancários, endereços pessoais ou documentos completos quando uma versão agregada atende à finalidade. Se houve atraso, a explicação deve separar causa confirmada, hipótese e efeito, indicar quem acompanhou e registrar a medida corretiva. Esconder a falha destrói confiança; exagerá-la ou culpar uma pessoa sem evidência também é irresponsável.\n\nDefina periodicidade, responsável, destinatário, formato e prazo de retenção. Crie uma trilha mínima: decisão, execução, evidência, revisão e resposta. Convide perguntas e registre a resposta ou a impossibilidade de fornecê-la. A prestação de contas não promete que todos receberão todos os dados, nem transforma voluntários em auditores. Em temas regulados, recursos públicos, proteção de dados, segurança ou denúncia, use os canais e obrigações aplicáveis e busque apoio competente. Neste curso, o objetivo é construir um hábito institucional de explicação, correção e aprendizagem proporcional.",
+  "activity": "Em 30 minutos, escolha um projeto ou decisão e crie um modelo de prestação de contas. Inclua propósito, decisão, participantes, recursos, evidências, resultados, desvios, correções, destinatários, periodicidade e limites de divulgação. Produto claro: relatório de uma página com uma seção de fatos, outra de interpretações e um encaminhamento verificável.",
+  "book_prompt": "No registro 6 do seu Book, construa uma prestação de contas sobre a decisão analisada: propósito, autoridade, recursos, evidências, resultado, desvio, impacto, correção e perguntas recebidas. Separe fatos de hipóteses, proteja dados desnecessários e indique destinatários e periodicidade. Feche com a decisão de corrigir, manter ou investigar algo, o próximo passo responsável e a evidência que revisará a escolha.",
+  "quiz": {
+    "question": "Qual registro sustenta melhor uma prestação de contas institucional?",
+    "options": [
+      "Um relatório que conecta propósito, decisão, recursos, evidências, resultados, limites e correções.",
+      "Um texto promocional que destaca êxitos e omite desvios para preservar confiança.",
+      "Uma ata sem decisão ou responsáveis, acompanhada apenas de recibos financeiros.",
+      "Uma coleção de documentos originais compartilhados sem classificação ou explicação para o público."
+    ],
+    "answer_index": 0,
+    "explanation": "A prestação de contas conecta decisão e propósito a evidências, recursos, resultados, limites e correções, permitindo compreensão e aprendizado. As demais omitem informação relevante, fragmentam a responsabilidade ou expõem documentos sem contexto e proteção."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto oficial da Lei nº 13.709/2018, com princípios de finalidade, necessidade, transparência, segurança, prevenção, responsabilização e prestação de contas."
+    }
+  ],
+  "course_id": "curso-08",
+  "course_title": "Governança, Ética e Responsabilidade Institucional"
+}

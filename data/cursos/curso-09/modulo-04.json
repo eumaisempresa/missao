@@ -1,0 +1,22 @@
+{
+  "number": 4,
+  "title": "Pessoas, capacidade e carga sustentável",
+  "outcome": "Mapa de capacidade institucional que inclui papéis, carga, conhecimento crítico, acessibilidade, descanso e continuidade de responsabilidades.",
+  "lesson": "Capacidade institucional é a relação entre o que a missão exige e o que as pessoas conseguem sustentar nas condições existentes. Não é uma medida de disposição moral. Uma equipe pode ter competência e ainda assim não ter horas, descanso, segurança, acessibilidade ou apoio suficientes. Para analisar capacidade, descreva a entrega, as funções necessárias, o tempo aproximado, o conhecimento envolvido e as restrições relevantes. Inclua tarefas de bastidor, acolhimento, documentação e recuperação, pois ignorá-las produz sobrecarga invisível.\n\nUm mapa de carga pode usar quatro perguntas: quem faz, com que frequência, com qual margem de substituição e qual sinal mostra saturação? Registre também conhecimento crítico: senha, relação, procedimento, contexto histórico ou decisão que está apenas na memória de uma pessoa. A solução não é exigir que todos saibam tudo. Pode ser documentar o mínimo necessário, criar dupla de referência, reduzir escopo, alternar exposição ou contratar apoio quando houver condições. A decisão deve respeitar consentimento, limites e assimetrias de poder; voluntariado não elimina necessidade de proteção.\n\nEvite transformar o mapa em ranking de produtividade. Carga sustentável inclui possibilidade de dizer não, pausas, tempo de aprendizagem e reparação após períodos intensos. Uma redução temporária de atividade pode preservar a missão melhor que uma expansão que dependa de exaustão. Este curso não diagnostica burnout, saúde mental ou aptidão profissional. Se houver sofrimento, risco ou violação de direitos, procure apoio adequado. A aplicação é uma conversa institucional com evidências: o que cabe agora, o que precisa ser adiado, qual responsabilidade deve ter dupla cobertura e qual critério levará à revisão do compromisso.",
+  "activity": "Em 30 minutos, escolha uma entrega e faça um mapa com funções, horas aproximadas, responsáveis, substituição, conhecimento crítico e sinais de sobrecarga. Marque duas tarefas invisíveis e proponha uma redução de escopo ou dupla de referência. Produto claro: mapa de capacidade e uma decisão de proteção para a próxima etapa.",
+  "book_prompt": "No registro 4 do seu Book, reúna evidências de carga e capacidade para uma entrega: funções, frequência, tempo, acessibilidade, limites, conhecimento crítico e possibilidade de substituição. Registre o que não deve ser inferido, decida um ajuste de escopo ou cobertura e indique próximo passo, responsável, data e sinal que exigirá revisão.",
+  "quiz": {
+    "question": "Qual leitura trata capacidade institucional de maneira mais responsável?",
+    "options": [
+      "Capacidade é a disposição das pessoas para trabalhar mais quando a missão é importante.",
+      "Capacidade pode ser inferida pelo número de pessoas, sem investigar carga ou substituição.",
+      "Capacidade aumenta quando tarefas críticas ficam concentradas em quem já conhece tudo.",
+      "Capacidade resulta de exigências, tempo, apoio, acessibilidade, conhecimento e limites observáveis."
+    ],
+    "answer_index": 3,
+    "explanation": "A formulação correta entende capacidade como relação entre exigências e condições concretas, incluindo apoio e limites. As demais moralizam disponibilidade, usam contagem de pessoas como atalho ou confundem concentração de conhecimento com resiliência institucional."
+  },
+  "references": [],
+  "course_id": "curso-09",
+  "course_title": "Sustentabilidade Institucional e Recursos"
+}

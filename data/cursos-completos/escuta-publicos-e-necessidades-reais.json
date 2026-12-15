@@ -1,0 +1,189 @@
+{
+  "course_id": "curso-02",
+  "slug": "escuta-publicos-e-necessidades-reais",
+  "title": "Escuta, Públicos e Necessidades Reais",
+  "summary": "Percurso prático para compreender públicos em contexto, formular perguntas abertas, escutar com voluntariedade, ampliar acessibilidade, proteger dados, organizar achados sem exposição e transformar necessidades em decisões institucionais responsáveis.",
+  "objective": "Ao final, produzir um mapa revisável de públicos e necessidades reais baseado em sete registros de escuta, conectando evidências, acessibilidade, consentimento, proteção, divergências, decisões de propósito e próximos passos sem expor pessoas ou prometer efeitos automáticos.",
+  "estimated_workload_hours": 9,
+  "modules": [
+    {
+      "number": 1,
+      "title": "Públicos e contexto",
+      "outcome": "Mapa de públicos, relações, impactos, barreiras e lacunas, distinguindo afetados, participantes e decisores.",
+      "lesson": "Escutar para construir propósito e legado começa reconhecendo que um público não é um rótulo demográfico nem uma persona imóvel. É um conjunto de pessoas em relação com uma questão: alguém pode ser afetado por uma decisão, usar um espaço, cuidar de outra pessoa, oferecer conhecimento, contestar uma proposta ou ficar ausente por barreiras. A mesma pessoa ocupa posições diferentes em situações diferentes, e cada posição altera o que percebe, pode dizer e arrisca perder. Por isso, antes de formular perguntas, descreva o contexto e a relação.\n\nSepare quem é afetado, quem tem experiência direta, quem costuma ficar ausente e quem decide ou distribui recursos. Não presuma que o público mais vocal representa todos. Observe acesso, horário, linguagem, mobilidade, confiança e histórico de promessas não cumpridas. Uma biblioteca pode ouvir frequentadores atuais e ignorar quem não vai por custo, transporte, racismo, deficiência ou experiências anteriores de exclusão. Ausência não é desinteresse automaticamente; pode ser barreira.\n\nO mapa é hipótese para orientar escuta, não censo nem autorização para falar em nome de alguém. Evite coletar dados íntimos antes de saber por que são necessários. Registre o que não sabe e quais grupos deveriam escolher canal, horário ou modo de participação. A finalidade é decidir com mais responsabilidade sobre propósito e legado, não otimizar vendas ou montar uma persona. Escolha uma pergunta de contexto que somente uma escuta respeitosa poderá esclarecer.",
+      "activity": "Em 30 minutos, escolha uma iniciativa cultural, educativa ou comunitária e faça uma matriz com seis públicos. Registre relação, impacto, poder de decisão, barreira, canal preferível e hipótese. Produto: matriz de seis linhas, duas lacunas prioritárias e decisão sobre quem convidar primeiro.",
+      "book_prompt": "No registro 1 do Book, descreva a iniciativa e mapeie seis públicos, distinguindo afetados, participantes, ausentes e decisores. Registre contexto, evidência, barreira e desconhecido; justifique a decisão de priorizar um público sem falar por ele e defina convite, canal, horário e critério de revisão.",
+      "quiz": {
+        "question": "Qual formulação trata públicos de modo contextual e não como rótulos fixos?",
+        "options": [
+          "Público é qualquer pessoa com o mesmo perfil demográfico e comportamento esperado.",
+          "Público é quem se relaciona com a questão em posição situada e pode ser afetado de modo distinto.",
+          "Público é o grupo mais numeroso, pois representa naturalmente os demais.",
+          "Público é somente quem já participa e demonstra interesse declarado."
+        ],
+        "answer_index": 1,
+        "explanation": "Essa formulação considera relação, posição e efeitos diferentes, permitindo investigar ausências. As outras reduzem público a demografia, quantidade ou participação prévia e podem apagar barreiras."
+      },
+      "references": []
+    },
+    {
+      "number": 2,
+      "title": "Perguntas abertas",
+      "outcome": "Roteiro de perguntas abertas, neutras e situadas, com exemplos concretos, pausas e possibilidade de correção.",
+      "lesson": "Uma pergunta aberta convida a pessoa a escolher o que considera relevante, em vez de oferecer uma resposta disfarçada. “Como foi sua última experiência ao acessar este espaço?” abre caminho para episódio, contexto e significado; “Você achou o espaço acolhedor?” já oferece uma categoria e pode induzir um sim ou não. Perguntas boas não são vagas: têm foco, período ou situação, mas deixam a narrativa respirar. “Conte uma ocasião em que buscou apoio e o que aconteceu depois” é delimitada sem antecipar conclusão.\n\nConstrua um roteiro em camadas: experiência, exemplo concreto, condições e o que preservar ou mudar. Use “o que”, “como” e “quando”, evitando “por que” em tom de cobrança. Não encadeie várias perguntas. Faça pausa e devolva uma checagem: “entendi que o horário dificultou; é isso ou há outra parte importante?”. A pessoa pode corrigir sua compreensão.\n\nUma entrevista não revela a verdade total de um público nem deve provar uma decisão já tomada. Evite pedir detalhes que não serão usados. Silêncio pode significar cansaço, insegurança ou falta de confiança; não é convite para insistir. Se o tema for sensível, ofereça saída, canal alternativo e resposta sem identificação. O produto de boa pergunta é experiência compreensível, não frase conveniente. Revise se cada questão permite discordância e se a resposta pode orientar uma decisão de propósito.\n\nNa aplicação, anote também a reação à pergunta: houve pausa, mudança de assunto, exemplo ou correção? Esses sinais não autorizam interpretação isolada, mas ajudam a revisar o roteiro. Compare respostas que discordam e preserve a possibilidade de a necessidade estar em outro lugar. Uma pergunta aberta serve para aprender e também para reconhecer limites do que a conversa pode mostrar.",
+      "activity": "Em 25–35 minutos, transforme cinco perguntas fechadas em perguntas abertas. Escreva pedido de exemplo e aprofundamento para cada uma; simule respostas diversas e remova uma pergunta tendenciosa. Produto: roteiro de cinco perguntas e decisão que cada resposta pode informar.",
+      "book_prompt": "No registro 2, apresente cinco perguntas abertas situadas, evidência buscada e decisão associada. Registre uma pergunta descartada por indução, explique a escolha e defina teste voluntário, incluindo como a pessoa corrigirá ou interromperá.",
+      "quiz": {
+        "question": "Qual pergunta favorece narrativa situada sem induzir conclusão?",
+        "options": [
+          "Você concorda que o horário atual é o principal problema, certo? A pergunta pressupõe uma causa antes de ouvir outras possibilidades.",
+          "Você prefere A ou B, que são as únicas opções viáveis? sem permitir que a pessoa indique outra solução ou prioridade.",
+          "Como foi sua última visita, e o que facilitou ou dificultou sua participação?",
+          "Por que as pessoas não se organizam melhor para participar? e atribui a dificuldade às pessoas antes de conhecer suas condições."
+        ],
+        "answer_index": 2,
+        "explanation": "A pergunta pede experiência concreta e permite facilidades, dificuldades ou nenhum problema. As outras pressupõem causa, restringem respostas ou atribuem culpa."
+      },
+      "references": []
+    },
+    {
+      "number": 3,
+      "title": "Escuta voluntária",
+      "outcome": "Plano de convite, participação, recusa, pausa, registro e devolutiva, sem transformar pessoas em fonte de depoimentos.",
+      "lesson": "Escuta voluntária é relação em que a pessoa sabe por que foi convidada, pode decidir participar e não perde direito por recusar. Dizer “é opcional” não basta quando o convite vem de quem controla um serviço. Informe tema, duração, condutor, registro, uso e saída. Ofereça horário, canal ou mediador alternativo quando possível, sem fingir que isso elimina assimetrias.\n\nPresença é acompanhar sem disputar a narrativa. Faça pausas, não complete frases, registre palavras-chave em vez de transcrever por padrão e peça autorização antes de gravar. Se surgir emoção, não prometa solução que não controla. A pessoa pode corrigir, retirar uma fala ou pedir anonimização conforme o combinado. Recusa, silêncio e saída são dados sobre condições de participação, não falhas a vencer.\n\nReciprocidade não é pagar com exposição: é explicar o que será feito, oferecer síntese para revisão, informar o que mudou e dizer o que não mudou. Evite sempre as mesmas pessoas disponíveis. Não confunda escuta com terapia, investigação de denúncia ou diagnóstico. Se surgir risco, interrompa e encaminhe com cuidado, sem prometer atendimento. Qualidade é autonomia, compreensão e tratamento digno da contribuição.\n\nAntes de começar, combine se a pessoa prefere responder por fala, texto ou outro meio. Ao terminar, confirme quais pontos podem entrar na síntese e quais devem ficar fora. Esse fechamento reduz mal-entendidos e transforma a escuta em compromisso de cuidado, não em coleta unilateral. Registre a recusa como escolha legítima e não como ausência de colaboração.",
+      "activity": "Em 30 minutos, redija convite de uma página com propósito, duração, registro, uso, recusa, saída, contato e retorno. Simule duas recusas e revise respostas. Produto: convite acessível, abertura e plano de devolutiva.",
+      "book_prompt": "No registro 3, documente escuta voluntária com contexto, convite, evidência e decisão. Explique recusa, pausa, correção e saída sem prejuízo; defina devolutiva, próximo passo e condição para interromper se houver pressão ou dano.",
+      "quiz": {
+        "question": "Qual prática demonstra escuta voluntária e reciprocidade?",
+        "options": [
+          "Convidar os mesmos disponíveis até obter respostas consistentes. sem ampliar vozes nem considerar quem ainda não foi ouvido.",
+          "Gravar todas as falas para evitar perda de informação. mesmo quando registro não é necessário ou consentido.",
+          "Prometer que cada relato será convertido em mudança. mesmo sem garantir que a instituição possa cumprir a promessa.",
+          "Explicar finalidade e uso, permitir recusa ou saída e devolver síntese revisável."
+        ],
+        "answer_index": 3,
+        "explanation": "A prática combina informação, autonomia, proteção e retorno honesto, sem prometer resultado fora de controle. As outras normalizam repetição, registro excessivo ou promessa indevida."
+      },
+      "references": []
+    },
+    {
+      "number": 4,
+      "title": "Diversidade e acessibilidade",
+      "outcome": "Plano de participação acessível que reconhece barreiras físicas, digitais, sensoriais, linguísticas, econômicas e relacionais.",
+      "lesson": "Diversidade não é lista decorativa de identidades; reúne experiências e posições que podem alterar o significado de uma iniciativa. Acessibilidade não se resume a rampa ou fonte maior: envolve barreiras físicas, digitais, sensoriais, linguísticas, cognitivas, econômicas e relacionais. A Convenção da ONU trata pessoas com deficiência como sujeitos de direitos e destaca adaptações para participação efetiva. A pergunta prática é o que precisa mudar para compreender, escolher, responder e influenciar.\n\nPergunte preferências sem exigir diagnóstico. Ofereça texto e áudio, linguagem simples, contraste, legenda, intérprete ou comunicação alternativa conforme demanda. Escolha local acessível, horário compatível com transporte e cuidado, pausas e participação assíncrona. Não presuma que uma solução serve a todos; aceite que alguém não queira explicar. Grupos historicamente ignorados podem avaliar o risco antes de falar.\n\nAcessibilidade não autoriza falar pelo grupo nem garante representatividade estatística. Adaptação sem consulta pode constranger. Registre o possível, o impossível e o efeito percebido, sem transformar pessoa em prova de inclusão. Se houver apoio especializado, combine responsabilidades e não prometa recurso inexistente. Participação que exige esforço desproporcional de quem já enfrenta barreiras não é plenamente voluntária; por isso, revise desenho com as próprias pessoas.\n\nA inclusão precisa aparecer no orçamento e no calendário, não somente na intenção. Se uma adaptação não puder ser feita, comunique a limitação antes do encontro e ofereça alternativa realista. Depois, pergunte se o formato permitiu participação e trate a resposta como evidência para a próxima decisão, sem exigir gratidão ou exposição pessoal.",
+      "activity": "Em 35 minutos, audite convite e encontro quanto a local, horário, linguagem, tecnologia, comunicação, custo, privacidade e confiança. Proponha uma adaptação barata e uma que exige recurso. Produto: checklist priorizado, pergunta de preferência e revisão participativa.",
+      "book_prompt": "No registro 4, analise barreiras da escuta sem exigir diagnóstico ou falar por grupos. Registre duas adaptações, quem deve escolhê-las, decisão associada e incerteza; defina próximo passo, recurso e critério de participação efetiva.",
+      "quiz": {
+        "question": "Qual decisão aplica acessibilidade sem presumir solução única?",
+        "options": [
+          "Perguntar preferências, oferecer formatos e revisar barreiras com quem participará.",
+          "Solicitar diagnósticos detalhados antes de oferecer adaptação. mesmo quando a pessoa não quer expor sua condição.",
+          "Convidar somente pessoas familiarizadas com a tecnologia escolhida. para evitar adaptações em vez de revisar barreiras.",
+          "Usar o mesmo formato para todos mantém neutralidade. sem verificar barreiras específicas para cada participante."
+        ],
+        "answer_index": 0,
+        "explanation": "Perguntar preferências e revisar barreiras reconhece diversidade sem exigir exposição. As outras confundem igualdade com uniformidade, condicionam apoio a diagnóstico ou excluem pessoas."
+      },
+      "references": [
+        {
+          "label": "ONU — Convenção sobre os Direitos das Pessoas com Deficiência",
+          "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html",
+          "description": "Fonte oficial sobre direitos, participação, consentimento informado e adaptações para participação efetiva."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Consentimento e proteção de dados",
+      "outcome": "Protocolo proporcional de finalidade, consentimento, minimização, acesso, retenção, descarte e encaminhamento de dúvidas.",
+      "lesson": "Consentimento não é assinatura que encerra responsabilidade. É autorização informada e contextual quando for a base adequada, deixando claro o que ocorrerá com a contribuição. A LGPD traz finalidade, adequação, necessidade, transparência e segurança como lentes de prudência, não receita jurídica para todo caso. Antes de coletar nome, contato, áudio ou informação sensível, pergunte se é necessário, quem acessará, por quanto tempo e se há alternativa menos invasiva.\n\nUm aviso simples informa propósito específico, dados, uso, compartilhamentos, retenção, contato e possibilidades aplicáveis de revisão. Separe participar de autorizar citação identificável ou imagem. Em roda, não prometa anonimato absoluto se outras pessoas ouvirão. Dados sensíveis, crianças e vulnerabilidades exigem cuidado ampliado e, se necessário, orientação especializada.\n\nProteção inclui limitar acesso, armazenamento seguro, retirada precoce de identificadores e não enviar planilhas abertas. A ANPD oferece guia e checklist para pequeno porte; isso ajuda controles básicos, mas não substitui avaliação específica. Em incidente ou dúvida, não improvise promessa: registre, preserve evidências e busque canal competente. Este curso não presta assessoria jurídica. A decisão ética é coletar menos, explicar melhor e respeitar não participação.\n\nConsidere também a cadeia de terceiros: ferramenta, pessoa que transcreve e arquivo compartilhado podem ampliar o acesso. Defina papéis mínimos e elimine cópias desnecessárias. Ao explicar limites, use linguagem clara e deixe espaço para perguntas. Transparência não é despejar texto legal; é tornar a escolha compreensível para aquela participação concreta.",
+      "activity": "Em 30 minutos, crie ficha de proteção com finalidade, dados necessários, opção sem identificação, acessos, armazenamento, retenção, descarte, contato e riscos. Separe autorização de participação e citação. Produto: ficha, fluxo de acesso e pergunta em linguagem simples.",
+      "book_prompt": "No registro 5, liste dados estritamente necessários e vincule cada item a evidência e decisão. Explique consentimento, alternativas, acessos, retenção e descarte; diferencie participação de citação. Defina revisão e resposta a retirada de autorização ou risco.",
+      "quiz": {
+        "question": "Qual desenho aplica finalidade e necessidade ao registrar uma escuta?",
+        "options": [
+          "Coletar nomes, contatos e áudios para preservar possibilidades futuras.",
+          "Explicar uso e acesso, coletar só o necessário e separar participação de citação.",
+          "Pedir autorização geral para qualquer uso posterior, sem prazo.",
+          "Guardar registros indefinidamente, pois podem ser úteis."
+        ],
+        "answer_index": 1,
+        "explanation": "A opção limita coleta ao propósito explicado, informa acesso e preserva escolhas distintas. As outras ampliam dados sem finalidade, tornam autorização genérica ou ignoram retenção."
+      },
+      "references": [
+        {
+          "label": "Planalto — Lei Geral de Proteção de Dados Pessoais",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Fonte legal sobre finalidade, adequação, necessidade, transparência e segurança; não substitui orientação jurídica."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Organizar achados sem expor pessoas",
+      "outcome": "Síntese anonimizada e auditável, com rastreabilidade mínima, divergências, lacunas e proteção contra reidentificação.",
+      "lesson": "Organizar achados é transformar falas em conhecimento para decisão sem transformar pessoas em exemplos públicos. Separe registro bruto, notas e síntese. O bruto tem acesso restrito; a síntese remove nomes, contatos, imagens e combinações raras. “Única cuidadora de trigêmeos no bairro” pode identificar tanto quanto nome. Prefira padrões em conjunto, como “quatro participantes relataram conflito entre horário e cuidado”, sem fabricar consenso.\n\nUse matriz de evidência não identificável, interpretação provisória, divergência ou lacuna e implicação. Diferencie “foi observado” de “pode sugerir”. Preserve rastreabilidade por códigos protegidos apenas quando necessária para corrigir ou retirar; não publique a chave. Ausência e recusa são limites do conjunto, não prova de inexistência. Uma síntese deve mostrar como chegou à hipótese sem abrir histórias pessoais.\n\nNão use frase dramática para dar força, não misture finalidades e não atribua fala a todo grupo. Devolva resultados e revise linguagem com representantes voluntários, sem pedir que alguém autorize conclusões por todos. Se alguém reconhecer a própria fala, avalie correção ou retirada. Proteger não significa apagar conflito; significa comunicar conflito sem entregar identidade.\n\nUma boa síntese preserva também a temporalidade: informe quando as falas foram produzidas e qual mudança de contexto pode alterar o padrão. Não transforme frequência em importância automática. Antes de circular o documento, faça uma leitura de risco: quem poderia ser reconhecido, qual dano ocorreria e qual detalhe pode ser removido sem perder a decisão?",
+      "activity": "Em 35 minutos, transforme seis notas anonimizadas em matriz de achados. Retire identificadores diretos e indiretos, agrupe convergências, preserve divergência e marque lacunas. Produto: síntese de uma página, rastreabilidade protegida e teste de reidentificação.",
+      "book_prompt": "No registro 6, organize seis achados em evidência, interpretação, divergência, lacuna e implicação. Explique identificadores removidos, riscos restantes e acessos; indique decisão, validação, devolutiva e critério para corrigir ou retirar achado.",
+      "quiz": {
+        "question": "Qual síntese organiza evidências sem expor participantes?",
+        "options": [
+          "Publicar frases literais com idade e bairro para dar autenticidade. incluindo detalhes identificáveis no material público.",
+          "Escolher só convergências e omitir recusas para clareza. e descartar relatos divergentes como ruído.",
+          "Agrupar padrões, marcar incertezas, retirar identificadores e restringir acesso à fonte.",
+          "Manter todos os detalhes para leitores conferirem histórias. sem avaliar o risco de identificação indireta."
+        ],
+        "answer_index": 2,
+        "explanation": "Agrupar padrões e manter incertezas preserva valor decisório sem entregar detalhes identificáveis. As demais aumentam exposição, escondem lacunas ou confundem transparência com publicação irrestrita."
+      },
+      "references": [
+        {
+          "label": "ANPD — Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Material oficial com orientações, checklist e registro de operações para proteção proporcional de dados."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Mapa de necessidades e decisões",
+      "outcome": "Mapa priorizado de necessidades, evidências, tensões, decisões, devolutiva e próximos experimentos institucionais.",
+      "lesson": "Necessidade não é preferência isolada nem solução pronta. Descreve condição importante para participar, cuidar, aprender, acessar ou reconhecer-se numa iniciativa. “Precisamos de sala maior” pode significar privacidade, circulação, acústica, segurança ou levar crianças. Volte às evidências: qual condição aparece, para quem, em qual contexto e com qual consequência? Reconhecer uma necessidade não equivale a prometer atendê-la.\n\nMonte linhas com público situado, necessidade, evidências, barreiras, impacto, decisão, tensão e próximo passo. Priorizar não é escolher quem merece cuidado; é explicitar critérios e limites. Uma decisão pode preservar o que funciona, testar canal, encaminhar demanda ou declarar falta de dados. Inclua divergências e efeitos para ausentes. Se o mapa virar ranking de pessoas, retorne ao contexto e aos direitos.\n\nFeche com devolutiva: o que ouvimos, decidiremos, não faremos agora, por quê e quando revisaremos. Experimento institucional precisa de duração, responsável, proteção e interrupção; não é promessa de impacto. Compare decisão com propósito e legado: amplia dignidade, acesso e continuidade ou apenas torna o relatório convincente? Necessidades mudam e entram em conflito; sustentabilidade depende de aprender sem extrair, corrigir sem culpar e manter canais proporcionais.\n\nO mapa não termina no documento: ele orienta conversa institucional e retorno aos públicos. Nomeie quem decidirá, qual recurso está disponível e qual pergunta será reaberta. Uma decisão revisável aceita que a escuta produza limites, inclusive a conclusão de não avançar ainda. Assim, propósito e legado se sustentam por responsabilidade, não por certeza artificial.",
+      "activity": "Em 35 minutos, integre registros anteriores num mapa com quatro necessidades situadas. Para cada uma, registre evidências, público, tensão, decisão, próximo passo, proteção e revisão. Produto: mapa priorizado e devolutiva que diferencie ouvir, decidir, não fazer e revisar.",
+      "book_prompt": "No registro 7, integre públicos, perguntas, participação, acessibilidade, proteção e síntese em quatro necessidades. Para cada linha, indique contexto, evidência, incerteza, decisão e tensão. Feche com devolutiva honesta, próximo passo e critérios que alterem a decisão.",
+      "quiz": {
+        "question": "O que caracteriza um mapa de necessidades responsável?",
+        "options": [
+          "Lista de desejos ordenada por quem falou mais alto. sem considerar evidências nem necessidades diversas.",
+          "Promessa de atender integralmente cada relato. independentemente da capacidade ou do contexto.",
+          "Ranking fixo de públicos que substitui novas escutas. mesmo quando surgem evidências ou públicos ausentes.",
+          "Quadro que liga necessidades situadas a evidências, tensões, decisões e revisão."
+        ],
+        "answer_index": 3,
+        "explanation": "O quadro conecta contexto, evidência, limites e decisão, mantendo tensões e revisão abertas. As demais confundem volume com prioridade, transformam escuta em promessa ou congelam necessidades."
+      },
+      "references": [
+        {
+          "label": "Planalto — Lei Geral de Proteção de Dados Pessoais",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Fonte legal sobre finalidade, adequação, necessidade, transparência e segurança; não substitui orientação jurídica."
+        },
+        {
+          "label": "ANPD — Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Material oficial com orientações, checklist e registro de operações para proteção proporcional de dados."
+        }
+      ]
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: mapa de necessidades e decisão institucional responsável",
+    "challenge": "Use os sete registros do Book para integrar uma situação real de escuta: públicos e contexto, perguntas abertas, participação voluntária, acessibilidade, consentimento, proteção, síntese sem exposição e mapa de necessidades ligado a decisão de propósito ou legado. Diferencie evidência, interpretação, lacuna e promessa; inclua devolutiva e próximo passo revisável.",
+    "deliverable": "Entregue resposta integrada de pelo menos 150 caracteres e justificativa separada de pelo menos 80 caracteres. Inclua os sete registros, quatro evidências situadas, uma divergência, duas lacunas, cuidados de privacidade, decisão, próximo passo, devolutiva e critério de revisão.",
+    "rubric": [
+      "Contexto e evidência: integra os sete registros, situa públicos e necessidades, distingue evidência de interpretação e explicita divergências e lacunas.",
+      "Cuidado e acessibilidade: demonstra voluntariedade, adaptações escolhidas com participantes, finalidade proporcional, proteção de dados e síntese sem reidentificação.",
+      "Decisão e revisão: conecta o mapa a decisão de propósito ou legado, declara limites e devolutiva, e define próximo passo e critérios para revisar ou interromper."
+    ]
+  }
+}

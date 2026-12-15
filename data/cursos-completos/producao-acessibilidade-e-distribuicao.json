@@ -1,0 +1,195 @@
+{
+  "course_id": "curso-06",
+  "slug": "producao-acessibilidade-e-distribuicao",
+  "title": "Produção, Acessibilidade e Distribuição de Conteúdo",
+  "summary": "Um percurso prático para transformar propósito institucional em conteúdo claro, acessível, factual e distribuído com responsabilidade, preservando memória, participação e sustentabilidade editorial sem confundir alcance com valor.",
+  "objective": "Ao final, produzir um pacote editorial revisável com objetivo, pauta, roteiro, formatos acessíveis, revisão factual e inclusiva, plano de canais, critérios de resposta e rotina de revisão, apoiado em evidências e limites explícitos.",
+  "estimated_workload_hours": 9,
+  "modules": [
+    {
+      "number": 1,
+      "title": "Objetivo editorial: propósito antes da publicação",
+      "outcome": "Cartão editorial com público prioritário, pergunta central, contribuição, evidências, limites e critério de sucesso.",
+      "lesson": "Produzir conteúdo com propósito editorial é decidir que mudança de compreensão, conversa ou possibilidade de participação você quer favorecer. Isso é diferente de publicar para preencher um calendário, acumular alcance ou responder a toda tendência. Um objetivo bem formulado nomeia público, situação, pergunta e contribuição: por exemplo, ajudar conselhos comunitários a reconhecer barreiras digitais antes de escolher um canal. O propósito não precisa prometer transformação; precisa delimitar uma contribuição verificável. Pergunte também o que o conteúdo não fará, como substituir atendimento especializado, resolver uma disputa ou falar por pessoas sem sua participação.\n\nUma pauta começa quando existe uma tensão real entre o que as pessoas precisam entender e o que costuma ser omitido. Reúna evidências de contexto: perguntas recorrentes, documentos públicos, relatos autorizados, dados com origem clara e observações do campo. Diferencie fato, interpretação, hipótese e posicionamento. Um título como “acessibilidade é boa para todos” é amplo demais; uma pauta mais útil pergunta quais barreiras aparecem em um formulário de inscrição e quais ajustes são possíveis sem expor dados pessoais. O público não é homogêneo: idade, idioma, deficiência, letramento, conexão e posição de poder alteram a experiência.\n\nHá limites éticos importantes. Não transforme sofrimento em matéria-prima sem consentimento e contexto; não use uma história individual para provar uma afirmação geral; não trate métricas de atenção como evidência de benefício. Quando houver incerteza, escreva-a na pauta e indique como será revisada. Na prática, faça um cartão editorial com propósito, público prioritário, pergunta central, evidência disponível, risco de dano, exclusões e critério de sucesso. Esse cartão orienta decisões posteriores e ajuda uma instituição a preservar memória sem confundir legado com autopromoção.",
+      "activity": "Em 30 minutos, escolha uma iniciativa, memória ou questão pública real e preencha um cartão com público prioritário, situação, pergunta, contribuição, evidência, risco, o que ficará fora e critério de sucesso. Reescreva um objetivo genérico em uma frase verificável. Produto: cartão editorial de uma página.",
+      "book_prompt": "No registro 1 do seu Book, documente o propósito editorial de uma pauta real, incluindo contexto, público prioritário, pergunta central, evidências disponíveis, limites e risco de dano. Registre a decisão sobre o que não será publicado, o próximo passo de apuração e qual observação fará você revisar o objetivo.",
+      "quiz": {
+        "question": "Qual formulação expressa melhor um objetivo editorial responsável?",
+        "options": [
+          "Publicar algo inspirador para aumentar a visibilidade da instituição.",
+          "Ajudar famílias a comparar barreiras de acesso em um serviço público, com fontes verificáveis.",
+          "Falar sobre inclusão de modo amplo para alcançar públicos variados.",
+          "Contar uma história emocionante como se representasse toda a comunidade atendida."
+        ],
+        "answer_index": 1,
+        "explanation": "A formulação delimita público, situação e contribuição verificável, além de apontar a necessidade de fontes. As demais priorizam visibilidade, generalidade ou representação totalizante sem definir aprendizagem, evidência ou limite."
+      },
+      "references": []
+    },
+    {
+      "number": 2,
+      "title": "Pauta e roteiro: transformar intenção em percurso",
+      "outcome": "Pauta desenvolvida e roteiro modular com pergunta, sequência, evidências, fontes e pontos de revisão.",
+      "lesson": "Um roteiro traduz a pauta em uma sequência que alguém consegue acompanhar, questionar e usar. Ele não é apenas uma lista de tópicos: explicita a promessa de entendimento, o ponto de partida, as transições, os exemplos e a saída oferecida ao público. Comece com uma pergunta concreta ou uma situação reconhecível, apresente o contexto mínimo, desenvolva uma ideia por vez e termine com uma ação proporcional, uma fonte ou uma pergunta aberta. A ordem deve servir à compreensão, não esconder lacunas atrás de uma abertura chamativa.\n\nUma pauta robusta mantém três colunas mentais: afirmação, evidência e limite. Se o texto diz que determinado formato facilita o acesso, indique em que observação, estudo ou teste isso se apoia e evite transformar uma possibilidade em garantia. Para entrevistas, prepare perguntas que permitam discordância e identifique quais trechos exigirão confirmação. Para relatos, negocie contexto, anonimização e possibilidade de retirar detalhes identificáveis. Um roteiro modular também permite converter o mesmo núcleo em texto, áudio ou vídeo sem copiar automaticamente vícios de um formato para outro.\n\nO roteiro precisa prever pausas de revisão. Marque afirmações factuais, números, nomes, datas, citações e imagens que demandam conferência. Marque também escolhas de linguagem que podem estereotipar ou apagar atores. Um exemplo: em vez de “a comunidade não participa”, pergunte quem teve acesso à consulta, em qual período e por qual canal. O limite é não confundir fluidez narrativa com prova. Uma história bem contada continua podendo ser incompleta. O produto desta sessão é um roteiro que deixa visíveis as decisões, as fontes e os pontos em que o conteúdo deve ser interrompido para checagem.",
+      "activity": "Em 30 minutos, transforme o cartão do módulo 1 em uma pauta de cinco blocos. Para cada bloco, escreva pergunta, afirmação principal, fonte ou evidência, exemplo e ponto de checagem. Redija uma abertura e um fechamento de até três frases. Produto: roteiro modular com marcações de revisão.",
+      "book_prompt": "No registro 2 do seu Book, anexe a pauta e o roteiro da mesma questão, registrando contexto, evidência para cada afirmação importante, decisão de sequência e próximo passo de apuração. Indique quais trechos dependem de entrevista, fonte pública ou confirmação posterior e o que faria você retirar uma afirmação.",
+      "quiz": {
+        "question": "O que diferencia um roteiro editorial de uma lista de tópicos?",
+        "options": [
+          "Ele elimina ressalvas para que a narrativa pareça mais segura.",
+          "Ele usa frases mais emocionais para prender atenção até o final.",
+          "Ele organiza promessa, contexto, transições, evidências e pontos de revisão.",
+          "Ele repete o mesmo conteúdo em todos os formatos disponíveis."
+        ],
+        "answer_index": 2,
+        "explanation": "Um roteiro responsável torna visíveis a sequência de compreensão e os pontos de evidência e revisão. Emoção pode aparecer, mas não substitui estrutura; eliminar ressalvas oculta limites; repetir formatos ignora as necessidades próprias de cada meio."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial com princípios de finalidade, necessidade, transparência, segurança, prevenção e não discriminação no tratamento de dados pessoais."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Formatos e acessibilidade: remover barreiras no desenho",
+      "outcome": "Matriz de formato e checklist de acessibilidade para texto, imagem, áudio e vídeo.",
+      "lesson": "Acessibilidade editorial começa antes da publicação. Significa desenhar conteúdo para que pessoas com diferentes percepções, movimentos, formas de leitura, idiomas e condições de conexão possam localizar, compreender e usar a informação. Não existe um formato universalmente acessível. Um vídeo sem legendas exclui parte do público; um texto sem estrutura de títulos dificulta navegação; uma imagem com texto essencial sem descrição impede acesso; um PDF escaneado pode ser ilegível para tecnologia assistiva. Cada escolha deve considerar a tarefa que o público precisa realizar.\n\nUse redundância útil, não duplicação automática. Uma peça audiovisual pode ter fala clara, legendas revisadas, descrição de elementos visuais relevantes e transcrição. Um carrossel pode ser acompanhado por texto equivalente em ordem linear. Contraste, tamanho de fonte, foco visível, linguagem direta e controles identificáveis ajudam, mas não substituem teste com pessoas e ferramentas. Escreva alternativas textuais que transmitam função e informação, não uma enumeração decorativa. Se uma fotografia mostra uma fila interrompida por falta de atendimento, a descrição deve explicar esse sentido apenas quando ele for sustentado pelo contexto, sem inventar emoção ou intenção.\n\nAcessibilidade também é uma questão de poder e participação. Não fale de pessoas com deficiência apenas como destinatárias passivas; quando possível, convide revisão remunerada ou reconhecida e respeite a autonomia de quem participa. Evite prometer conformidade total só porque um checklist foi preenchido. Padrões técnicos, como as WCAG, são referências para critérios testáveis, não selo automático de experiência inclusiva. Na atividade, escolha um conteúdo e faça a mesma mensagem passar por dois formatos, registrando barreiras, solução, limitação restante e teste que ainda falta. O objetivo é ampliar acesso sem transformar acessibilidade em favor ou ornamento.",
+      "activity": "Em 35 minutos, escolha um texto, cartaz ou vídeo existente e faça uma matriz com público, tarefa, barreira provável, adaptação e teste. Produza uma versão alternativa: descrição de imagem, transcrição, legenda ou texto linear. Produto: matriz e checklist com pelo menos oito verificações e uma limitação declarada.",
+      "book_prompt": "No registro 3 do seu Book, compare dois formatos para a mesma mensagem. Registre contexto, público e tarefa, evidência de cada barreira, decisão de adaptação e próximo passo de teste com pessoa ou tecnologia pertinente. Descreva o que a adaptação resolve, o que permanece incerto e qual evidência levaria a uma revisão.",
+      "quiz": {
+        "question": "Qual prática amplia acessibilidade de uma peça audiovisual?",
+        "options": [
+          "Adicionar música de fundo para manter o interesse de quem assiste.",
+          "Reduzir o texto falado para tornar o vídeo mais rápido.",
+          "Usar imagens decorativas para compensar uma explicação difícil.",
+          "Oferecer fala clara, legendas revisadas e transcrição equivalente."
+        ],
+        "answer_index": 3,
+        "explanation": "Fala clara, legendas e transcrição oferecem caminhos complementares para localizar e compreender a mensagem. Música, velocidade reduzida de texto ou decoração podem até criar novas barreiras e não substituem informação acessível."
+      },
+      "references": [
+        {
+          "label": "Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei nº 13.146/2015)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+          "description": "Texto legal oficial brasileiro sobre direitos, acessibilidade, desenho universal e participação da pessoa com deficiência."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Revisão factual e inclusiva: confiança sem apagar incertezas",
+      "outcome": "Registro de revisão com alegações, fontes, status, linguagem inclusiva, consentimentos e correções previstas.",
+      "lesson": "Revisar conteúdo é testar se cada afirmação importante está apoiada, delimitada e apresentada de modo que o público possa avaliar sua relevância. Faça um inventário de alegações: nomes, cargos, datas, números, relações de causa, citações, imagens e generalizações. Para cada item, registre a fonte primária disponível, a data de acesso, o que a fonte realmente sustenta e o grau de incerteza. Uma fonte oficial pode confirmar um dado administrativo, mas não necessariamente explicar experiência vivida ou provar causalidade. A revisão não deve inventar precisão onde há estimativa.\n\nA revisão inclusiva olha para quem aparece, quem é descrito, quem fala e quem fica responsável pelo problema. Procure sujeito oculto, linguagem que atribui culpa a grupos, metáforas capacitistas, estereótipos raciais, apagamento de gênero e exemplos que tratam uma experiência como universal. Substitua generalizações por escopo: “nos relatos coletados neste período” é diferente de “a comunidade pensa”. Se usar testemunho, confirme contexto, pronúncia, cargo, autorização e a possibilidade de retirar informação identificável. Consentimento não é licença para explorar vulnerabilidade nem elimina dever de proteger.\n\nEstabeleça um protocolo simples: autor marca dúvidas; revisor verifica; pessoa responsável decide manter, qualificar, corrigir ou retirar; versão publicada registra a correção quando necessário. Não terceirize toda revisão para uma ferramenta automática: sistemas podem reproduzir vieses, perder ironia e sugerir segurança indevida. Em caso de dano potencial, interrompa a publicação e escale para a instância adequada da instituição. O resultado não é um texto sem risco, e sim um conteúdo mais honesto sobre evidência, voz, limites e caminho de correção.",
+      "activity": "Em 30 minutos, revise um rascunho de 400 a 600 palavras. Monte uma tabela com ao menos oito alegações, fonte, suporte real, dúvida e decisão. Faça uma segunda leitura procurando apagamentos, estereótipos e dados identificáveis. Produto: registro de revisão e rascunho com alterações justificadas.",
+      "book_prompt": "No registro 4 do seu Book, documente a revisão factual e inclusiva de um rascunho: contexto, alegações verificadas, fontes, incertezas, escolhas de linguagem, consentimentos e decisão de manter, qualificar, corrigir ou retirar. Indique a evidência que sustenta a decisão e o próximo passo caso surja contestação ou nova informação.",
+      "quiz": {
+        "question": "Como revisar uma afirmação factual de maneira responsável?",
+        "options": [
+          "Registrar a alegação, verificar a fonte, delimitar o alcance e declarar incerteza.",
+          "Preferir a fonte mais recente, mesmo quando ela não sustenta a relação causal.",
+          "Confirmar se a frase combina com a intenção e publicar sem fonte aparente.",
+          "Substituir todos os dados por relatos pessoais para evitar linguagem técnica."
+        ],
+        "answer_index": 0,
+        "explanation": "A revisão responsável conecta alegação e fonte, testa o suporte real, delimita alcance e torna incertezas visíveis. Intenção, atualidade isolada ou relatos pessoais não garantem comprovação nem eliminam a necessidade de contexto."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Lei oficial que estabelece princípios como finalidade, necessidade, transparência, segurança, prevenção e não discriminação para dados pessoais."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Canais e distribuição responsável: chegar sem invadir",
+      "outcome": "Plano de distribuição por público e canal, com consentimento, proteção de dados, acessibilidade, moderação e contingência.",
+      "lesson": "Distribuir conteúdo é escolher onde, quando e sob quais condições ele pode ser encontrado e usado. O canal não é neutro: cada plataforma define formatos, notificações, mecanismos de busca, moderação, métricas e formas de coleta de dados. Comece pela necessidade do público, não pelo canal mais popular. Uma informação urgente pode exigir página estável, texto simples e alternativa offline; uma memória institucional pode precisar de arquivo com contexto, data, autoria e permissão de reutilização. Reaproveitar uma peça exige revisão de linguagem, proporção, legendas e chamada à ação.\n\nResponsabilidade inclui tratar dados pessoais com finalidade, necessidade, transparência, segurança e prevenção. A LGPD apresenta esses princípios e não deve ser resumida a “pedir consentimento para tudo”; a base e o tratamento dependem do caso concreto. Em conteúdo participativo, explique por que um dado é solicitado, quem poderá vê-lo, por quanto tempo e como a pessoa pode escolher não fornecer. Colete o mínimo. Não publique rosto, nome, voz ou localização apenas porque apareceram em uma atividade. Para dúvidas jurídicas, encaminhe à pessoa ou área competente; este curso não presta assessoria jurídica.\n\nMonte uma matriz canal–público–finalidade–risco–adaptação–moderação. Inclua o que acontece com comentários abusivos, correções, denúncias e indisponibilidade da plataforma. Distribuição responsável não significa falar baixo; significa tornar a circulação previsível, proporcional e reversível quando possível. Um plano bom aceita que certos canais não são adequados, que uma audiência não autorizada pode surgir e que retirar uma publicação não apaga cópias. Por isso, decisão de publicação deve considerar durabilidade, contexto e capacidade real de acompanhar respostas.",
+      "activity": "Em 35 minutos, escolha um conteúdo e compare três canais. Para cada um, registre público, finalidade, acessibilidade, dados envolvidos, risco, moderação, alternativa e contingência. Escreva uma mensagem de transparência de até 600 caracteres. Produto: matriz de distribuição e plano de resposta inicial.",
+      "book_prompt": "No registro 5 do seu Book, registre a decisão de distribuição de um conteúdo: contexto, público, finalidade de cada canal, dados mínimos, consentimentos ou outra base a confirmar, adaptação acessível, risco e moderação. Defina o próximo passo, uma alternativa de canal e a evidência que faria você suspender ou redirecionar a publicação.",
+      "quiz": {
+        "question": "Qual decisão demonstra distribuição responsável?",
+        "options": [
+          "Escolher o canal mais popular sem avaliar adequação, acessibilidade ou público.",
+          "Relacionar canal à finalidade, minimizar dados e prever acessibilidade e moderação.",
+          "Coletar todos os dados possíveis para personalizar mensagens futuras.",
+          "Publicar rostos e nomes porque a atividade ocorreu em espaço público."
+        ],
+        "answer_index": 1,
+        "explanation": "Distribuição responsável relaciona canal e finalidade, limita dados e prevê acesso, moderação e contingência. Popularidade não resolve adequação; espaço público não elimina proteção; coleta ampla contraria minimização e previsibilidade."
+      },
+      "references": [
+        {
+          "label": "Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Guia público da ANPD com orientações e materiais de apoio sobre segurança da informação para agentes de pequeno porte."
+        },
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial da LGPD sobre princípios e medidas de proteção de dados pessoais."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Medir resposta sem vaidade: aprender com sinais proporcionais",
+      "outcome": "Quadro de avaliação que combina evidência de compreensão, acesso, participação, qualidade da resposta e limites das métricas.",
+      "lesson": "Medir resposta editorial não é procurar o maior número; é investigar se o conteúdo cumpriu a contribuição que motivou sua produção. Alcance, visualizações e curtidas descrevem exposição ou interação dentro de um sistema, mas não provam compreensão, mudança de prática ou benefício. Uma peça pode ter pouca audiência e ser decisiva para um grupo específico; outra pode viralizar porque provoca confusão. Comece pelo objetivo do módulo 1 e formule uma pergunta de avaliação: quem encontrou a informação, conseguiu usá-la, encontrou barreira ou ofereceu correção?\n\nCombine sinais quantitativos e qualitativos. Registre visualizações ou downloads quando forem pertinentes, mas também procure conclusão de uma tarefa, perguntas recorrentes, pedidos de formato alternativo, correções, relatos voluntários e tempo de resposta. Defina previamente período, público observado e limitações. Não compare canais como se tivessem o mesmo algoritmo ou audiência. Não peça dados pessoais desnecessários para provar impacto. Uma pesquisa curta pode incluir opção de não responder e perguntas que não induzam elogio. Dados de comentários exigem moderação e cuidado com exposição.\n\nUma métrica útil conduz a uma decisão. Se muitas pessoas abandonam uma página antes da instrução principal, teste estrutura e clareza; se surgem pedidos de transcrição, priorize formato alternativo; se uma correção recorrente aparece, pause a distribuição e revise a fonte. Declare o que o dado não permite concluir. O objetivo é aprendizagem institucional, não ranking entre pessoas ou equipes. Use um ciclo curto: hipótese, sinal, interpretação cautelosa, ajuste e nova observação. Assim, a resposta do público vira parte do legado editorial sem transformar indivíduos em números nem incentivar manipulação de atenção.",
+      "activity": "Em 30 minutos, escolha um conteúdo publicado ou simulado. Escreva objetivo, três perguntas de avaliação, dois sinais quantitativos, três qualitativos, limitações, proteção de dados e decisão associada a cada resultado. Produto: quadro de avaliação de uma página, sem métrica de vaidade isolada.",
+      "book_prompt": "No registro 6 do seu Book, analise a resposta a um conteúdo a partir do objetivo editorial: registre contexto, sinais observados, evidências de acesso ou compreensão, relatos e limitações. Tome uma decisão de ajuste, indique o próximo passo e escreva qual resultado não pode ser concluído a partir dos dados disponíveis.",
+      "quiz": {
+        "question": "Qual uso de métrica apoia melhor aprendizagem editorial?",
+        "options": [
+          "Celebrar a peça com mais visualizações como a mais bem-sucedida.",
+          "Comparar curtidas entre canais para definir um ranking permanente.",
+          "Relacionar sinais ao objetivo, combinar dados e decidir um ajuste testável.",
+          "Coletar identificadores detalhados para provar que cada pessoa foi impactada."
+        ],
+        "answer_index": 2,
+        "explanation": "Relacionar sinais ao objetivo, combinar evidências e decidir um teste evita confundir exposição com benefício. Rankings, curtidas isoladas e identificadores excessivos podem distorcer a leitura e criar riscos sem provar compreensão."
+      },
+      "references": []
+    },
+    {
+      "number": 7,
+      "title": "Rotina editorial revisável: preservar o que pode continuar",
+      "outcome": "Protocolo editorial leve com papéis, critérios de entrada, revisão, publicação, resposta, arquivo e reavaliação.",
+      "lesson": "Uma rotina editorial sustentável é um acordo revisável sobre como uma ideia passa de observação a conteúdo e depois retorna como aprendizagem. Ela não é uma agenda pessoal de produtividade nem uma promessa de publicar sempre. O protocolo deve responder: quem pode propor, que objetivo precisa existir, quais fontes e consentimentos serão verificados, quem revisa, quem decide publicar, como acessibilidade será testada, onde a versão final será arquivada e quando o conteúdo será revisitado. Papéis claros protegem a qualidade sem concentrar toda a memória em uma pessoa.\n\nFaça o fluxo caber na capacidade real da instituição. Pode haver uma triagem semanal de pautas, uma revisão antes de publicação, um período de acompanhamento e uma revisão trimestral de conteúdo sensível. Cada etapa precisa ter saída observável: cartão aprovado, roteiro com fontes, checklist preenchido, versão publicada, registro de correção ou decisão de arquivar. Diferencie conteúdo perene, conteúdo datado e conteúdo que pode causar dano se ficar fora de contexto. Registre data, autoria, versão e motivo de alterações. Arquivo não é depósito neutro; metadados ajudam futuras pessoas a entenderem o que foi dito e por quê.\n\nA rotina deve incluir exceções. Uma emergência, uma contestação ou uma mudança de fonte pode exigir pausa e decisão extraordinária. Defina quem aciona a pausa e qual evidência autoriza republicar. Após um ciclo, reúna fatos, respostas, acessibilidade, correções e carga institucional. Preserve o que funcionou, retire o que criou risco e altere o protocolo sem transformá-lo em dogma. Sustentabilidade aqui significa continuidade com limites, memória compartilhada e disposição para corrigir; não significa produção incessante, crescimento de audiência ou disponibilidade permanente.",
+      "activity": "Em 35 minutos, desenhe um fluxo de sete etapas, da pauta ao arquivo, com responsável ou papel, entrada, saída e critério de pausa. Inclua revisão factual, acessibilidade, resposta e reavaliação. Produto: protocolo de uma página e uma regra de exceção para contestação ou risco.",
+      "book_prompt": "No registro 7 do seu Book, integre os seis registros anteriores em um protocolo editorial revisável. Registre contexto institucional, evidências que justificam cada etapa, decisão sobre papéis e limites, próximo passo de implementação e data ou condição de revisão. Explique o que será arquivado, corrigido, pausado ou descartado e por qual evidência.",
+      "quiz": {
+        "question": "O que torna uma rotina editorial revisável e sustentável?",
+        "options": [
+          "Publicar em frequência fixa, mesmo quando faltam fontes ou capacidade.",
+          "Concentrar decisões em uma pessoa para reduzir divergências internas.",
+          "Manter o protocolo imutável para proteger a identidade institucional.",
+          "Definir etapas, evidências, pausas, arquivo e critérios para alterar o fluxo."
+        ],
+        "answer_index": 3,
+        "explanation": "Etapas observáveis, critérios de pausa, arquivo e revisão permitem continuidade sem exigir produção incessante. Frequência fixa pode ignorar capacidade; concentração fragiliza memória; imutabilidade impede aprender com evidências e riscos."
+      },
+      "references": [
+        {
+          "label": "Recommendation on the Ethics of Artificial Intelligence",
+          "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+          "description": "Recomendação da UNESCO sobre direitos humanos, transparência, responsabilidade e avaliação de impactos no uso de inteligência artificial."
+        }
+      ]
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: pacote editorial responsável e revisável",
+    "challenge": "Integre os sete registros do Book para transformar uma pauta real em um pacote editorial completo. Explique o propósito e o público, apresente pauta e roteiro, justifique formatos acessíveis, mostre revisão factual e inclusiva, escolha canais e salvaguardas de distribuição, defina como avaliar resposta sem vaidade e proponha uma rotina editorial revisável. A proposta deve declarar limites, incertezas, proteção de dados e o que faria você suspender ou corrigir a publicação.",
+    "deliverable": "Entregue um pacote editorial datado de 4 a 7 páginas, ou equivalente digital, com resposta principal de no mínimo 150 caracteres e justificativa separada de no mínimo 80 caracteres. Integre os sete registros: objetivo; pauta e roteiro; formatos e acessibilidade; revisão factual e inclusiva; canais e distribuição responsável; avaliação da resposta; rotina revisável. Inclua pelo menos quatro evidências concretas, fontes com URL quando pertinentes, uma decisão de publicação, um próximo passo, critérios de pausa ou correção e uma explicação de como reduzir dados e preservar privacidade. A justificativa deve explicar por que as escolhas são proporcionais ao propósito, ao público e aos riscos, sem oferecer assessoria jurídica, financeira ou diagnóstico.",
+    "rubric": [
+      "Coerência editorial: conecta propósito, pauta, roteiro, formato e canal a um público e uma contribuição definidos, com exemplos e evidências concretas.",
+      "Acesso e responsabilidade: demonstra adaptações acessíveis, revisão factual e inclusiva, minimização de dados, transparência, moderação e limites claramente reconhecidos.",
+      "Aprendizagem e continuidade: propõe sinais de resposta ligados ao objetivo, decisões de ajuste, critérios de pausa ou correção e rotina compartilhada que pode ser revisada."
+    ]
+  }
+}

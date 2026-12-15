@@ -1,0 +1,28 @@
+{
+  "number": 1,
+  "title": "Mapa relacional: pessoas, vínculos e propósito",
+  "outcome": "Mapa relacional comentado que distingue vínculos, recursos, assimetrias, distâncias e possibilidades de contribuição para uma missão.",
+  "lesson": "Uma missão raramente se realiza no isolamento. Ela ganha corpo em relações: pessoas que compartilham uma preocupação, organizações que guardam conhecimento, grupos afetados por um problema e instituições que podem abrir ou fechar caminhos. O mapa relacional não é uma lista de contatos nem um funil para obter favores. É uma representação provisória de quem se conecta ao propósito, de que modo é afetado, o que oferece, o que precisa e quais limites devem ser respeitados. Comece pelo problema ou legado que deseja servir, não pelo prestígio dos nomes disponíveis.\n\nDesenhe núcleos concêntricos ou uma tabela com pessoa ou coletivo, relação atual, interesse ou impacto, capacidade compartilhável e cuidado necessário. Diferencie proximidade geográfica de confiança, autoridade formal de conhecimento situado e visibilidade pública de contribuição relevante. Uma moradora pode conhecer melhor uma barreira local que uma instituição famosa; um parceiro discreto pode ser essencial para continuidade. Registre ausências: quem será afetado e ainda não está representado? Quem fala sobre o grupo sem que o grupo participe? Essas perguntas tornam o mapa uma ferramenta de escuta, não de controle.\n\nO mapa não deve instrumentalizar pessoas. Não classifique ninguém apenas por utilidade e não deduza consentimento de amizade, seguidores ou participação anterior. Relações de poder exigem transparência, recusa possível e atenção para não transferir custos a quem já tem menos recursos. Escolha três vínculos e formule uma pergunta de aprendizagem para cada um; a primeira conversa deve testar alinhamento, não fechar compromisso. Revise o mapa quando surgirem vozes novas ou fatos que contradigam hipóteses. A ONU reconhece parcerias multissetoriais e compartilhamento de conhecimento como meios de implementação, mas isso não autoriza apagar contexto local ou autonomia.",
+  "activity": "Em 30 minutos, construa um mapa com pelo menos doze pessoas, coletivos ou instituições em quatro núcleos. Registre impacto, relação, contribuição, necessidade, assimetria e cuidado. Marque duas ausências e escreva três perguntas de aprendizagem. Produto: mapa de uma página com legenda dos critérios.",
+  "book_prompt": "No registro 1 do seu Book, documente o mapa relacional de uma missão real com doze atores, distinguindo vínculo, impacto, conhecimento, contribuição, necessidade, assimetria e cuidado. Explique vozes ausentes, registre evidências, decida iniciar uma conversa de escuta e indique próximo passo, data e o que fará você revisar o mapa.",
+  "quiz": {
+    "question": "Qual prática produz um mapa relacional mais ético e útil?",
+    "options": [
+      "Mapear impactos, vínculos, ausências, capacidades, necessidades e assimetrias.",
+      "Listar contatos influentes que possam acelerar a missão.",
+      "Escolher parceiros pela afinidade pessoal e evitar perguntas sobre limites.",
+      "Ordenar pessoas por visibilidade pública e seguidores atuais."
+    ],
+    "answer_index": 2,
+    "explanation": "A prática correta combina contexto, impacto, ausências e relações de poder, evitando reduzir pessoas a recursos. As demais privilegiam influência, afinidade ou visibilidade e deixam de investigar quem é afetado, quais limites existem e que vozes não estão presentes."
+  },
+  "references": [
+    {
+      "label": "ONU — Objetivo de Desenvolvimento Sustentável 17",
+      "url": "https://sdgs.un.org/goals/goal17",
+      "description": "Página oficial sobre parcerias multissetoriais, compartilhamento de conhecimento e cooperação para desenvolvimento sustentável."
+    }
+  ],
+  "course_id": "curso-07",
+  "course_title": "Comunidade, Redes e Parcerias de Missão"
+}

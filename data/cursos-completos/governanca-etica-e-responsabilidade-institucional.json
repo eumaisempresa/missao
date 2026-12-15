@@ -1,0 +1,199 @@
+{
+  "course_id": "curso-08",
+  "slug": "governanca-etica-e-responsabilidade-institucional",
+  "title": "Governança, Ética e Responsabilidade Institucional",
+  "summary": "Percurso prático para alinhar propósito, papéis, princípios, transparência, conflitos, proteção de dados, registros e prestação de contas, culminando em um protocolo de governança proporcional e revisável.",
+  "objective": "Ao final, produzir um protocolo institucional proporcional, sustentado por sete registros, que explicite papéis e decisões, princípios éticos, transparência, conflitos de interesse, proteção de dados, prestação de contas, resposta a riscos e critérios de revisão sem substituir orientação jurídica ou profissional.",
+  "estimated_workload_hours": 9,
+  "modules": [
+    {
+      "number": 1,
+      "title": "Papéis e decisões: autoridade a serviço do propósito",
+      "outcome": "Mapa de papéis, mandatos, limites e decisões institucionais, com responsabilidades separadas e critérios de revisão.",
+      "lesson": "Governança institucional é o conjunto de acordos, papéis, critérios e mecanismos que orienta como uma instituição cumpre seu propósito ao longo do tempo. Ela não se confunde com gestão operacional: não é uma lista de tarefas, um método de produtividade ou um plano para abrir empreendimento. A pergunta de governança é quem pode decidir o quê, com qual finalidade, sob quais limites e como a instituição explicará essa decisão às pessoas afetadas. Mesmo uma associação pequena, um coletivo cultural, uma iniciativa comunitária ou uma família que mantém um projeto comum precisa distribuir autoridade de modo compreensível. Propósito dá direção; governança cria condições para que a direção não dependa apenas da memória ou da boa vontade de uma pessoa.\n\nComece distinguindo quatro elementos. O papel indica uma responsabilidade institucional, como guardião de recursos, representante público, responsável por um acervo ou membro com direito a voto. O mandato define o alcance da decisão e seu prazo. O critério conecta a escolha ao propósito e aos valores. O registro torna possível reconstruir o que foi decidido, por quem, com quais informações e quando revisar. Uma decisão pode ser legítima e ainda assim produzir resultado ruim; por isso, governança também precisa prever escuta, correção e aprendizagem, sem transformar toda divergência em falha moral.\n\nConsidere o caso de um coletivo que recebe uma doação para oferecer bolsas. A pessoa que negocia a doação pode não ter autoridade para definir beneficiários; a comissão que seleciona beneficiários precisa declarar critérios e impedimentos; e quem confere a prestação de contas não deveria aprovar seu próprio reembolso. Esses limites não significam desconfiança automática. Eles reduzem concentração de poder, protegem relações e permitem explicar a decisão sem expor dados desnecessários. O limite deste curso é não substituir estatuto, contrato, política pública ou orientação jurídica: ele oferece perguntas e instrumentos proporcionais para tornar responsabilidades visíveis.\n\nPara testar um arranjo, escolha uma decisão recorrente e escreva: finalidade, autoridade, pessoas afetadas, informação necessária, possibilidade de contestação e data de revisão. Se a mesma pessoa concentra proposta, aprovação, pagamento e avaliação, não conclua automaticamente que houve irregularidade; registre o risco e procure uma separação viável, como revisão por outra pessoa ou publicação de critérios. Governança madura não promete eliminar conflitos, mas torna mais claro como eles serão tratados e quem responderá por cada etapa.",
+      "activity": "Em 30 minutos, escolha uma decisão institucional real ou simulada, como conceder uma bolsa, autorizar uso de acervo ou aceitar parceria. Preencha uma matriz com propósito, papel decisor, mandato, pessoas afetadas, critérios, informação mínima, possibilidade de recurso e data de revisão. Produto claro: uma página com a matriz e uma proposta de separação para qualquer concentração indevida de autoridade.",
+      "book_prompt": "No registro 1 do seu Book, documente uma decisão institucional concreta: contexto e propósito, papéis envolvidos, mandato de cada papel, pessoas afetadas, informação usada, critério aplicado e limite de autoridade. Registre uma evidência do arranjo atual, escolha uma decisão de melhoria, justifique-a, indique o próximo passo com responsável e data e defina quando o arranjo será revisado.",
+      "quiz": {
+        "question": "Qual desenho de decisão torna a responsabilidade institucional mais verificável?",
+        "options": [
+          "Uma pessoa propõe, aprova, executa e avalia sem registrar os critérios.",
+          "O grupo decide tudo por consenso, mesmo sem definir quem responde depois.",
+          "A autoridade muda informalmente conforme quem demonstra mais disponibilidade.",
+          "O mandato, os critérios, os afetados e o registro são definidos antes da decisão."
+        ],
+        "answer_index": 3,
+        "explanation": "A alternativa correta explicita finalidade, autoridade, critérios, impactos e registro, permitindo reconstruir e revisar a decisão. As demais concentram poder, confundem participação com responsabilização ou deixam o mandato informal, dificultando prestação de contas e correção."
+      },
+      "references": []
+    },
+    {
+      "number": 2,
+      "title": "Princípios éticos em situações de tensão",
+      "outcome": "Análise de dilemas éticos com princípios explícitos, impactos diferenciados, limites de justificativa e decisão proporcional.",
+      "lesson": "Ética institucional não é apenas ter boas intenções; é decidir de maneira coerente com princípios quando interesses, informações e consequências entram em tensão. Um princípio funciona como orientação que pode ser aplicada a casos diferentes: respeito à dignidade, imparcialidade, cuidado, não discriminação, honestidade, autonomia e responsabilidade pelo impacto. Valores podem entrar em conflito. Preservar a privacidade de uma pessoa pode reduzir a transparência imediata; proteger um patrimônio pode limitar acesso; cumprir uma regra pode exigir uma exceção documentada quando o caso concreto revela risco injusto. O trabalho ético é tornar o conflito visível, não fingir que existe uma resposta sem custo.\n\nUma análise útil começa separando fatos confirmados, suposições e perguntas. Depois, identifique quem pode ganhar, perder, ser exposto ou ficar sem voz. Nomeie pelo menos dois princípios relevantes e descreva como cada alternativa os atende ou viola. Pergunte se há uma opção intermediária, uma salvaguarda ou uma forma de reduzir dano. Também examine o poder: uma mesma decisão pode afetar de forma muito diferente uma pessoa beneficiária, uma pessoa voluntária, um financiador e uma instituição. Igualdade de procedimento não garante justiça de resultado quando os pontos de partida são desiguais.\n\nImagine um arquivo comunitário que recebe um depoimento valioso, mas a pessoa pede que seu nome não seja divulgado. Publicar tudo pode aumentar o alcance do acervo; respeitar a restrição protege autonomia e segurança. Uma resposta responsável pode usar descrição anonimizada, confirmar o escopo do consentimento, limitar acesso e combinar revisão posterior. Isso não transforma anonimização em solução universal: o contexto pode permitir reidentificação. Tampouco basta dizer “a maioria prefere”; a maioria não autoriza sacrificar direitos básicos de uma minoria.\n\nAo decidir, registre o princípio priorizado, a razão, a medida de mitigação, quem foi consultado e o que faria a decisão mudar. Evite usar ética como arma para desqualificar discordantes. Se houver suspeita de crime, risco físico, discriminação ou obrigação legal específica, interrompa a improvisação e busque o canal competente. O curso desenvolve raciocínio e documentação, não oferece parecer jurídico nem garante que uma escolha será moralmente perfeita.",
+      "activity": "Em 30 minutos, analise um dilema de uma instituição cultural, comunitária ou educacional. Separe fatos, suposições e perguntas; identifique ao menos dois princípios em tensão; compare duas opções, impactos sobre grupos diferentes e uma salvaguarda. Produto claro: quadro decisório de uma página com decisão provisória e condição de revisão.",
+      "book_prompt": "No registro 2 do seu Book, descreva um dilema real ou plausível com fatos confirmados, suposições e lacunas. Registre quem é afetado de forma desigual, quais princípios entram em tensão, quais alternativas foram consideradas e qual decisão proporcional você recomenda. Anote a evidência que sustenta a escolha, o próximo passo de consulta e o sinal que exigirá revisão.",
+      "quiz": {
+        "question": "O que caracteriza uma análise ética institucional responsável diante de um dilema?",
+        "options": [
+          "Listar fatos, princípios em tensão, impactos, salvaguardas e condição de revisão.",
+          "Escolher a intenção mais bem-vista e dispensar o exame de consequências.",
+          "Aplicar a preferência da maioria sem registrar impactos sobre grupos menores.",
+          "Evitar decidir até que todas as pessoas concordem com uma única interpretação."
+        ],
+        "answer_index": 0,
+        "explanation": "A análise responsável explicita evidências, princípios conflitantes, impactos diferenciados, mitigação e revisão, sem prometer certeza absoluta. As demais reduzem ética a intenção, maioria ou unanimidade, deixando invisíveis danos, poder e incerteza."
+      },
+      "references": []
+    },
+    {
+      "number": 3,
+      "title": "Transparência que informa e protege",
+      "outcome": "Plano de transparência proporcional, distinguindo informação pública, restrita e confidencial e explicando decisões sem exposição indevida.",
+      "lesson": "Transparência institucional é tornar compreensíveis as informações necessárias para que pessoas afetadas possam entender, questionar e acompanhar uma decisão. Não significa publicar tudo, nem confundir acesso com exposição. Uma instituição transparente explica propósito, critérios, responsáveis, recursos envolvidos, prazos, resultados e canais de contestação em linguagem acessível. Também informa limites: o que não pode ser divulgado, por qual razão, por quanto tempo e quem pode acessar. A transparência é uma relação de confiança verificável, não uma coleção de documentos difíceis de ler.\n\nClassifique cada informação por função e risco. Informações públicas podem incluir missão, critérios de seleção, decisões gerais, calendário e relatório agregado. Informações de acesso restrito podem ser necessárias para uma comissão, como documentação de avaliação ou dados financeiros detalhados. Informações confidenciais, como dados pessoais, relatos de violência ou estratégia de segurança, exigem proteção e não devem aparecer em um relatório apenas para demonstrar abertura. Sempre que possível, prefira agregação, anonimização e minimização; explique a existência do limite sem revelar o conteúdo protegido.\n\nPense em uma instituição que distribui microbolsas. Um aviso transparente apresenta finalidade, elegibilidade, critérios, etapas, prazo, composição da comissão e forma de recurso. O resultado pode divulgar número de inscrições, faixas de apoio e justificativa geral, sem publicar nomes ou histórias identificáveis de quem não autorizou. Se houver uma mudança de critério, a instituição deve registrar quando ocorreu, por que foi necessária e como tratou candidaturas já recebidas. Transparência posterior não corrige uma decisão que nasceu com informação incompleta, mas permite aprender e reparar.\n\nPara revisar uma comunicação, pergunte: quem precisa saber, para fazer qual escolha, em qual momento, com que nível de detalhe e por qual canal? Verifique se a linguagem é compreensível para pessoas com diferentes formações. Não prometa acesso irrestrito quando houver segredo legal, segurança ou privacidade envolvidos; também não use “confidencialidade” como justificativa vaga para ocultar critérios. Este curso não determina obrigações específicas de publicidade ou sigilo: normas aplicáveis dependem do tipo de instituição e da situação concreta.",
+      "activity": "Em 30 minutos, transforme uma decisão institucional em um quadro de transparência. Liste finalidade, critérios, responsáveis, prazos, resultado que será divulgado, canal de recurso e três categorias de informação: pública, restrita e confidencial. Produto claro: uma comunicação de até 400 palavras, com justificativa para cada limite de acesso.",
+      "book_prompt": "No registro 3 do seu Book, escolha uma decisão e produza um plano de transparência com público destinatário, momento, canal, finalidade, critérios, responsáveis, resultado esperado e recurso. Classifique as informações por acesso, registre a evidência que sustenta cada limite, indique como proteger dados pessoais e escolha um próximo passo datado para testar a clareza da comunicação.",
+      "quiz": {
+        "question": "Qual prática combina transparência institucional com proteção de informações sensíveis?",
+        "options": [
+          "Publicar todos os documentos originais para provar que nada foi omitido.",
+          "Explicar finalidade, critérios e limites de acesso, usando agregação quando a identificação gerar risco.",
+          "Divulgar apenas o resultado final, sem critérios, responsáveis ou possibilidade de questionamento.",
+          "Restringir qualquer informação até que todas as pessoas afetadas autorizem cada frase."
+        ],
+        "answer_index": 1,
+        "explanation": "A prática correta informa o que permite compreensão e contestação, mas reduz exposição por agregação e limites justificados. As demais confundem transparência com publicação integral, ocultação de critérios ou bloqueio indiscriminado de informação."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial da Lei nº 13.709/2018, com princípios de finalidade, necessidade, transparência, segurança, prevenção, responsabilização e prestação de contas."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Conflitos de interesse e decisões íntegras",
+      "outcome": "Procedimento para identificar, declarar, tratar e registrar conflitos de interesse reais, potenciais ou aparentes sem estigmatizar pessoas.",
+      "lesson": "Conflito de interesse ocorre quando uma relação, benefício, lealdade ou interesse pessoal pode influenciar, ou parecer influenciar, uma decisão institucional. O conflito não prova má-fé. Uma pessoa pode ter competência relevante e, ao mesmo tempo, vínculo com uma candidata, fornecedor, financiador ou causa beneficiada. A integridade está em reconhecer a situação, avaliar o risco e definir tratamento antes que a decisão avance. Ignorar o conflito porque “todos confiam” deixa a instituição vulnerável e pode deslegitimar uma escolha correta.\n\nDistinga três situações. O conflito real envolve interesse atual e relevante na decisão. O potencial pode surgir se uma condição futura se concretizar. O aparente é aquele que uma pessoa razoável perceberia como capaz de comprometer a imparcialidade, ainda que a pessoa se considere neutra. O tratamento deve ser proporcional: declaração pública interna, consulta a outra pessoa, impedimento de votar, saída da discussão, revisão independente ou substituição temporária. Não existe uma resposta única; o risco, a importância da decisão e a capacidade da instituição importam.\n\nImagine que uma conselheira participe da escolha de um projeto de uma organização dirigida por seu irmão. Ela pode apresentar informação factual se isso for necessário, mas não deveria definir critérios, pontuar a proposta e aprovar o repasse sem salvaguarda. O registro pode indicar o vínculo, a decisão de afastamento parcial, quem assumiu a análise e se a conselheira recebeu a mesma informação que as demais. Evite exigir que a pessoa revele detalhes íntimos além do necessário; registre o fato relevante e o tratamento adotado, não uma narrativa moral sobre seu caráter.\n\nUm bom procedimento também trata conflitos de quem denuncia, revisa ou executa. Estabeleça quando a declaração deve ocorrer, quem recebe, como se preserva confidencialidade e como se contesta uma decisão. Se a instituição não tiver conselho ou equipe suficiente, uma revisão por par externo, ata resumida ou consulta a órgão competente pode ser uma solução proporcional. Conflito de interesse não é assunto para investigação informal ou exposição pública automática. Em situações reguladas, trabalhistas ou com suspeita de fraude, procure orientação especializada; este curso oferece governança preventiva, não parecer jurídico.",
+      "activity": "Em 30 minutos, use um caso de seleção de projeto, contratação de fornecedor ou concessão de apoio. Mapeie interesses e relações, classifique o conflito como real, potencial ou aparente, proponha tratamento proporcional e redija um registro sem detalhes íntimos desnecessários. Produto claro: formulário de declaração e decisão de impedimento ou revisão.",
+      "book_prompt": "No registro 4 do seu Book, descreva um possível conflito de interesse, os interesses relevantes e a evidência que o torna real, potencial ou aparente. Registre quem deve ser informado, qual tratamento proporcional será adotado, como a privacidade será preservada e qual decisão será tomada. Indique o próximo passo, responsável e critério para revisar se a salvaguarda foi suficiente.",
+      "quiz": {
+        "question": "Qual resposta protege melhor a integridade de uma decisão diante de um conflito de interesse?",
+        "options": [
+          "Manter a pessoa na decisão, pois confiança pessoal elimina qualquer risco percebido.",
+          "Exigir a exposição pública de todos os detalhes pessoais para impedir suspeitas futuras.",
+          "Declarar o vínculo, avaliar o risco e definir impedimento ou revisão proporcional antes do voto.",
+          "Cancelar automaticamente toda decisão que envolva alguém com qualquer relação externa."
+        ],
+        "answer_index": 2,
+        "explanation": "Declarar, avaliar e tratar o conflito antes da decisão protege imparcialidade sem presumir má-fé ou impor exposição excessiva. As demais ignoram o risco, violam privacidade ou aplicam uma punição automática sem proporcionalidade."
+      },
+      "references": []
+    },
+    {
+      "number": 5,
+      "title": "Proteção de dados como responsabilidade institucional",
+      "outcome": "Mapa proporcional de dados, finalidade, minimização, segurança, direitos e resposta a incidentes, sem transformar o curso em assessoria jurídica.",
+      "lesson": "Proteger dados pessoais é uma responsabilidade institucional porque uma informação sobre alguém pode afetar autonomia, segurança, reputação e acesso a oportunidades. Dado pessoal não é apenas um cadastro formal: uma combinação de nome, contato, imagem, localização, relato ou identificador pode tornar uma pessoa reconhecível. A primeira pergunta não é “qual ferramenta comprar?”, mas “qual finalidade legítima exige este dado, por quanto tempo, com quem será compartilhado e que dano ocorreria se fosse perdido ou usado de outra forma?”. A Lei Geral de Proteção de Dados estabelece princípios como finalidade, adequação, necessidade, transparência, segurança, prevenção, não discriminação e responsabilização; a aplicação concreta depende do contexto e das regras vigentes.\n\nFaça um inventário simples das operações: coleta em formulário, armazenamento em planilha, acesso por voluntários, envio a parceiro, publicação de imagem e descarte. Para cada operação, registre finalidade, categorias de dados, pessoas com acesso, prazo ou critério de retenção, riscos e salvaguardas. Colete o mínimo necessário. Se um evento precisa emitir certificado, talvez nome e contato bastem; data de nascimento, documento ou relato de saúde podem ser excessivos. Consentimento não é uma autorização universal: deve ser compreensível, específico quando aplicável e não elimina outros deveres de segurança e cuidado.\n\nA segurança combina medidas administrativas e técnicas: perfis de acesso, senhas fortes e únicas, autenticação adicional quando disponível, atualização, cópia de segurança, canais adequados, treinamento, descarte seguro e registro de incidentes. O Guia da ANPD para agentes de pequeno porte oferece orientações e checklist, mas não transforma uma lista em garantia de conformidade. Uma instituição pequena pode começar por limitar a planilha compartilhada, remover dados que não usa e definir quem deve ser avisado quando ocorrer envio indevido. Em um incidente, preserve fatos, contenha o acesso, avalie risco e siga os canais e prazos aplicáveis; não apague evidências nem prometa que não houve impacto sem apuração.\n\nTransparência também requer explicar às pessoas como os dados serão usados e como podem exercer direitos, sem prometer resposta que a instituição não consegue cumprir. Não publique histórias identificáveis para “dar visibilidade” sem avaliar autorização, contexto e risco de reidentificação. Este conteúdo é educacional e não substitui encarregado, orientação profissional, autoridade competente ou análise jurídica. Em caso de dados sensíveis, crianças, violência, saúde ou risco de dano, a cautela deve aumentar e o tratamento deve ser encaminhado a quem tem competência.",
+      "activity": "Em 35 minutos, escolha uma operação de dados de uma instituição e preencha um mapa com finalidade, dados coletados, necessidade, acesso, compartilhamento, retenção, risco, salvaguarda e resposta inicial a incidente. Produto claro: inventário de uma página e uma mudança imediata de minimização ou controle de acesso.",
+      "book_prompt": "No registro 5 do seu Book, documente uma operação de tratamento de dados: finalidade, categorias, necessidade, base ou justificativa a confirmar, acesso, compartilhamento, retenção e risco. Apoie a análise nas fontes oficiais indicadas, sem oferecer parecer jurídico. Registre uma evidência, uma lacuna, a decisão de reduzir ou proteger algo, o próximo passo datado e o que fará se ocorrer incidente.",
+      "quiz": {
+        "question": "Qual ação traduz melhor responsabilidade proporcional na proteção de dados?",
+        "options": [
+          "Guardar todos os dados indefinidamente, pois podem ser úteis em uma decisão futura.",
+          "Publicar os dados principais para que a instituição demonstre transparência à comunidade.",
+          "Usar consentimento genérico para dispensar segurança, revisão de acesso e descarte.",
+          "Coletar apenas o necessário, limitar acessos, informar a finalidade e preparar resposta a incidentes."
+        ],
+        "answer_index": 3,
+        "explanation": "A ação correta combina minimização, finalidade clara, controle de acesso e preparação para incidentes, em linha com princípios oficiais. As demais ampliam retenção, confundem transparência com exposição ou tratam consentimento como dispensa de responsabilidade."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial da Lei nº 13.709/2018, com princípios de finalidade, necessidade, transparência, segurança, prevenção, responsabilização e prestação de contas."
+        },
+        {
+          "label": "ANPD — Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Guia oficial com medidas proporcionais de segurança, checklist e modelos para pequenos agentes de tratamento."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Registro e prestação de contas",
+      "outcome": "Sistema enxuto de registros que conecta decisão, recursos, evidências, resultados, correções e comunicação às partes interessadas.",
+      "lesson": "Registrar não é burocratizar tudo; é preservar a memória necessária para que uma instituição explique o que fez, aprenda e possa ser responsabilizada. Um registro de governança deve responder, com o nível de detalhe adequado, a perguntas como: qual era o propósito, quem decidiu, quais informações foram consideradas, quais recursos foram usados, quem foi afetado, qual resultado ocorreu e o que será corrigido? A prestação de contas é mais ampla que um relatório financeiro. Inclui assumir responsabilidades, tornar evidências acessíveis a quem tem legitimidade para pedir explicações e agir quando a realidade diverge do plano.\n\nEscolha o registro conforme a decisão. Uma ata pode documentar participantes, pauta, decisão, divergências, impedimentos e encaminhamentos. Um relatório de projeto pode conectar atividades, recursos, indicadores, limites e aprendizados. Um registro de incidente deve preservar horário, fato observado, contenção, comunicação, impacto estimado e próximos passos, sem especulação apresentada como certeza. Uma lista de presença não prova que uma decisão foi justa; um balanço financeiro não explica sozinho por que um grupo foi priorizado. Evidências diferentes respondem a perguntas diferentes.\n\nConsidere uma organização que recebeu recurso para restaurar um acervo. A prestação de contas pode mostrar valor recebido, despesas por categoria, fornecedores, etapas concluídas, imagens ou laudos apropriados, dificuldades e decisão sobre saldo. Não precisa publicar dados bancários, endereços pessoais ou documentos completos quando uma versão agregada atende à finalidade. Se houve atraso, a explicação deve separar causa confirmada, hipótese e efeito, indicar quem acompanhou e registrar a medida corretiva. Esconder a falha destrói confiança; exagerá-la ou culpar uma pessoa sem evidência também é irresponsável.\n\nDefina periodicidade, responsável, destinatário, formato e prazo de retenção. Crie uma trilha mínima: decisão, execução, evidência, revisão e resposta. Convide perguntas e registre a resposta ou a impossibilidade de fornecê-la. A prestação de contas não promete que todos receberão todos os dados, nem transforma voluntários em auditores. Em temas regulados, recursos públicos, proteção de dados, segurança ou denúncia, use os canais e obrigações aplicáveis e busque apoio competente. Neste curso, o objetivo é construir um hábito institucional de explicação, correção e aprendizagem proporcional.",
+      "activity": "Em 30 minutos, escolha um projeto ou decisão e crie um modelo de prestação de contas. Inclua propósito, decisão, participantes, recursos, evidências, resultados, desvios, correções, destinatários, periodicidade e limites de divulgação. Produto claro: relatório de uma página com uma seção de fatos, outra de interpretações e um encaminhamento verificável.",
+      "book_prompt": "No registro 6 do seu Book, construa uma prestação de contas sobre a decisão analisada: propósito, autoridade, recursos, evidências, resultado, desvio, impacto, correção e perguntas recebidas. Separe fatos de hipóteses, proteja dados desnecessários e indique destinatários e periodicidade. Feche com a decisão de corrigir, manter ou investigar algo, o próximo passo responsável e a evidência que revisará a escolha.",
+      "quiz": {
+        "question": "Qual registro sustenta melhor uma prestação de contas institucional?",
+        "options": [
+          "Um relatório que conecta propósito, decisão, recursos, evidências, resultados, limites e correções.",
+          "Um texto promocional que destaca êxitos e omite desvios para preservar confiança.",
+          "Uma ata sem decisão ou responsáveis, acompanhada apenas de recibos financeiros.",
+          "Uma coleção de documentos originais compartilhados sem classificação ou explicação para o público."
+        ],
+        "answer_index": 0,
+        "explanation": "A prestação de contas conecta decisão e propósito a evidências, recursos, resultados, limites e correções, permitindo compreensão e aprendizado. As demais omitem informação relevante, fragmentam a responsabilidade ou expõem documentos sem contexto e proteção."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial da Lei nº 13.709/2018, com princípios de finalidade, necessidade, transparência, segurança, prevenção, responsabilização e prestação de contas."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Protocolo de governança proporcional",
+      "outcome": "Protocolo institucional enxuto que integra papéis, princípios, transparência, conflitos, dados, registros, revisão e resposta a riscos.",
+      "lesson": "Um protocolo de governança proporcional é um conjunto pequeno de regras e práticas que torna o propósito institucional praticável sem copiar estruturas de organizações maiores. Proporcional não significa informal ou menos responsável. Significa ajustar controles ao risco, ao impacto da decisão, ao volume de recursos, à vulnerabilidade das pessoas afetadas e à capacidade real de execução. Um coletivo de cinco pessoas não precisa de vinte comitês, mas precisa saber quem decide, como conflitos são tratados, que dados podem circular, o que será registrado e quando alguém poderá questionar.\n\nIntegre os seis registros anteriores em um ciclo. Primeiro, descreva propósito, papéis e mandato. Depois, aplique princípios éticos e mapeie impactos. Em seguida, comunique critérios e limites de transparência. Antes de decidir, declare conflitos de interesse. Se houver dados pessoais, aplique finalidade, necessidade, segurança e acesso controlado. Registre decisão, recursos, evidências, resultado e correção. Por fim, marque uma revisão proporcional: uma decisão de baixo risco pode ser revisada em uma reunião; uma concessão relevante ou tratamento sensível pode exigir consulta, documentação e revisão independente.\n\nUm protocolo também precisa funcionar quando algo dá errado. Defina sinais de alerta, pessoa ou órgão a notificar, preservação de evidências, comunicação às pessoas afetadas e autoridade para pausar a decisão. Não crie um canal de denúncia que ninguém consegue proteger. Não prometa anonimato absoluto se a infraestrutura não o sustenta. Para sistemas automatizados ou de inteligência artificial, acrescente supervisão humana, explicação adequada, teste de vieses, possibilidade de contestação e avaliação de impacto; recomendações internacionais, como a da UNESCO, podem servir de referência, mas não substituem normas locais ou análise do caso.\n\nTeste o protocolo com um cenário adverso: parceiro pressionando por favorecimento, planilha enviada por engano, denúncia sem prova ou atraso em recurso. Se a regra não indicar responsável, prazo, informação mínima e possibilidade de revisão, ela é apenas intenção. Mantenha um documento vivo, com versão, data e responsável por revisar. Governança não é promessa de risco zero; é capacidade institucional de perceber, justificar, reparar e aprender. Este curso não certifica conformidade jurídica, financeira ou de segurança, e situações de alto risco devem ser encaminhadas a profissionais e autoridades competentes.",
+      "activity": "Em 35 minutos, monte um protocolo de uma a duas páginas para uma instituição escolhida. Inclua propósito, papéis, princípios, transparência, declaração de conflitos, proteção de dados, registro, canal de questionamento, alerta, resposta e revisão. Teste-o em um cenário adverso e marque o que falhou. Produto claro: protocolo versionado com uma correção incorporada.",
+      "book_prompt": "No registro 7 do seu Book, integre os seis registros em um protocolo versionado: propósito, papéis, princípios, transparência, conflitos, dados, prestação de contas, canal de questionamento, resposta a incidentes e revisão. Mostre evidências e lacunas, escolha uma decisão de adoção, descreva o próximo passo com responsável e data e defina o cenário que fará você revisar o protocolo.",
+      "quiz": {
+        "question": "O que torna um protocolo de governança proporcional realmente aplicável?",
+        "options": [
+          "Reunir muitas regras padronizadas, mesmo que ninguém consiga executá-las.",
+          "Definir controles, responsáveis, registros, salvaguardas e revisão ajustados ao risco e à capacidade.",
+          "Concentrar todas as decisões em uma pessoa para acelerar respostas e evitar divergência.",
+          "Substituir consultas e evidências por uma declaração geral de que a instituição age com ética."
+        ],
+        "answer_index": 1,
+        "explanation": "Um protocolo aplicável ajusta controles ao risco e à capacidade, mas mantém responsáveis, salvaguardas, registros, contestação e revisão. As demais criam excesso impraticável, concentração de poder ou intenção sem mecanismo verificável."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial da Lei nº 13.709/2018, com princípios de finalidade, necessidade, transparência, segurança, prevenção, responsabilização e prestação de contas."
+        },
+        {
+          "label": "ANPD — Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Guia oficial com medidas proporcionais de segurança, checklist e modelos para pequenos agentes de tratamento."
+        },
+        {
+          "label": "UNESCO — Recommendation on the Ethics of Artificial Intelligence",
+          "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+          "description": "Recomendação internacional sobre direitos humanos, transparência, responsabilidade, supervisão humana e avaliação de impactos em sistemas de IA."
+        }
+      ]
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: protocolo integrado de governança institucional",
+    "challenge": "Use os sete registros do Book para construir um protocolo de governança proporcional para uma instituição real ou um caso plausível. Integre propósito, papéis e mandatos; análise ética; transparência; conflitos de interesse; proteção de dados; registro e prestação de contas; e um procedimento de revisão e resposta a riscos. Mostre como o protocolo seria aplicado a um cenário adverso e reconheça limites, lacunas e necessidade de orientação especializada quando pertinente.",
+    "deliverable": "Entregue um protocolo versionado de 3 a 5 páginas, ou equivalente digital editável, com resposta principal de ao menos 150 caracteres e justificativa separada de ao menos 80 caracteres. Inclua os sete registros do Book ou síntese rastreável deles; papéis, mandatos e critérios; princípios e impactos; plano de transparência; declaração e tratamento de conflitos; inventário proporcional de dados e salvaguardas; trilha de decisão e prestação de contas; canal de questionamento; cenário adverso; responsável, prazo e critério de revisão. Na justificativa, explique por que os controles são proporcionais às evidências, aos riscos e à capacidade institucional, sem afirmar conformidade jurídica automática.",
+    "rubric": [
+      "Integração e evidência: conecta os sete registros a decisões, critérios, fontes, impactos e lacunas, distinguindo fatos, hipóteses e limites sem prometer aconselhamento jurídico ou conformidade automática.",
+      "Proporcionalidade e proteção: define papéis, salvaguardas, transparência, conflitos, dados, resposta e prestação de contas de modo executável, com atenção a privacidade, poder e pessoas afetadas.",
+      "Revisão e responsabilidade: apresenta cenário de teste, responsáveis, prazos, canal de questionamento, evidências de acompanhamento e critérios concretos para corrigir, pausar ou revisar o protocolo."
+    ]
+  }
+}

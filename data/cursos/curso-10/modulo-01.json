@@ -1,0 +1,28 @@
+{
+  "number": 1,
+  "title": "Legado desejado e limites",
+  "outcome": "Declaração inicial de legado, com valores, públicos, limites de exposição e distinção entre contribuição, reconhecimento e controle.",
+  "lesson": "Legado costuma ser tratado como monumento, herança ou reputação, mas pode ser mais concreto e modesto: uma explicação que alguém consegue reutilizar, uma prática de cuidado que continua sem sua presença, um conjunto de histórias preservadas com contexto ou uma decisão de não publicar algo íntimo. Pensar em legado é perguntar o que você deseja tornar possível depois de sua participação, para quem, em quais condições e por quanto tempo. Essa pergunta desloca o foco da imagem que você gostaria de deixar para os efeitos que aceita sustentar.\n\nComece separando intenção, evidência e limite. A intenção pode ser “facilitar que aprendizes compreendam um método”; a evidência seria um caderno, gravação autorizada ou exemplo que outra pessoa consegue consultar; o limite pode ser “não expor nomes, conflitos familiares ou material que dependa de consentimento”. Legado não é sinônimo de alcance máximo, permanência eterna ou aprovação pública. Uma contribuição pode ser valiosa mesmo se permanecer em um círculo pequeno, e uma obra amplamente compartilhada pode produzir efeitos que você não pretendia.\n\nUm exercício responsável também reconhece que outras pessoas têm agência. Você não controla como familiares, leitores ou instituições interpretarão seus registros. Evite prometer que uma narrativa representa todos os envolvidos; marque sua perspectiva, convide correções quando apropriado e aceite que alguns materiais devem ser apagados, restritos ou permanecer privados. A UNESCO trata o patrimônio documental como algo a preservar e tornar acessível com reconhecimento de contextos e práticas culturais; isso não transforma toda memória pessoal em patrimônio público. O primeiro resultado desta trilha é uma direção provisória, revisável e limitada, não um manifesto definitivo.",
+  "activity": "Em 30 minutos, escreva uma declaração de legado de 120 a 180 palavras: que contribuição deseja tornar possível, para quem, por meio de quais vestígios e com quais limites? Liste três coisas que não quer legar ou publicar e duas pessoas ou grupos cuja perspectiva precisa ser considerada. Produto: uma página datada com intenção, evidências, limites e perguntas abertas.",
+  "book_prompt": "No registro 1 do seu Book, documente a intenção de legado que hoje parece mais importante, o público beneficiário, a evidência que permitiria reconhecê-la, um limite de exposição, uma incerteza e a decisão que você tomará sobre o primeiro vestígio. Registre o contexto, a razão, o próximo passo datado e o que faria essa intenção ser revisada.",
+  "quiz": {
+    "question": "Qual formulação apresenta um legado responsável e delimitado?",
+    "options": [
+      "Quero ser lembrado por todos e manter minha história intacta.",
+      "Desejo deixar um método útil a aprendizes, sem expor relatos de terceiros.",
+      "Pretendo controlar como cada pessoa interpretará meus arquivos.",
+      "Meu legado será valioso apenas se permanecer disponível para sempre."
+    ],
+    "answer_index": 1,
+    "explanation": "A formulação liga contribuição, público e limite de privacidade, sem prometer alcance ou controle sobre interpretações. As demais confundem legado com fama, domínio da memória ou permanência obrigatória."
+  },
+  "references": [
+    {
+      "label": "UNESCO — Memory of the World",
+      "url": "https://www.unesco.org/en/memory-world",
+      "description": "Programa sobre preservação, proteção, acesso e consciência do patrimônio documental, respeitando contextos culturais."
+    }
+  ],
+  "course_id": "curso-10",
+  "course_title": "Legado, Memória e Continuidade"
+}

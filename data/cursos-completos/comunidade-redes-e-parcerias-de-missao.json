@@ -1,0 +1,220 @@
+{
+  "course_id": "curso-07",
+  "slug": "comunidade-redes-e-parcerias-de-missao",
+  "title": "Comunidade, Redes e Parcerias de Missão",
+  "summary": "Percurso para transformar propósito em relações cuidadas, participação segura, acordos, parcerias íntegras, reparação e continuidade institucional, sem reduzir missão a negócio ou produtividade.",
+  "objective": "Produzir plano de rede e comunidade de 90 dias baseado nos sete registros, explicitando propósito, legado, mapa, convites, participação, acordos, parcerias, conflito, dados, responsabilidades e revisão.",
+  "estimated_workload_hours": 9,
+  "modules": [
+    {
+      "number": 1,
+      "title": "Mapa relacional: pessoas, vínculos e propósito",
+      "outcome": "Mapa relacional comentado que distingue vínculos, recursos, assimetrias, distâncias e possibilidades de contribuição para uma missão.",
+      "lesson": "Uma missão raramente se realiza no isolamento. Ela ganha corpo em relações: pessoas que compartilham uma preocupação, organizações que guardam conhecimento, grupos afetados por um problema e instituições que podem abrir ou fechar caminhos. O mapa relacional não é uma lista de contatos nem um funil para obter favores. É uma representação provisória de quem se conecta ao propósito, de que modo é afetado, o que oferece, o que precisa e quais limites devem ser respeitados. Comece pelo problema ou legado que deseja servir, não pelo prestígio dos nomes disponíveis.\n\nDesenhe núcleos concêntricos ou uma tabela com pessoa ou coletivo, relação atual, interesse ou impacto, capacidade compartilhável e cuidado necessário. Diferencie proximidade geográfica de confiança, autoridade formal de conhecimento situado e visibilidade pública de contribuição relevante. Uma moradora pode conhecer melhor uma barreira local que uma instituição famosa; um parceiro discreto pode ser essencial para continuidade. Registre ausências: quem será afetado e ainda não está representado? Quem fala sobre o grupo sem que o grupo participe? Essas perguntas tornam o mapa uma ferramenta de escuta, não de controle.\n\nO mapa não deve instrumentalizar pessoas. Não classifique ninguém apenas por utilidade e não deduza consentimento de amizade, seguidores ou participação anterior. Relações de poder exigem transparência, recusa possível e atenção para não transferir custos a quem já tem menos recursos. Escolha três vínculos e formule uma pergunta de aprendizagem para cada um; a primeira conversa deve testar alinhamento, não fechar compromisso. Revise o mapa quando surgirem vozes novas ou fatos que contradigam hipóteses. A ONU reconhece parcerias multissetoriais e compartilhamento de conhecimento como meios de implementação, mas isso não autoriza apagar contexto local ou autonomia.",
+      "activity": "Em 30 minutos, construa um mapa com pelo menos doze pessoas, coletivos ou instituições em quatro núcleos. Registre impacto, relação, contribuição, necessidade, assimetria e cuidado. Marque duas ausências e escreva três perguntas de aprendizagem. Produto: mapa de uma página com legenda dos critérios.",
+      "book_prompt": "No registro 1 do seu Book, documente o mapa relacional de uma missão real com doze atores, distinguindo vínculo, impacto, conhecimento, contribuição, necessidade, assimetria e cuidado. Explique vozes ausentes, registre evidências, decida iniciar uma conversa de escuta e indique próximo passo, data e o que fará você revisar o mapa.",
+      "quiz": {
+        "question": "Qual prática produz um mapa relacional mais ético e útil?",
+        "options": [
+          "Mapear impactos, vínculos, ausências, capacidades, necessidades e assimetrias.",
+          "Listar contatos influentes que possam acelerar a missão.",
+          "Escolher parceiros pela afinidade pessoal e evitar perguntas sobre limites.",
+          "Ordenar pessoas por visibilidade pública e seguidores atuais."
+        ],
+        "answer_index": 2,
+        "explanation": "A prática correta combina contexto, impacto, ausências e relações de poder, evitando reduzir pessoas a recursos. As demais privilegiam influência, afinidade ou visibilidade e deixam de investigar quem é afetado, quais limites existem e que vozes não estão presentes."
+      },
+      "references": [
+        {
+          "label": "ONU — Objetivo de Desenvolvimento Sustentável 17",
+          "url": "https://sdgs.un.org/goals/goal17",
+          "description": "Página oficial sobre parcerias multissetoriais, compartilhamento de conhecimento e cooperação para desenvolvimento sustentável."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Convite e reciprocidade: aproximar sem capturar",
+      "outcome": "Convite de participação claro, voluntário e recíproco, com expectativas, contrapartidas, recusa e retorno de aprendizagem.",
+      "lesson": "Convidar alguém para uma missão é abrir uma possibilidade de relação, não anunciar uma obrigação invisível ou pedir disponibilidade ilimitada. Um convite responsável informa propósito, motivo do contato, pedido, tempo estimado, custos possíveis, o que pode ser oferecido e como dizer não. Reciprocidade não significa troca imediata ou simétrica em dinheiro. Pode ser acesso a informação, reconhecimento, aprendizagem, autoria compartilhada, apoio material, cuidado com o tempo ou devolução de resultados ao território.\n\nUm convite bom separa pedido de obrigação. “Estamos investigando como preservar memórias do bairro; gostaríamos de ouvir sua experiência por quarenta minutos. Compartilharemos a síntese antes de publicar e você pode recusar qualquer pergunta” é mais claro que “precisamos muito de você”. Confirme escopo, prazo, canal, remuneração ou ausência dela e quem decidirá sobre uso da contribuição. Não prometa influência que você não controla. Se o propósito mudar, volte a conversar antes de ampliar o uso do material.\n\nReciprocidade exige perceber custos invisíveis: deslocamento, horário, exposição pública, cuidado de dependentes e risco reputacional. Compare versões do mesmo convite para alguém próximo e para um grupo que não conhece você; o que precisa ser explicitado muda. Um “não” respeitado pode manter a relação e a missão. Se a participação for de pessoas afetadas diretamente, ofereça alternativas de canal e não transforme vulnerabilidade em conteúdo obrigatório. A decisão de participar precisa ser informada, voluntária e proporcional ao pedido.",
+      "activity": "Em 30 minutos, escreva convite de até 180 palavras com propósito, motivo, pedido, tempo, custos, reciprocidade, uso previsto, canal e recusa. Revise frases que pressionam ou prometem demais. Produto: convite revisado e checklist de clareza.",
+      "book_prompt": "No registro 2 do seu Book, arquive um convite real ou simulado, com contexto e destinatário. Demonstre que informa escopo, custos, reciprocidade, uso e recusa; decida se enviará ou adaptará e descreva próximo passo e como devolverá resposta respeitosa a qualquer retorno.",
+      "quiz": {
+        "question": "O que caracteriza reciprocidade responsável em um convite?",
+        "options": [
+          "Prometer uso público de toda contribuição para gerar visibilidade.",
+          "Pedir ajuda urgente e combinar os detalhes somente depois.",
+          "Oferecer recompensa idêntica sem considerar contextos diferentes.",
+          "Explicitar pedido, custos, reconhecimento, uso e liberdade real de recusar."
+        ],
+        "answer_index": 3,
+        "explanation": "Reciprocidade responsável torna claros pedido, custos, reconhecimento, uso e liberdade de recusa. As demais dependem de exposição, urgência ou padronização e podem esconder desigualdades e expectativas que deveriam ser conversadas."
+      },
+      "references": []
+    },
+    {
+      "number": 3,
+      "title": "Ambiente seguro e participação: condições para pertencer",
+      "outcome": "Diagnóstico participativo de barreiras, acessibilidade, privacidade e formas variadas de participação, com medidas de cuidado proporcionais.",
+      "lesson": "Participação não se resume a estar presente. Uma pessoa pode comparecer e ainda não conseguir falar, discordar, compreender o vocabulário, proteger sua privacidade ou influenciar decisões. Ambiente seguro é condição construída e revisável, não promessa de desconforto zero. Ele combina previsibilidade, acolhimento de diferenças, canais de escuta, limites para exposição e resposta a comportamentos que ameacem dignidade. Segurança física, emocional, digital e relacional podem exigir medidas distintas.\n\nPergunte quem pode ficar de fora por horário, transporte, deficiência, idioma, conectividade, cuidado de dependentes, receio de retaliação ou falta de familiaridade. Ofereça fala, texto, áudio, consulta individual ou participação anônima quando possível. Explique quem verá registros, por quanto tempo e para qual finalidade. Ao coletar nomes, relatos ou imagens, reduza a coleta e proteja o acesso; a LGPD estabelece finalidade, necessidade, transparência e segurança, mas a aplicação concreta pode exigir orientação especializada.\n\nSegurança não significa eliminar conflito. Significa que discordâncias ocorrem sem humilhação, ameaça ou exposição indevida, com caminho para interromper dinâmica prejudicial. Combine sinal de pausa, pessoa de referência e procedimento para preocupação. Não prometa sigilo absoluto se não puder garanti-lo. Teste uma melhoria, como pauta antecipada ou formulário acessível, e verifique quem participou, quem faltou e que custos surgiram. Revise com participantes, sem tornar vulnerabilidade um requisito de pertencimento.\n\nUma prática simples é publicar antes do encontro uma nota de acessibilidade e perguntar, sem exigir justificativa, quais condições ajudariam. Depois do encontro, devolva uma síntese que diferencie participação de consentimento para publicação. Assim, o grupo aprende que inclusão inclui poder permanecer anônimo, mudar de ideia e deixar uma atividade sem perder dignidade.",
+      "activity": "Em 30 minutos, analise uma atividade em acesso, voz, privacidade e resposta a danos. Liste oito barreiras, reúna uma evidência de pessoa afetada e proponha três medidas simples e uma estrutural. Produto: plano de participação com canais, responsável, limite de exposição e pergunta de revisão.",
+      "book_prompt": "No registro 3 do seu Book, descreva atividade, evidências de acesso, voz, privacidade e resposta a danos, incluindo ausências. Decida testar uma medida, explique proteção de dados e dignidade sem prometer sigilo absoluto e indique próximo passo, responsável, prazo e evidência de revisão.",
+      "quiz": {
+        "question": "Qual desenho favorece participação segura e significativa?",
+        "options": [
+          "Oferecer canais variados, limites de exposição, escuta e resposta a danos.",
+          "Oferecer um único canal, pois alternativas reduzem eficiência.",
+          "Definir silêncio para evitar toda discordância durante encontros.",
+          "Exigir fala pública para demonstrar compromisso com o grupo."
+        ],
+        "answer_index": 0,
+        "explanation": "A alternativa correta reconhece barreiras diferentes e combina acesso, escolha, privacidade e responsabilização. As demais confundem participação com exposição, tratam diversidade como ineficiência ou tentam eliminar discordâncias em vez de criar condições para atravessá-las."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial sobre finalidade, necessidade, transparência, segurança e direitos no tratamento de dados pessoais."
+        },
+        {
+          "label": "Guia da ANPD sobre segurança para agentes de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Orientações oficiais de segurança da informação e boas práticas para operações de pequeno porte."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Acordos comunitários: combinar práticas, não controlar pessoas",
+      "outcome": "Acordo curto, observável e revisável, com decisões, responsabilidades, limites, exceções e procedimento de revisão.",
+      "lesson": "Acordos comunitários tornam explícitas práticas que ajudam um grupo a sustentar sua missão. Não são código moral para controlar personalidade nem lista de proibições impossível de aplicar. Um acordo descreve comportamentos: como decisões serão tomadas, que informação circula, como discordar, o que não será compartilhado fora e como pedir pausa. Deve nascer de conversa com quem será afetado, porque regra imposta por poucos tende a proteger os fortes e onerar os demais.\n\nDiferencie princípios, procedimentos e consequências. “Respeitar diferenças” é princípio; “não interromper, pedir a palavra e reservar tempo para objeções” é procedimento; “a facilitação pausa e retoma em canal de reparação” é resposta. Evite sanções vagas ou punições coletivas. Inclua exceções para acessibilidade, urgência e segurança. Defina quem adapta o acordo, como mudança é registrada e quando o grupo avalia se funcionou.\n\nAcordo não substitui lei, política institucional ou proteção profissional diante de violência, discriminação ou risco. Também não deve exigir dados pessoais para provar pertencimento. Se houver registros de presença ou relatos, explique finalidade, acesso e descarte; necessidade e transparência são referências de cuidado. Transforme uma queixa recorrente em comportamento observável, teste a redação com três pessoas e revise ambiguidades. O texto deve caber em uma página e ser lido antes de pedir adesão. Revisar após incidente é maturidade, não fracasso.\n\nTambém é importante definir como o acordo será apresentado a recém-chegados e como alguém poderá contestar sua aplicação. Um texto claro não elimina interpretação, por isso registre exemplos e faça uma revisão após duas situações concretas. A comunidade ganha consistência quando explica suas decisões e aceita corrigir procedimentos que produziram exclusão.",
+      "activity": "Em 35 minutos, consulte três perspectivas e redija acordo de uma página com propósito, cinco práticas observáveis, decisão, comunicação, privacidade, acessibilidade, pausa, resposta e data de revisão. Marque princípios e procedimentos. Produto: acordo e registro das alterações.",
+      "book_prompt": "No registro 4 do seu Book, anexe acordo e evidência da consulta com três perspectivas. Explique práticas, exceções, limites e tratamento de dados; decida adotar, revisar ou adiar e indique próximo passo, responsável e data para verificar se o acordo distribuiu segurança sem silenciar divergências.",
+      "quiz": {
+        "question": "Qual característica torna um acordo comunitário aplicável?",
+        "options": [
+          "Usar valores amplos sem comportamentos ou formas de revisão.",
+          "Descrever práticas observáveis, responsabilidades, exceções e revisão.",
+          "Delegar decisões à pessoa experiente para evitar qualquer impasse.",
+          "Aplicar a mesma consequência sem considerar situação e contexto."
+        ],
+        "answer_index": 1,
+        "explanation": "Um acordo aplicável traduz princípios em práticas observáveis, distribui responsabilidades, prevê exceções e estabelece revisão. As demais deixam regra vaga, concentram poder ou aplicam respostas rígidas que podem produzir injustiça e silenciamento."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial sobre finalidade, necessidade, transparência, segurança e direitos no tratamento de dados pessoais."
+        },
+        {
+          "label": "Guia da ANPD sobre segurança para agentes de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Orientações oficiais de segurança da informação e boas práticas para operações de pequeno porte."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Critérios de parceria: alinhamento, capacidade e integridade",
+      "outcome": "Matriz para avaliar propósito, contribuição, poder, riscos, transparência, reciprocidade e saída.",
+      "lesson": "Uma parceria de missão conecta propósitos, reputações, decisões e riscos. Antes de aceitar, pergunte se há alinhamento sobre o problema, se cada parte sabe o que oferece e espera, como poder e custos serão distribuídos e se existe saída digna. A pressa por apoio pode fazer a comunidade ignorar conflitos éticos que aparecerão depois.\n\nCompare alinhamento, conhecimento, capacidade real, impacto sobre afetados, interesses, dados, reciprocidade e sustentabilidade relacional. Use números apenas se o grupo explicar sua finalidade; pontuação não transforma julgamento em ciência. Diferencie risco grave, risco administrável e dúvida que pede informação. Uma organização grande pode ampliar alcance e querer controlar narrativa; uma pequena pode ter confiança local e pouca capacidade. O critério é adequação ao propósito, não prestígio.\n\nExplicite autoria, uso de imagem e dados, decisões, despesas, comunicação e saída. Não faça promessa jurídica ou financeira sem assessoria. Para dados, reduza coleta, limite acesso e informe finalidade. Avalie duas parcerias, escreva o que faria recusar, pausar ou negociar e compartilhe a decisão com afetados. A ONU destaca parcerias que compartilham conhecimento, tecnologia e recursos respeitando contextos. Adiar uma aliança pode preservar integridade e legado.\n\nA matriz deve ser um apoio à conversa, não uma máquina de aprovação. Se houver conflito entre alcance e autonomia, torne o conflito visível e consulte pessoas afetadas antes de assinar. Uma parceria só é sustentável quando a parte com menos poder entende as condições, pode negociar e não precisa aceitar exposição para receber apoio.",
+      "activity": "Em 30 minutos, compare duas parcerias em matriz de oito critérios. Registre evidência, dúvida, risco, pergunta e decisão provisória; inclua autoria, dados, exposição, custos e saída. Produto: matriz e mensagem de devolutiva.",
+      "book_prompt": "No registro 5 do seu Book, aplique matriz a duas parcerias, anexando evidências, dúvidas, interesses, riscos, impactos e saída. Explique a decisão, o que será negociado, próximo passo, consulta necessária e qual informação mudaria avançar para pausar ou recusar.",
+      "quiz": {
+        "question": "Qual critério é mais responsável ao avaliar parceria?",
+        "options": [
+          "Aceitar quem oferece maior visibilidade, mesmo sem alinhamento.",
+          "Escolher organização famosa para reduzir perguntas.",
+          "Comparar alinhamento, poder, riscos, reciprocidade, dados e saída.",
+          "Priorizar rapidez e resolver autoria posteriormente."
+        ],
+        "answer_index": 2,
+        "explanation": "A avaliação responsável combina propósito, poder, riscos, reciprocidade, dados e saída. As demais priorizam fama ou velocidade e empurram conflitos previsíveis para depois."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial sobre finalidade, necessidade, transparência, segurança e direitos no tratamento de dados pessoais."
+        },
+        {
+          "label": "Guia da ANPD sobre segurança para agentes de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Orientações oficiais de segurança da informação e boas práticas para operações de pequeno porte."
+        },
+        {
+          "label": "ONU — Objetivo de Desenvolvimento Sustentável 17",
+          "url": "https://sdgs.un.org/goals/goal17",
+          "description": "Página oficial sobre parcerias multissetoriais, compartilhamento de conhecimento e cooperação para desenvolvimento sustentável."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Conflitos e reparação: preservar dignidade e aprender",
+      "outcome": "Roteiro que separa fatos, impactos e necessidades, define limites de segurança, reparação proporcional e aprendizagem sem forçar reconciliação.",
+      "lesson": "Conflito não é automaticamente falha. Pode revelar interesses legítimos, efeitos não percebidos, distribuição desigual de voz ou incompatibilidade de propósitos. O problema surge quando discordância vira deslealdade, dano é ocultado ou uma pessoa vira vilã permanente. Separe o que aconteceu, impacto percebido, necessidades, responsabilidades possíveis e incertezas. Pergunte quem não está seguro e quem pode sofrer retaliação.\n\nComece por contenção: interrompa exposição ou dano, preserve evidências necessárias e ofereça apoio. Com participação voluntária e condições seguras, pode haver escuta separada, reconhecimento do impacto, correção, restituição, mudança de procedimento e acompanhamento. Desculpa não basta se o comportamento continua. Não exija que quem sofreu explique tudo em público, perdoe ou retome relação. Em ameaça, violência, discriminação grave ou risco, priorize canais especializados; este curso não substitui proteção profissional.\n\nEvite falsa neutralidade entre dano e reação, mas não conclua intenção sem evidências. Registre o mínimo, preserve privacidade e comunique o necessário. Analise caso de baixo risco ou fictício e compare resposta meramente punitiva com resposta que interrompe dano, reconhece impacto, redistribui condições e aprende. Reparação não garante reconciliação; seu objetivo é continuidade mais justa ou encerramento responsável.\n\nQuando não houver acordo sobre a narrativa dos fatos, trabalhe com formulações proporcionais: “há relatos diferentes sobre o episódio” e “este impacto foi observado”. Isso permite agir para reduzir risco sem inventar certeza. O acompanhamento deve perguntar se a medida ajudou e se criou novo dano, pois uma reparação pode precisar ser ajustada.",
+      "activity": "Em 35 minutos, preencha fatos, impactos, necessidades, assimetrias, risco, participantes, ação imediata, reparação, responsável, prazo e acompanhamento. Produto: roteiro e comunicação de limite sem dados desnecessários.",
+      "book_prompt": "No registro 6 do seu Book, descreva conflito sem identificar terceiros, separando fatos, impactos, necessidades e incertezas. Avalie segurança, decida entre escuta, limite, reparação ou encaminhamento, e registre próximo passo, prazo, privacidade e evidência de interrupção do dano sem exigir reconciliação.",
+      "quiz": {
+        "question": "Qual resposta representa reparação responsável?",
+        "options": [
+          "Exigir desculpa pública e retorno imediato independentemente da segurança.",
+          "Ignorar episódio para preservar imagem da comunidade.",
+          "Aplicar punição idêntica sem investigar impacto e contexto.",
+          "Definir contenção, escuta voluntária, correção concreta e acompanhamento."
+        ],
+        "answer_index": 3,
+        "explanation": "A reparação responsável interrompe dano, considera segurança, permite escuta, corrige condições e acompanha efeitos. As demais forçam exposição, ocultam o problema ou aplicam respostas automáticas sem contexto."
+      },
+      "references": []
+    },
+    {
+      "number": 7,
+      "title": "Plano de rede e comunidade: continuidade, legado e revisão",
+      "outcome": "Plano de rede que integra propósito, atores, convites, ambiente, acordos, parcerias, reparação, indicadores relacionais e ciclos de revisão.",
+      "lesson": "Um plano de rede transforma registros em arquitetura de continuidade, não em calendário de tarefas. Começa com propósito e hipótese de legado: que capacidade, relação, memória ou condição deve permanecer mais forte? Mostra quem participa, quem é afetado, que decisões são compartilhadas, quais alianças cabem e que limites protegem. Rede pequena, coerente e cuidadosa pode servir melhor que audiência grande e frágil.\n\nOrganize ciclos: escute e valide mapa; faça convites e experimente participação; revise acordos e parcerias; avalie conflitos, resultados relacionais e próximos vínculos. Use indicadores modestos, como diversidade de vozes, respostas a preocupações, compromissos cumpridos, qualidade das devolutivas e capacidade de dizer não. Número de membros, curtidas ou eventos não prova comunidade. Registre ausências, desistências e custos.\n\nSustentabilidade inclui memória, sucessão e saída. Guarde apenas dados necessários, informe finalidade e proteja acessos; ANPD e LGPD ajudam a formular perguntas, sem substituir avaliação jurídica. O ODS 17 destaca compartilhamento de conhecimento e recursos com respeito a contextos. Escreva plano de 90 dias com três marcos, responsabilidades, risco, reparação, pausa e revisão. Não prometa efeitos: crie condições para aprender sem perder propósito.\n\nA revisão deve envolver a comunidade e não apenas quem redigiu o plano. Reserve espaço para perguntar quem ganhou voz, quem assumiu trabalho invisível, que relação se fortaleceu e que compromisso deixou de fazer sentido. Um legado responsável inclui documentação acessível, transferência de conhecimento e liberdade para encerrar o ciclo sem culpa.",
+      "activity": "Em 35 minutos, integre seis produtos em plano de 90 dias com propósito, legado, atores, dois convites, participação, acordos, parceria, conflito, três marcos, responsabilidades, indicador, risco, pausa e revisão. Produto: plano de duas páginas e devolutiva.",
+      "book_prompt": "No registro 7 do seu Book, integre os seis registros em plano datado, explicitando contexto, evidências, decisões e lacunas. Defina ciclo de 90 dias, responsáveis, recursos, dados, pausa, reparação e indicador; feche com decisão a comunicar e o que fará revisar o plano.",
+      "quiz": {
+        "question": "O que torna plano de rede orientado a legado?",
+        "options": [
+          "Integrar propósito, vozes, cuidados, acordos, parcerias, reparação e revisão.",
+          "Concentrar decisões em uma pessoa para manter velocidade. sem mecanismo para corrigir decisões equivocadas.",
+          "Medir somente público e quantidade de atividades. sem examinar qualidade nem efeitos para participantes.",
+          "Prometer resultados antes de testar e ouvir afetados. mesmo sem evidência ou consulta às pessoas afetadas."
+        ],
+        "answer_index": 0,
+        "explanation": "O plano correto integra propósito, vozes, cuidado, acordos, parcerias, reparação e revisão em ciclos realistas. As demais confundem vitalidade com crescimento, concentram poder ou prometem efeitos sem evidência."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial sobre finalidade, necessidade, transparência, segurança e direitos no tratamento de dados pessoais."
+        },
+        {
+          "label": "Guia da ANPD sobre segurança para agentes de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Orientações oficiais de segurança da informação e boas práticas para operações de pequeno porte."
+        },
+        {
+          "label": "ONU — Objetivo de Desenvolvimento Sustentável 17",
+          "url": "https://sdgs.un.org/goals/goal17",
+          "description": "Página oficial sobre parcerias multissetoriais, compartilhamento de conhecimento e cooperação para desenvolvimento sustentável."
+        }
+      ]
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: plano integrado de rede e comunidade",
+    "challenge": "Integre os sete registros em plano autoral para uma missão real, mostrando vínculos, convites, participação, acordos, parcerias, conflito, reparação e continuidade. Reconheça limites, assimetrias, privacidade, incertezas e saída; não prometa efeitos nem apresente assessoria jurídica, financeira ou diagnóstico.",
+    "deliverable": "Entregue resposta de pelo menos 150 caracteres e justificativa separada de pelo menos 80. Integre mapa; convite; ambiente; acordo; parceria; conflito e reparação; plano de rede. Inclua propósito, quatro evidências, vozes ausentes, decisão de 90 dias, responsabilidades, dados, dignidade, pausa, reparação, próximo passo, revisão e o que mudaria sua decisão. Justifique por que escolhas são proporcionais às evidências e às pessoas afetadas.",
+    "rubric": [
+      "Integração e evidência: conecta os sete registros a fatos, contextos e vozes, distinguindo observação, hipótese, decisão e lacuna.",
+      "Cuidado e reciprocidade: propõe participação, acordos, parcerias e reparação com atenção a assimetrias, privacidade, dignidade, recusa, limites e saída.",
+      "Sustentabilidade e revisão: distribui responsabilidades, define ciclo de 90 dias, indicador relacional, pausa, devolutiva e evidências para revisar o plano."
+    ]
+  }
+}

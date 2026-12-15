@@ -1,0 +1,22 @@
+{
+  "number": 3,
+  "title": "Documentação essencial",
+  "outcome": "Conjunto mínimo de documentos de contexto, descrição, decisão e acesso, com versões e critérios de atualização.",
+  "lesson": "Documentação essencial é a que permite a outra pessoa entender, localizar e usar um legado sem depender de uma explicação oral improvisada. Ela não significa escrever tudo nem produzir manuais intermináveis. Um conjunto mínimo costuma incluir uma descrição do acervo ou prática, um glossário de termos, uma linha do tempo curta, a origem dos materiais, critérios de organização, decisões relevantes e instruções para encontrar a versão vigente. O documento deve dizer também o que não sabe e quais partes não devem ser alteradas.\n\nUma boa nota de contexto responde: o que é este material, por que existe, quem participou, em que período foi criado, que fontes o sustentam e quais limites de interpretação existem? Para arquivos digitais, acrescente formato, nomeação, versão, localização e teste de abertura. Para memória oral, registre consentimento, data, participantes e se a transcrição é literal, editada ou resumida. Uma cópia não substitui contexto; duas versões contraditórias exigem registrar a divergência, não escolher silenciosamente a mais conveniente.\n\nDocumentar também é decidir o que ficará fora. Evite inserir dados pessoais, segredos ou histórias de terceiros apenas porque parecem interessantes. Use linguagem acessível e uma arquitetura que permita revisão: responsável pelo contexto, data da última leitura, mudanças feitas e próxima revisão. A documentação deve ser suficiente para continuidade, mas não precisa prometer que qualquer pessoa compreenderá tudo. Teste-a com alguém que não acompanhou o trabalho; dúvidas e erros desse teste são evidências para melhorar a orientação. O foco continua sendo legado e memória: clareza, contexto e transmissão responsável, não produtividade ou controle operacional.",
+  "activity": "Em 35 minutos, crie uma ficha de documentação essencial para um arquivo, prática ou história: propósito, origem, período, participantes, glossário, localização, versão, limites de uso e data de revisão. Simule um teste de compreensão. Produto: ficha de uma página, duas dúvidas descobertas e uma correção.",
+  "book_prompt": "No registro 3 do seu Book, documente um item usando propósito, origem, período, participantes, versão, localização, glossário, limites de uso e revisão. Anote a evidência de uma dúvida ou teste de compreensão, a decisão de corrigir ou manter uma lacuna e o próximo passo com data e responsável pelo contexto.",
+  "quiz": {
+    "question": "O que caracteriza documentação essencial para continuidade?",
+    "options": [
+      "Um texto extenso que elimina qualquer possibilidade de interpretação diferente.",
+      "Uma cópia digital sem data, origem, versão ou instrução de acesso.",
+      "Um conjunto de opiniões pessoais apresentado como histórico definitivo.",
+      "Uma ficha contextual que permite localizar, compreender e revisar o material."
+    ],
+    "answer_index": 3,
+    "explanation": "A ficha contextual torna o material encontrável e interpretável, explicita versão e revisão sem prometer neutralidade absoluta. As demais confundem volume com clareza, preservam apenas o objeto ou tratam opinião como fato definitivo."
+  },
+  "references": [],
+  "course_id": "curso-10",
+  "course_title": "Legado, Memória e Continuidade"
+}

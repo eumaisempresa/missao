@@ -1,0 +1,33 @@
+{
+  "number": 5,
+  "title": "Privacidade e consentimento: pessoas não são matéria-prima",
+  "outcome": "Planejar coleta, registro e publicação de informações pessoais com finalidade definida, minimização, consentimento adequado e proteção proporcional.",
+  "lesson": "Conteúdo institucional frequentemente cruza histórias, imagens, depoimentos, listas de presença e mensagens privadas. O fato de uma informação ter chegado até você não autoriza automaticamente sua publicação. Comece pela finalidade: por que este dado é necessário, para quem, por quanto tempo e em qual canal? A minimização pede que se use apenas o que é pertinente, proporcional e não excessivo. Às vezes, uma história pode ser preservada com nome alterado, imagem não identificável, faixa etária ou descrição agregada. Anonimizar não é apenas apagar o nome se o conjunto ainda permite reidentificação.\n\n\n\nConsentimento responsável é informação clara e manifestação livre para uma finalidade determinada; não deve ser escondido em linguagem ambígua nem presumido a partir de silêncio. Explique onde o material aparecerá, por quanto tempo, quem poderá acessá-lo e se haverá compartilhamento. Ofereça recusa sem punição quando isso for possível e registre a decisão. Consentimento não elimina todos os deveres de proteção, nem torna aceitável uma exposição desnecessária. Em relações de poder, vulnerabilidade, infância, saúde, denúncia ou conflito, a liberdade de consentir pode ser limitada; reduza exposição e busque orientação apropriada.\n\n\n\nA LGPD estabelece princípios como finalidade, adequação, necessidade, transparência, segurança e não discriminação, além de hipóteses legais que não se resumem ao consentimento. Este curso não presta assessoria jurídica: a aplicação concreta depende do papel da instituição, do dado, do contexto e da legislação vigente. Faça um mapa simples de dados: categoria, origem, finalidade, acesso, retenção, descarte e risco. Antes de publicar, pergunte se a pessoa esperaria aquele uso e se existe uma alternativa menos invasiva. A ética da curadoria inclui poder dizer “não precisamos deste detalhe” e criar um processo para corrigir, retirar ou atualizar um registro quando cabível.",
+  "activity": "Em 30 minutos, escolha um depoimento, foto ou registro de evento e preencha um mapa com finalidade, dados envolvidos, base de uso, expectativa da pessoa, público, prazo, acesso, risco e alternativa minimizada. Produto observável: decisão documentada de publicar, editar, restringir ou não usar, acompanhada de uma mensagem de consentimento claro quando aplicável.",
+  "book_prompt": "No registro 5 do seu Book, analise um caso de conteúdo com pessoas: descreva finalidade, dados, origem, público, acesso, retenção, risco de reidentificação e expectativa da pessoa. Indique a evidência de consentimento ou outra base pertinente, decida minimizar, restringir, retirar ou publicar, e defina próximo passo e critério de revisão, sem oferecer conclusão jurídica.",
+  "quiz": {
+    "question": "Qual decisão aplica melhor finalidade, necessidade e consentimento responsável?",
+    "options": [
+      "Manter apenas dados necessários, explicar o uso e obter manifestação específica quando cabível.",
+      "Publicar todos os detalhes porque a pessoa participou voluntariamente da atividade.",
+      "Ocultar o nome, mas preservar local, data, imagem e contexto que permitam identificação.",
+      "Reutilizar autorização de um evento para qualquer canal, finalidade e período futuro."
+    ],
+    "answer_index": 0,
+    "explanation": "A decisão combina minimização, transparência e autorização específica quando necessária, sem tratar participação como permissão ilimitada. As demais ampliam o uso, confundem anonimização superficial com proteção ou reaproveitam consentimento fora do contexto."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (LGPD) — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto legal oficial com princípios de finalidade, adequação, necessidade, transparência, segurança, consentimento e direitos do titular."
+    },
+    {
+      "label": "Guia orientativo sobre segurança da informação — ANPD",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Orientações oficiais e checklist para medidas de segurança da informação e proteção de dados por agentes de pequeno porte."
+    }
+  ],
+  "course_id": "curso-05",
+  "course_title": "Repertório, Curadoria e Ética do Conteúdo"
+}

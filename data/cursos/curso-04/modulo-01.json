@@ -1,0 +1,22 @@
+{
+  "number": 1,
+  "title": "Identidade e promessa honesta",
+  "outcome": "Formulação de identidade institucional e promessa verificável, distinguindo valores, capacidades, aspirações e limites.",
+  "lesson": "Identidade narrativa não é slogan nem essência imutável. É um compromisso reconhecível que orienta escolhas e pode ser examinado em situações reais. Diferencie valores que orientam decisões, capacidades já demonstradas, aspirações ainda em construção e limites que impedem promessas irresponsáveis. Uma iniciativa pode valorizar escuta, ter evidências de rodas de conversa bem conduzidas, aspirar ampliar acesso e admitir que ainda não atende todos os territórios. Essa combinação é mais confiável que um adjetivo grandioso.\n\nA promessa traduz esse compromisso em benefício compreensível para alguém. Deve indicar para quem, em qual contexto, qual mudança observável e por meio de que prática. Transformamos vidas não delimita público nem evidência. Ajudamos coletivos culturais locais a organizar memórias em ações públicas mediadas é mais específico, mas ainda precisa ser testado. Honestidade não é linguagem tímida: é não ocultar dependências, incertezas, contrapartidas ou trabalho necessário.\n\nCompare a frase com três episódios, procure um contraexemplo e registre o que ainda não pode ser prometido. Identidade não é reputação; outras pessoas podem perceber efeitos diferentes dos pretendidos. Também não é obrigação de parecer sempre coerente: revisar uma promessa diante de evidências é responsabilidade. O resultado será uma hipótese de identidade, uma promessa delimitada e provas e limites para orientar as próximas decisões. Use também a pergunta de responsabilidade: quem ganha clareza com essa promessa e quem poderia ser enganado por ela? Registre a resposta no Book. Uma identidade forte não precisa agradar a todos; precisa orientar escolhas e permitir que alguém diga, com exemplos, quando a iniciativa cumpriu ou não cumpriu o compromisso.",
+  "activity": "Em 30 minutos, reúna três episódios reais. Registre valor, capacidade, público, resultado e limite. Escreva duas promessas e escolha a mais verificável. Produto: ficha com quatro camadas, promessa, três evidências e dois limites.",
+  "book_prompt": "No registro 1 do seu Book, documente três episódios que sustentem uma identidade provisória. Separe valor, capacidade, aspiração e limite; formule promessa para público e contexto, cite evidências, registre o que não pode prometer, decida qual frase testará e descreva o próximo passo para colher reação concreta.",
+  "quiz": {
+    "question": "Qual formulação apresenta promessa mais honesta?",
+    "options": [
+      "Inspiramos qualquer pessoa a transformar completamente sua vida.",
+      "Somos a principal referência nacional em impacto, inovação e acolhimento.",
+      "Oferecemos experiências únicas que resolvem desafios complexos de toda comunidade.",
+      "Apoiamos grupos culturais locais a organizar memórias em ações públicas mediadas."
+    ],
+    "answer_index": 3,
+    "explanation": "A formulação correta delimita público, prática e contexto, permitindo buscar evidências sem garantir transformação total. As demais usam alcance universal, liderança não demonstrada ou resultados amplos demais."
+  },
+  "references": [],
+  "course_id": "curso-04",
+  "course_title": "Narrativa, Identidade e Posicionamento"
+}

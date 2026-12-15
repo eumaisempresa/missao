@@ -1,0 +1,183 @@
+{
+  "course_id": "curso-09",
+  "slug": "sustentabilidade-institucional-e-recursos",
+  "title": "Sustentabilidade Institucional e Recursos",
+  "summary": "Um percurso prático para reconhecer os custos de cumprir uma missão, avaliar apoios e dependências, proteger a independência institucional, dimensionar capacidade humana, construir cenários e reservas sem recomendações financeiras, prestar contas e formular um plano de continuidade revisável.",
+  "objective": "Ao final, produzir um plano institucional de continuidade de 2 a 4 páginas, baseado em sete registros, que conecte missão, custos, apoios, independência, capacidade de pessoas, cenários, prestação de contas e decisões de continuidade sem se confundir com gestão operacional de negócio ou aconselhamento financeiro.",
+  "estimated_workload_hours": 9,
+  "modules": [
+    {
+      "number": 1,
+      "title": "O custo real de cumprir a missão",
+      "outcome": "Mapa de uma entrega institucional com recursos visíveis, custos ocultos, dependências e limites de escopo.",
+      "lesson": "Sustentar uma missão começa por tornar visível o que custa cumpri-la. Custo, aqui, não significa apenas dinheiro: inclui horas de pessoas, atenção, deslocamentos, manutenção de ferramentas, acesso a informação, exigências de acessibilidade e o tempo necessário para prestar contas. Uma iniciativa pode parecer barata porque parte do trabalho é voluntário ou invisível, mas isso não significa que seja gratuita. O primeiro mapa pergunta qual entrega ou efeito a instituição promete, quais atividades o tornam possível e quais recursos cada atividade consome. A resposta deve separar recurso utilizado de valor produzido, sem presumir que tudo possa ser convertido em preço.\n\nUma forma prática é montar uma cadeia missão–entrega–atividade–recurso. Imagine um coletivo que oferece orientação cultural mensal. A entrega é a orientação; as atividades incluem preparação, acolhimento, comunicação, registro e avaliação; os recursos incluem horas de facilitação, espaço, internet, tradução e cuidado com informações dos participantes. Registre também coordenação e recuperação, como reuniões, pausas e correções. Depois, diferencie custos recorrentes, ocasionais e condicionais. Um evento extraordinário pode exigir mais espaço, enquanto uma obrigação de privacidade pode existir em toda edição. Essa distinção evita decisões baseadas em uma média enganosa.\n\nO mapa não é um orçamento financeiro nem uma autorização para cortar tudo que não aparece na entrega final. Há recursos relacionais, culturais e de cuidado cuja remoção pode reduzir segurança ou qualidade. Use o inventário para perguntar o que é indispensável, o que pode ser compartilhado, o que depende de uma pessoa só e qual custo foi empurrado para o futuro. Valide o mapa com quem executa e com quem recebe a missão, registrando incertezas. O resultado útil é um retrato revisável que permite comparar escopo, capacidade e compromisso sem prometer eficiência total ou transformar pessoas em unidades descartáveis.",
+      "activity": "Em 30 minutos, escolha uma entrega real da instituição e desenhe a cadeia missão–entrega–atividade–recurso. Liste ao menos oito recursos, classifique cada custo como recorrente, ocasional ou condicional e marque dois custos invisíveis ou transferidos para alguém. Produto claro: uma matriz de uma página e uma pergunta de escopo a ser discutida.",
+      "book_prompt": "No registro 1 do seu Book, documente uma entrega institucional concreta, sua cadeia de atividades e pelo menos oito recursos consumidos, incluindo horas, cuidado, acessibilidade e prestação de contas. Registre evidências, incertezas, custos invisíveis e dependências; então tome uma decisão de escopo proporcional ao mapa e indique o próximo passo com responsável e data de revisão.",
+      "quiz": {
+        "question": "Qual prática representa melhor um mapa institucional de custos da missão?",
+        "options": [
+          "Relacionar entrega, atividades, horas, apoios, cuidados e custos recorrentes ou condicionais.",
+          "Registrar somente despesas pagas, pois tempo voluntário não constitui recurso institucional.",
+          "Escolher o menor custo possível e reduzir qualquer atividade que não apareça na entrega.",
+          "Converter toda contribuição humana em preço para comparar pessoas e decidir cortes rápidos."
+        ],
+        "answer_index": 0,
+        "explanation": "A alternativa correta relaciona a entrega aos recursos que a tornam possível, incluindo trabalho, cuidado e dependências que não aparecem como pagamento. As outras estreitam custo a desembolso, tratam redução como objetivo automático ou transformam pessoas em unidades comparáveis sem contexto."
+      },
+      "references": []
+    },
+    {
+      "number": 2,
+      "title": "Apoios, contrapartidas e condições",
+      "outcome": "Quadro comparativo de fontes de apoio, condições explícitas, custos de conformidade e riscos de desalinhamento.",
+      "lesson": "Uma fonte de apoio não é apenas uma entrada disponível; ela vem com condições, expectativas, prazos, regras de uso e relações de poder. Um edital pode financiar uma atividade, mas exigir público-alvo, indicadores, relatórios ou exposição de resultados. Uma doação recorrente pode permitir flexibilidade, mas depender de confiança e comunicação contínuas. Um espaço cedido pode reduzir desembolso e, ao mesmo tempo, limitar horários, acessibilidade ou autonomia de programação. Sustentabilidade institucional exige ler o pacote inteiro: o que chega, para que pode ser usado, que trabalho adicional cria e o que acontece quando termina.\n\nMonte uma ficha para cada apoio com seis campos: recurso oferecido, finalidade autorizada, duração, contrapartidas, custos de conformidade e condição de saída. Diferencie condição escrita de expectativa informal. Uma organização pode aceitar uma contrapartida compatível com sua missão, negociar um prazo ou recusar um apoio que exija alterar o público atendido de modo incompatível com seu propósito. Também registre concentração: três apoios pequenos podem depender da mesma pessoa, plataforma ou relação. A aparência de diversidade não basta se as condições forem iguais.\n\nNão há fórmula universal para dizer que um apoio é bom. Compare coerência com a missão, previsibilidade, esforço de administração, reversibilidade e efeito sobre quem participa. Não trate esta análise como parecer jurídico, contábil ou de captação. Leia instrumentos aplicáveis, peça esclarecimentos e busque orientação qualificada quando houver obrigação relevante. Uma decisão responsável explicita o que foi entendido, o que permanece ambíguo e qual evidência fará a instituição renegociar ou encerrar o apoio. Assim, apoio deixa de ser sinônimo de dependência silenciosa e passa a ser uma relação institucional examinável.",
+      "activity": "Em 30 minutos, compare três apoios atuais ou plausíveis usando uma tabela com recurso, finalidade, duração, contrapartida, esforço de conformidade, dependência e condição de saída. Classifique cada um como coerente, incerto ou desalinhado e escreva uma pergunta de esclarecimento. Produto claro: tabela comparativa e decisão provisória sobre um apoio.",
+      "book_prompt": "No registro 2 do seu Book, compare três fontes de apoio com evidências documentais ou relatos datados sobre finalidade, duração, contrapartidas, custo de conformidade, dependências e saída. Explique a decisão provisória de aceitar, negociar ou não avançar, registre o que ainda está incerto e defina o próximo contato ou verificação com prazo.",
+      "quiz": {
+        "question": "O que deve ser analisado junto com um apoio institucional?",
+        "options": [
+          "Apenas o valor ou volume recebido, porque contrapartidas podem ser ajustadas depois.",
+          "Recurso, finalidade, duração, contrapartidas, esforço de conformidade e saída possível.",
+          "Somente a reputação de quem apoia, pois condições escritas raramente mudam a missão.",
+          "A urgência da entrega, aceitando restrições agora para preservar qualquer oportunidade."
+        ],
+        "answer_index": 1,
+        "explanation": "A análise correta considera o pacote completo do apoio e permite comparar coerência, trabalho criado e reversibilidade. As demais reduzem a decisão a valor, reputação ou urgência e deixam condições e riscos para depois, quando podem estar mais difíceis de renegociar."
+      },
+      "references": [
+        {
+          "label": "Objetivos de Desenvolvimento Sustentável (ONU Brasil)",
+          "url": "https://brasil.un.org/pt-br/sdgs",
+          "description": "Referência pública da ONU Brasil para linguagem sobre sustentabilidade, cooperação, redução de desigualdades e instituições responsáveis; não substitui a definição de metas próprias."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Independência, conflitos e limites de influência",
+      "outcome": "Matriz de dependências e protocolo de decisão para reconhecer conflitos, preservar voz institucional e comunicar limites.",
+      "lesson": "Independência institucional não significa ausência de relações ou recusa de todo apoio. Significa conseguir explicar como decisões são tomadas, quais compromissos existem e onde a missão estabelece limites. Uma fonte pode ter influência legítima, como exigir um relatório do uso pactuado, e também tentar influência indevida, como condicionar apoio a uma posição pública alheia ao propósito acordado. O primeiro passo é distinguir prestação de contas, colaboração e controle.\n\nUma matriz simples cruza poder de influência com dependência da instituição. Para cada relação, registre quem decide, quem pode interromper o recurso, que informação circula, qual decisão pode ser afetada e qual salvaguarda existe. Salvaguardas podem incluir decisão colegiada, declaração de conflito, ata, regras de recusa, transparência sobre apoio e canais para discordância. Não basta dizer que alguém é imparcial; documente o processo e distribua a responsabilidade. Em coletivos pequenos, uma mesma pessoa pode apoiar, coordenar e avaliar, tornando a separação de papéis especialmente importante.\n\nConflito de interesse não prova má-fé e declarar um conflito não resolve tudo automaticamente. O cuidado é criar uma pausa antes da decisão, informar as pessoas relevantes e avaliar se a participação deve ser limitada. Também considere conflitos que afetam beneficiários, parceiros e trabalhadores, não apenas quem assina contratos. Este módulo não oferece orientação jurídica nem determina o que é permitido em cada caso. Quando houver obrigação legal, risco de retaliação ou impacto grave, consulte instâncias competentes. A aplicação concreta é uma decisão rastreável: qual influência foi reconhecida, qual limite foi comunicado e o que faria a instituição suspender ou revisar a relação.",
+      "activity": "Em 30 minutos, liste cinco relações de apoio ou influência e preencha poder, dependência, decisão afetada, salvaguarda existente e lacuna. Escolha uma situação e redija um protocolo de três passos para declarar, pausar e decidir. Produto claro: matriz datada e protocolo aplicável a uma decisão real.",
+      "book_prompt": "No registro 3 do seu Book, analise cinco relações institucionais quanto a dependência, poder de influência, decisões afetadas, evidências de transparência e salvaguardas. Escolha um conflito ou tensão real, registre a decisão que precisa de proteção, comunique um limite e defina o próximo passo, incluindo quando e por que revisar a relação.",
+      "quiz": {
+        "question": "Qual ação protege melhor a independência sem negar relações de apoio?",
+        "options": [
+          "Aceitar toda condição de apoiadores para demonstrar confiança e manter recursos disponíveis.",
+          "Recusar qualquer apoio externo, evitando relações que possam gerar influência sobre decisões.",
+          "Documentar influência, declarar conflitos, distribuir decisão e comunicar limites verificáveis.",
+          "Delegar decisões sensíveis à pessoa mais próxima do apoiador para acelerar a negociação."
+        ],
+        "answer_index": 2,
+        "explanation": "A prática correta reconhece que apoio e influência existem, criando transparência, distribuição de decisão e limites comunicáveis. As outras respostas aceitam controle, isolam a instituição de toda cooperação ou concentram poder justamente onde o conflito pode ser maior."
+      },
+      "references": []
+    },
+    {
+      "number": 4,
+      "title": "Pessoas, capacidade e carga sustentável",
+      "outcome": "Mapa de capacidade institucional que inclui papéis, carga, conhecimento crítico, acessibilidade, descanso e continuidade de responsabilidades.",
+      "lesson": "Capacidade institucional é a relação entre o que a missão exige e o que as pessoas conseguem sustentar nas condições existentes. Não é uma medida de disposição moral. Uma equipe pode ter competência e ainda assim não ter horas, descanso, segurança, acessibilidade ou apoio suficientes. Para analisar capacidade, descreva a entrega, as funções necessárias, o tempo aproximado, o conhecimento envolvido e as restrições relevantes. Inclua tarefas de bastidor, acolhimento, documentação e recuperação, pois ignorá-las produz sobrecarga invisível.\n\nUm mapa de carga pode usar quatro perguntas: quem faz, com que frequência, com qual margem de substituição e qual sinal mostra saturação? Registre também conhecimento crítico: senha, relação, procedimento, contexto histórico ou decisão que está apenas na memória de uma pessoa. A solução não é exigir que todos saibam tudo. Pode ser documentar o mínimo necessário, criar dupla de referência, reduzir escopo, alternar exposição ou contratar apoio quando houver condições. A decisão deve respeitar consentimento, limites e assimetrias de poder; voluntariado não elimina necessidade de proteção.\n\nEvite transformar o mapa em ranking de produtividade. Carga sustentável inclui possibilidade de dizer não, pausas, tempo de aprendizagem e reparação após períodos intensos. Uma redução temporária de atividade pode preservar a missão melhor que uma expansão que dependa de exaustão. Este curso não diagnostica burnout, saúde mental ou aptidão profissional. Se houver sofrimento, risco ou violação de direitos, procure apoio adequado. A aplicação é uma conversa institucional com evidências: o que cabe agora, o que precisa ser adiado, qual responsabilidade deve ter dupla cobertura e qual critério levará à revisão do compromisso.",
+      "activity": "Em 30 minutos, escolha uma entrega e faça um mapa com funções, horas aproximadas, responsáveis, substituição, conhecimento crítico e sinais de sobrecarga. Marque duas tarefas invisíveis e proponha uma redução de escopo ou dupla de referência. Produto claro: mapa de capacidade e uma decisão de proteção para a próxima etapa.",
+      "book_prompt": "No registro 4 do seu Book, reúna evidências de carga e capacidade para uma entrega: funções, frequência, tempo, acessibilidade, limites, conhecimento crítico e possibilidade de substituição. Registre o que não deve ser inferido, decida um ajuste de escopo ou cobertura e indique próximo passo, responsável, data e sinal que exigirá revisão.",
+      "quiz": {
+        "question": "Qual leitura trata capacidade institucional de maneira mais responsável?",
+        "options": [
+          "Capacidade é a disposição das pessoas para trabalhar mais quando a missão é importante.",
+          "Capacidade pode ser inferida pelo número de pessoas, sem investigar carga ou substituição.",
+          "Capacidade aumenta quando tarefas críticas ficam concentradas em quem já conhece tudo.",
+          "Capacidade resulta de exigências, tempo, apoio, acessibilidade, conhecimento e limites observáveis."
+        ],
+        "answer_index": 3,
+        "explanation": "A formulação correta entende capacidade como relação entre exigências e condições concretas, incluindo apoio e limites. As demais moralizam disponibilidade, usam contagem de pessoas como atalho ou confundem concentração de conhecimento com resiliência institucional."
+      },
+      "references": []
+    },
+    {
+      "number": 5,
+      "title": "Cenários, reservas e margem de escolha",
+      "outcome": "Três cenários institucionais com gatilhos, compromissos protegidos, margens de decisão e reservas descritas sem recomendação financeira.",
+      "lesson": "Pensar em cenários não é prever o futuro nem indicar investimentos, aplicações ou produtos financeiros. É ensaiar como a instituição responderia a condições diferentes para preservar propósito e reduzir decisões improvisadas. Construa pelo menos três cenários: continuidade provável, pressão relevante e interrupção de um apoio ou capacidade crítica. Em cada um, descreva o que mudou, quais compromissos são protegidos, quais atividades podem ser reduzidas e qual comunicação seria necessária. Trabalhe com intervalos e sinais observáveis, não com falsa precisão.\n\nReserva institucional pode significar margem de tempo, documentação, pessoas de substituição, materiais essenciais, relacionamento, espaço de decisão ou recursos financeiros mantidos conforme regras próprias. Neste curso, não se recomenda quanto guardar, onde guardar ou como aplicar dinheiro. O foco é explicitar a função da reserva: ganhar tempo para cumprir uma obrigação, atravessar uma transição, corrigir um erro ou manter uma entrega essencial. Uma reserva também pode ter custo, como manutenção, atualização e governança. Registre quem pode acioná-la, em que circunstância e como o uso será comunicado.\n\nUm bom cenário inclui gatilho, resposta inicial, limite e revisão. Por exemplo, se uma pessoa-chave ficar indisponível, a primeira resposta pode ser pausar uma entrega não essencial, consultar a dupla de referência e informar participantes. Não transforme o ensaio em plano de catástrofe permanente. Teste uma hipótese de baixo risco, observe o que faltou e revise. Para decisões financeiras, fiscais, trabalhistas ou regulatórias, consulte profissional habilitado e instrumentos aplicáveis. A finalidade aqui é ampliar margem de escolha e proteger a missão, não produzir segurança total.",
+      "activity": "Em 35 minutos, escreva três cenários para a mesma entrega: provável, pressão e interrupção crítica. Para cada um, registre gatilho, compromissos protegidos, redução possível, reserva acionável, comunicação e revisão. Produto claro: quadro de cenários com uma decisão preventiva que não envolva recomendação financeira.",
+      "book_prompt": "No registro 5 do seu Book, construa três cenários datados ou condicionais para uma entrega, com evidências que tornam cada um plausível. Para cada cenário, explicite gatilho, compromisso protegido, redução possível, reserva de tempo, pessoas, documentação ou recurso conforme regras internas, decisão de resposta e próximo passo de revisão; não recomende produtos financeiros.",
+      "quiz": {
+        "question": "Qual é o uso adequado de cenários e reservas neste curso?",
+        "options": [
+          "Ensaiar condições, gatilhos, compromissos, margens de escolha e respostas revisáveis sem prescrever finanças.",
+          "Definir uma reserva obrigatória igual para qualquer instituição, independentemente de sua missão.",
+          "Prever com exatidão a receita futura e escolher aplicações que maximizem o retorno institucional.",
+          "Manter todos os recursos intocados, pois qualquer utilização de reserva demonstra planejamento insuficiente."
+        ],
+        "answer_index": 0,
+        "explanation": "O uso correto é ensaiar condições e respostas, preservando compromissos e margem de escolha sem recomendar aplicação ou valor financeiro. As demais prometem previsão ou regra universal, ou tratam reserva como intocável, ignorando sua função institucional."
+      },
+      "references": [
+        {
+          "label": "Objetivos de Desenvolvimento Sustentável (ONU Brasil)",
+          "url": "https://brasil.un.org/pt-br/sdgs",
+          "description": "Fonte oficial para contextualizar sustentabilidade como continuidade responsável e cooperação; não constitui orientação financeira nem garantia de impacto."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Prestação de contas que preserva confiança",
+      "outcome": "Modelo de prestação de contas proporcional, legível e cuidadoso com evidências, privacidade, limites e perguntas abertas.",
+      "lesson": "Prestar contas é tornar compreensível o que foi prometido, o que foi feito, quais recursos foram usados, quais efeitos foram observados e o que permanece incerto. Não é apenas produzir um documento para satisfazer quem financia. Uma prestação responsável serve a participantes, equipe, apoiadores, parceiros e à própria memória institucional. Comece delimitando período, compromisso e público. Depois separe atividade de resultado: realizar quatro encontros é uma atividade; mudança percebida por participantes é um resultado que exige evidência adequada e não pode ser presumido.\n\nUse uma estrutura proporcional: compromisso, ação, evidência, diferença em relação ao plano, explicação, decisão seguinte e pergunta aberta. Evidência pode ser registro de presença, relato voluntário, documento produzido, observação ou indicador definido previamente. Não colete dados pessoais desnecessários para provar valor. A Lei Geral de Proteção de Dados apresenta princípios como finalidade, necessidade, segurança, transparência e responsabilização; isso orienta perguntas institucionais, mas não substitui análise jurídica. A ANPD oferece guia e checklist para agentes de pequeno porte, úteis como referência pública de medidas de segurança contextualizadas.\n\nTransparência não significa publicar tudo. Remova identificadores quando não forem necessários, combine consentimento e finalidade, controle acesso e explique limitações. Se um resultado não foi alcançado, descreva o fato sem maquiar nem culpar pessoas; indique o que será ajustado. Também registre quem revisou e como responder a dúvidas. Uma prestação de contas confiável admite incerteza, distingue relato de inferência e não promete efeitos que a evidência não sustenta. Quando houver incidente, obrigação específica ou risco relevante, procure orientação competente e os canais aplicáveis.",
+      "activity": "Em 30 minutos, transforme uma entrega recente em um relatório de uma página com compromisso, ação, evidências, limites, diferença em relação ao plano, decisão seguinte e pergunta aberta. Revise para remover dados pessoais desnecessários. Produto claro: rascunho de prestação de contas e checklist de privacidade e legibilidade.",
+      "book_prompt": "No registro 6 do seu Book, produza uma prestação de contas sobre uma entrega, separando compromisso, atividade, resultado observado, evidência, incerteza e próximo passo. Registre a finalidade de cada dado usado, remova identificadores desnecessários, explique quem revisou e decida como comunicar limites e perguntas abertas sem prometer impacto não demonstrado.",
+      "quiz": {
+        "question": "O que caracteriza uma prestação de contas institucional confiável?",
+        "options": [
+          "Mostrar apenas resultados positivos, preservando a imagem e evitando dúvidas de apoiadores.",
+          "Separar compromissos, ações, evidências, incertezas e decisões, com divulgação proporcional e cuidadosa.",
+          "Publicar todos os dados disponíveis, pois transparência exige exposição completa das pessoas.",
+          "Substituir evidências por depoimentos emocionais, que comunicam melhor o valor da missão."
+        ],
+        "answer_index": 1,
+        "explanation": "A resposta correta combina rastreabilidade, incerteza e cuidado com dados, permitindo compreender decisões sem exposição excessiva. As demais omitem falhas, confundem transparência com publicação total ou trocam evidência contextual por emoção isolada."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto oficial da Lei nº 13.709/2018, consultado para finalidade, necessidade, segurança, transparência, responsabilização e prestação de contas; não substitui orientação jurídica."
+        },
+        {
+          "label": "Guia de Segurança da Informação para Agentes de Tratamento de Pequeno Porte (ANPD)",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Guia, checklist e modelos públicos da ANPD para medidas de segurança e registro, a serem adaptados ao contexto institucional."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Plano institucional de continuidade",
+      "outcome": "Plano integrado de continuidade com propósito protegido, prioridades, responsáveis, gatilhos, comunicação, revisão e limites.",
+      "lesson": "Um plano institucional de continuidade traduz os seis mapas anteriores em escolhas ordenadas: o que precisa continuar, em qual nível mínimo, sob quais condições e com que revisão. Ele não é um manual de operação diária, plano de negócios ou promessa de que a instituição resistirá a qualquer evento. Seu centro é o propósito e o legado que a instituição quer preservar, mesmo quando forma, escala ou ritmo precisam mudar. Comece pela frase de continuidade: qual valor não pode desaparecer sem que a missão se desfigure?\n\nEm seguida, escolha de três a cinco prioridades e associe a cada uma uma evidência de capacidade, uma dependência, um gatilho de atenção e uma resposta proporcional. Integre custos, apoios, conflitos, pessoas, cenários e prestação de contas. Inclua alternativas: pausar, reduzir, transferir, compartilhar, encerrar uma frente ou buscar apoio. Para cada decisão, nomeie autoridade, consulta necessária, comunicação e data de revisão. Um plano sem critérios de ativação vira arquivo; um plano com critérios rígidos demais não acompanha o contexto.\n\nA continuidade também exige memória e legitimidade. Guarde versões, registre por que uma prioridade mudou e permita que pessoas afetadas façam perguntas. Identifique o que não será feito agora para evitar que o plano seja uma lista de desejos. Defina um teste pequeno, como simular a ausência de uma pessoa-chave ou revisar um relatório com alguém que não participou da execução. Não prometa impacto, independência absoluta ou sustentabilidade indefinida. O plano é uma hipótese institucional que deve ser revisada com evidências, cuidado e participação. Para temas jurídicos, financeiros, trabalhistas, de segurança ou proteção de pessoas, procure orientação especializada.",
+      "activity": "Em 35 minutos, consolide os seis registros em um plano de uma a duas páginas: propósito protegido, três prioridades, dependências, gatilhos, respostas, responsáveis, comunicação, não prioridades e revisão. Faça uma simulação de um gatilho e corrija uma lacuna. Produto claro: versão 1.0 do plano com data e histórico da revisão.",
+      "book_prompt": "No registro 7 do seu Book, integre os seis registros em um plano de continuidade: propósito protegido, prioridades, custos, apoios e condições, limites de independência, capacidade, cenários, prestação de contas e lacunas. Para cada prioridade, defina evidência, gatilho, decisão, responsável, comunicação e próximo passo; registre o que faria revisar ou suspender o plano.",
+      "quiz": {
+        "question": "Qual elemento torna um plano institucional de continuidade realmente utilizável?",
+        "options": [
+          "Uma lista extensa de atividades diárias, para que qualquer pessoa siga o roteiro sem perguntar.",
+          "Uma promessa de manter todas as frentes, mesmo quando recursos e capacidade mudarem.",
+          "Prioridades ligadas a propósito, gatilhos, respostas proporcionais, comunicação e revisão datada.",
+          "Uma declaração inspiradora de legado, sem responsáveis, critérios ou escolhas de redução."
+        ],
+        "answer_index": 2,
+        "explanation": "Um plano utilizável conecta propósito a prioridades e critérios de ação, reconhecendo limites e estabelecendo revisão. As demais confundem continuidade com operação detalhada, promessa irreal de manter tudo ou inspiração sem mecanismos de decisão."
+      },
+      "references": []
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: continuidade institucional baseada em evidências",
+    "challenge": "Integre os sete registros do Book para analisar uma instituição, coletivo ou iniciativa real. Explique como a missão é cumprida, quais custos e dependências existem, como apoios e conflitos afetam a independência, qual capacidade humana está disponível, que cenários e reservas de margem importam, como a prestação de contas protegerá confiança e qual plano de continuidade será adotado. Diferencie evidência, hipótese e decisão; não ofereça recomendação financeira, jurídica ou diagnóstico.",
+    "deliverable": "Entregue um plano institucional de continuidade datado de 2 a 4 páginas, com resposta principal de no mínimo 150 caracteres e justificativa separada de no mínimo 80 caracteres. Integre os sete registros: mapa de custos da missão; fontes de apoio e condições; independência e conflitos; pessoas e carga; cenários e reservas não financeiras; prestação de contas; plano de continuidade. Inclua ao menos quatro evidências concretas, três prioridades, dois gatilhos, responsáveis ou instâncias de decisão, comunicação, limites de privacidade, uma não prioridade, próximo passo e critério de revisão. A justificativa deve explicar por que as escolhas são proporcionais às evidências, à capacidade e às incertezas.",
+    "rubric": [
+      "Integração e evidência: conecta os sete registros a exemplos datados, distingue fatos, hipóteses e decisões e explicita custos, dependências e lacunas sem prometer efeitos garantidos.",
+      "Cuidado institucional: protege propósito, pessoas, independência, privacidade e prestação de contas; reconhece limites e evita recomendações financeiras, jurídicas ou diagnósticas.",
+      "Continuidade revisável: define prioridades, gatilhos, respostas proporcionais, instâncias de decisão, comunicação, não prioridade, próximo passo e critérios concretos para revisar ou suspender o plano."
+    ]
+  }
+}

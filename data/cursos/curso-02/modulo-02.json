@@ -1,0 +1,22 @@
+{
+  "number": 2,
+  "title": "Perguntas abertas",
+  "outcome": "Roteiro de perguntas abertas, neutras e situadas, com exemplos concretos, pausas e possibilidade de correção.",
+  "lesson": "Uma pergunta aberta convida a pessoa a escolher o que considera relevante, em vez de oferecer uma resposta disfarçada. “Como foi sua última experiência ao acessar este espaço?” abre caminho para episódio, contexto e significado; “Você achou o espaço acolhedor?” já oferece uma categoria e pode induzir um sim ou não. Perguntas boas não são vagas: têm foco, período ou situação, mas deixam a narrativa respirar. “Conte uma ocasião em que buscou apoio e o que aconteceu depois” é delimitada sem antecipar conclusão.\n\nConstrua um roteiro em camadas: experiência, exemplo concreto, condições e o que preservar ou mudar. Use “o que”, “como” e “quando”, evitando “por que” em tom de cobrança. Não encadeie várias perguntas. Faça pausa e devolva uma checagem: “entendi que o horário dificultou; é isso ou há outra parte importante?”. A pessoa pode corrigir sua compreensão.\n\nUma entrevista não revela a verdade total de um público nem deve provar uma decisão já tomada. Evite pedir detalhes que não serão usados. Silêncio pode significar cansaço, insegurança ou falta de confiança; não é convite para insistir. Se o tema for sensível, ofereça saída, canal alternativo e resposta sem identificação. O produto de boa pergunta é experiência compreensível, não frase conveniente. Revise se cada questão permite discordância e se a resposta pode orientar uma decisão de propósito.\n\nNa aplicação, anote também a reação à pergunta: houve pausa, mudança de assunto, exemplo ou correção? Esses sinais não autorizam interpretação isolada, mas ajudam a revisar o roteiro. Compare respostas que discordam e preserve a possibilidade de a necessidade estar em outro lugar. Uma pergunta aberta serve para aprender e também para reconhecer limites do que a conversa pode mostrar.",
+  "activity": "Em 25–35 minutos, transforme cinco perguntas fechadas em perguntas abertas. Escreva pedido de exemplo e aprofundamento para cada uma; simule respostas diversas e remova uma pergunta tendenciosa. Produto: roteiro de cinco perguntas e decisão que cada resposta pode informar.",
+  "book_prompt": "No registro 2, apresente cinco perguntas abertas situadas, evidência buscada e decisão associada. Registre uma pergunta descartada por indução, explique a escolha e defina teste voluntário, incluindo como a pessoa corrigirá ou interromperá.",
+  "quiz": {
+    "question": "Qual pergunta favorece narrativa situada sem induzir conclusão?",
+    "options": [
+      "Você concorda que o horário atual é o principal problema, certo? A pergunta pressupõe uma causa antes de ouvir outras possibilidades.",
+      "Você prefere A ou B, que são as únicas opções viáveis? sem permitir que a pessoa indique outra solução ou prioridade.",
+      "Como foi sua última visita, e o que facilitou ou dificultou sua participação?",
+      "Por que as pessoas não se organizam melhor para participar? e atribui a dificuldade às pessoas antes de conhecer suas condições."
+    ],
+    "answer_index": 2,
+    "explanation": "A pergunta pede experiência concreta e permite facilidades, dificuldades ou nenhum problema. As outras pressupõem causa, restringem respostas ou atribuem culpa."
+  },
+  "references": [],
+  "course_id": "curso-02",
+  "course_title": "Escuta, Públicos e Necessidades Reais"
+}

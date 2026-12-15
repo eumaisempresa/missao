@@ -1,0 +1,28 @@
+{
+  "number": 2,
+  "title": "Apoios, contrapartidas e condições",
+  "outcome": "Quadro comparativo de fontes de apoio, condições explícitas, custos de conformidade e riscos de desalinhamento.",
+  "lesson": "Uma fonte de apoio não é apenas uma entrada disponível; ela vem com condições, expectativas, prazos, regras de uso e relações de poder. Um edital pode financiar uma atividade, mas exigir público-alvo, indicadores, relatórios ou exposição de resultados. Uma doação recorrente pode permitir flexibilidade, mas depender de confiança e comunicação contínuas. Um espaço cedido pode reduzir desembolso e, ao mesmo tempo, limitar horários, acessibilidade ou autonomia de programação. Sustentabilidade institucional exige ler o pacote inteiro: o que chega, para que pode ser usado, que trabalho adicional cria e o que acontece quando termina.\n\nMonte uma ficha para cada apoio com seis campos: recurso oferecido, finalidade autorizada, duração, contrapartidas, custos de conformidade e condição de saída. Diferencie condição escrita de expectativa informal. Uma organização pode aceitar uma contrapartida compatível com sua missão, negociar um prazo ou recusar um apoio que exija alterar o público atendido de modo incompatível com seu propósito. Também registre concentração: três apoios pequenos podem depender da mesma pessoa, plataforma ou relação. A aparência de diversidade não basta se as condições forem iguais.\n\nNão há fórmula universal para dizer que um apoio é bom. Compare coerência com a missão, previsibilidade, esforço de administração, reversibilidade e efeito sobre quem participa. Não trate esta análise como parecer jurídico, contábil ou de captação. Leia instrumentos aplicáveis, peça esclarecimentos e busque orientação qualificada quando houver obrigação relevante. Uma decisão responsável explicita o que foi entendido, o que permanece ambíguo e qual evidência fará a instituição renegociar ou encerrar o apoio. Assim, apoio deixa de ser sinônimo de dependência silenciosa e passa a ser uma relação institucional examinável.",
+  "activity": "Em 30 minutos, compare três apoios atuais ou plausíveis usando uma tabela com recurso, finalidade, duração, contrapartida, esforço de conformidade, dependência e condição de saída. Classifique cada um como coerente, incerto ou desalinhado e escreva uma pergunta de esclarecimento. Produto claro: tabela comparativa e decisão provisória sobre um apoio.",
+  "book_prompt": "No registro 2 do seu Book, compare três fontes de apoio com evidências documentais ou relatos datados sobre finalidade, duração, contrapartidas, custo de conformidade, dependências e saída. Explique a decisão provisória de aceitar, negociar ou não avançar, registre o que ainda está incerto e defina o próximo contato ou verificação com prazo.",
+  "quiz": {
+    "question": "O que deve ser analisado junto com um apoio institucional?",
+    "options": [
+      "Apenas o valor ou volume recebido, porque contrapartidas podem ser ajustadas depois.",
+      "Recurso, finalidade, duração, contrapartidas, esforço de conformidade e saída possível.",
+      "Somente a reputação de quem apoia, pois condições escritas raramente mudam a missão.",
+      "A urgência da entrega, aceitando restrições agora para preservar qualquer oportunidade."
+    ],
+    "answer_index": 1,
+    "explanation": "A análise correta considera o pacote completo do apoio e permite comparar coerência, trabalho criado e reversibilidade. As demais reduzem a decisão a valor, reputação ou urgência e deixam condições e riscos para depois, quando podem estar mais difíceis de renegociar."
+  },
+  "references": [
+    {
+      "label": "Objetivos de Desenvolvimento Sustentável (ONU Brasil)",
+      "url": "https://brasil.un.org/pt-br/sdgs",
+      "description": "Referência pública da ONU Brasil para linguagem sobre sustentabilidade, cooperação, redução de desigualdades e instituições responsáveis; não substitui a definição de metas próprias."
+    }
+  ],
+  "course_id": "curso-09",
+  "course_title": "Sustentabilidade Institucional e Recursos"
+}

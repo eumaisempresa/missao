@@ -1,0 +1,28 @@
+{
+  "number": 2,
+  "title": "Pauta e roteiro: transformar intenção em percurso",
+  "outcome": "Pauta desenvolvida e roteiro modular com pergunta, sequência, evidências, fontes e pontos de revisão.",
+  "lesson": "Um roteiro traduz a pauta em uma sequência que alguém consegue acompanhar, questionar e usar. Ele não é apenas uma lista de tópicos: explicita a promessa de entendimento, o ponto de partida, as transições, os exemplos e a saída oferecida ao público. Comece com uma pergunta concreta ou uma situação reconhecível, apresente o contexto mínimo, desenvolva uma ideia por vez e termine com uma ação proporcional, uma fonte ou uma pergunta aberta. A ordem deve servir à compreensão, não esconder lacunas atrás de uma abertura chamativa.\n\nUma pauta robusta mantém três colunas mentais: afirmação, evidência e limite. Se o texto diz que determinado formato facilita o acesso, indique em que observação, estudo ou teste isso se apoia e evite transformar uma possibilidade em garantia. Para entrevistas, prepare perguntas que permitam discordância e identifique quais trechos exigirão confirmação. Para relatos, negocie contexto, anonimização e possibilidade de retirar detalhes identificáveis. Um roteiro modular também permite converter o mesmo núcleo em texto, áudio ou vídeo sem copiar automaticamente vícios de um formato para outro.\n\nO roteiro precisa prever pausas de revisão. Marque afirmações factuais, números, nomes, datas, citações e imagens que demandam conferência. Marque também escolhas de linguagem que podem estereotipar ou apagar atores. Um exemplo: em vez de “a comunidade não participa”, pergunte quem teve acesso à consulta, em qual período e por qual canal. O limite é não confundir fluidez narrativa com prova. Uma história bem contada continua podendo ser incompleta. O produto desta sessão é um roteiro que deixa visíveis as decisões, as fontes e os pontos em que o conteúdo deve ser interrompido para checagem.",
+  "activity": "Em 30 minutos, transforme o cartão do módulo 1 em uma pauta de cinco blocos. Para cada bloco, escreva pergunta, afirmação principal, fonte ou evidência, exemplo e ponto de checagem. Redija uma abertura e um fechamento de até três frases. Produto: roteiro modular com marcações de revisão.",
+  "book_prompt": "No registro 2 do seu Book, anexe a pauta e o roteiro da mesma questão, registrando contexto, evidência para cada afirmação importante, decisão de sequência e próximo passo de apuração. Indique quais trechos dependem de entrevista, fonte pública ou confirmação posterior e o que faria você retirar uma afirmação.",
+  "quiz": {
+    "question": "O que diferencia um roteiro editorial de uma lista de tópicos?",
+    "options": [
+      "Ele elimina ressalvas para que a narrativa pareça mais segura.",
+      "Ele usa frases mais emocionais para prender atenção até o final.",
+      "Ele organiza promessa, contexto, transições, evidências e pontos de revisão.",
+      "Ele repete o mesmo conteúdo em todos os formatos disponíveis."
+    ],
+    "answer_index": 2,
+    "explanation": "Um roteiro responsável torna visíveis a sequência de compreensão e os pontos de evidência e revisão. Emoção pode aparecer, mas não substitui estrutura; eliminar ressalvas oculta limites; repetir formatos ignora as necessidades próprias de cada meio."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto oficial com princípios de finalidade, necessidade, transparência, segurança, prevenção e não discriminação no tratamento de dados pessoais."
+    }
+  ],
+  "course_id": "curso-06",
+  "course_title": "Produção, Acessibilidade e Distribuição de Conteúdo"
+}

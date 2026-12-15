@@ -1,0 +1,33 @@
+{
+  "number": 7,
+  "title": "Carta de propósito revisável: legado, conteúdo e sustentabilidade",
+  "outcome": "Carta de propósito datada e revisável, com contribuição, princípios, destinatários, limites, escolhas, legado e condições de continuidade.",
+  "lesson": "Uma carta de propósito revisável é um compromisso de orientação, não um juramento de identidade. Ela reúne a história que você examinou, os valores que traduziu em ações, as necessidades que escutou, as forças e limites que reconheceu e as escolhas que decidiu fazer. A carta pode ser pessoal, institucional ou compartilhada por um grupo, mas precisa deixar claro quem fala, para quem, em que horizonte e com quais condições. Uma frase forte não compensa evidência fraca; o documento deve mostrar de onde vieram suas afirmações.\n\nOrganize a carta em sete blocos: contexto e origem; contribuição oferecida; pessoas ou sistemas destinatários; princípios em ação; limites e recusas; próximos compromissos; revisão e legado. No bloco de legado, não prometa permanência da sua autoria. Pergunte o que precisa continuar útil quando você não estiver presente: critérios, memória, conteúdo acessível, relações de confiança, formação de outras pessoas ou capacidade de interromper uma prática danosa. Sustentabilidade institucional inclui recursos, governança, cuidado com dados, distribuição de conhecimento e possibilidade de sucessão, não apenas crescimento ou visibilidade.\n\nA revisão é parte da carta, não uma falha. Defina uma data ou evento de revisão, evidências que serão observadas e quem poderá contestar a formulação. Se a carta orientar uma instituição, publique somente o necessário e combine como mudanças serão registradas. Ao usar relatos, imagens ou dados de pessoas, confirme autorização e proteja informações; as fontes oficiais consultadas sobre LGPD e segurança ajudam a lembrar que finalidade, necessidade e prevenção são responsabilidades concretas. Esta sessão encerra o percurso com uma direção suficientemente clara para uma próxima decisão e suficientemente humilde para mudar diante de contexto, aprendizado e vozes afetadas.",
+  "activity": "Em 35 minutos, escreva uma carta de 400 a 700 palavras com os sete blocos indicados. Leia em voz alta e marque frases que prometem demais, escondem custos ou não indicam destinatários. Produto observável: carta datada, uma versão editada, três critérios de revisão e uma lista de conteúdo que deliberadamente não será coletado ou publicado.",
+  "book_prompt": "No registro 7 do seu Book, consolide história, valores, necessidades, capacidades, limites e escolhas em uma carta datada de propósito. Inclua contribuição, destinatários, princípios, recusas, legado, sustentabilidade e critérios de revisão; decida o primeiro compromisso aplicável, descreva o próximo passo com prazo e indique quais evidências ou vozes poderiam mudar a carta.",
+  "quiz": {
+    "question": "O que caracteriza uma carta de propósito revisável e sustentável?",
+    "options": [
+      "Uma declaração definitiva que preserve a mesma identidade e direção para sempre.",
+      "Uma promessa ampla de impacto, sem limites para não reduzir a ambição do legado.",
+      "Um texto datado que conecta evidências, princípios, limites, compromissos e revisão.",
+      "Um manifesto de marca que substitui escuta, governança e cuidado com informações."
+    ],
+    "answer_index": 2,
+    "explanation": "A carta revisável conecta os registros a compromissos concretos, explicita limites e prevê evidências, vozes e datas de revisão. As demais fecham a identidade, removem limites ou trocam responsabilidade por manifesto."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (LGPD) — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Fonte oficial para orientar cautela com finalidade, necessidade, transparência, segurança, prevenção e responsabilização em registros de pessoas."
+    },
+    {
+      "label": "Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte — ANPD",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Material oficial para apoiar práticas básicas de segurança da informação e proteção de registros em contextos pequenos."
+    }
+  ],
+  "course_id": "curso-01",
+  "course_title": "Propósito e Princípios de Contribuição"
+}

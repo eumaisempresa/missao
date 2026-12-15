@@ -1,0 +1,38 @@
+{
+  "number": 7,
+  "title": "Plano de rede e comunidade: continuidade, legado e revisão",
+  "outcome": "Plano de rede que integra propósito, atores, convites, ambiente, acordos, parcerias, reparação, indicadores relacionais e ciclos de revisão.",
+  "lesson": "Um plano de rede transforma registros em arquitetura de continuidade, não em calendário de tarefas. Começa com propósito e hipótese de legado: que capacidade, relação, memória ou condição deve permanecer mais forte? Mostra quem participa, quem é afetado, que decisões são compartilhadas, quais alianças cabem e que limites protegem. Rede pequena, coerente e cuidadosa pode servir melhor que audiência grande e frágil.\n\nOrganize ciclos: escute e valide mapa; faça convites e experimente participação; revise acordos e parcerias; avalie conflitos, resultados relacionais e próximos vínculos. Use indicadores modestos, como diversidade de vozes, respostas a preocupações, compromissos cumpridos, qualidade das devolutivas e capacidade de dizer não. Número de membros, curtidas ou eventos não prova comunidade. Registre ausências, desistências e custos.\n\nSustentabilidade inclui memória, sucessão e saída. Guarde apenas dados necessários, informe finalidade e proteja acessos; ANPD e LGPD ajudam a formular perguntas, sem substituir avaliação jurídica. O ODS 17 destaca compartilhamento de conhecimento e recursos com respeito a contextos. Escreva plano de 90 dias com três marcos, responsabilidades, risco, reparação, pausa e revisão. Não prometa efeitos: crie condições para aprender sem perder propósito.\n\nA revisão deve envolver a comunidade e não apenas quem redigiu o plano. Reserve espaço para perguntar quem ganhou voz, quem assumiu trabalho invisível, que relação se fortaleceu e que compromisso deixou de fazer sentido. Um legado responsável inclui documentação acessível, transferência de conhecimento e liberdade para encerrar o ciclo sem culpa.",
+  "activity": "Em 35 minutos, integre seis produtos em plano de 90 dias com propósito, legado, atores, dois convites, participação, acordos, parceria, conflito, três marcos, responsabilidades, indicador, risco, pausa e revisão. Produto: plano de duas páginas e devolutiva.",
+  "book_prompt": "No registro 7 do seu Book, integre os seis registros em plano datado, explicitando contexto, evidências, decisões e lacunas. Defina ciclo de 90 dias, responsáveis, recursos, dados, pausa, reparação e indicador; feche com decisão a comunicar e o que fará revisar o plano.",
+  "quiz": {
+    "question": "O que torna plano de rede orientado a legado?",
+    "options": [
+      "Integrar propósito, vozes, cuidados, acordos, parcerias, reparação e revisão.",
+      "Concentrar decisões em uma pessoa para manter velocidade. sem mecanismo para corrigir decisões equivocadas.",
+      "Medir somente público e quantidade de atividades. sem examinar qualidade nem efeitos para participantes.",
+      "Prometer resultados antes de testar e ouvir afetados. mesmo sem evidência ou consulta às pessoas afetadas."
+    ],
+    "answer_index": 0,
+    "explanation": "O plano correto integra propósito, vozes, cuidado, acordos, parcerias, reparação e revisão em ciclos realistas. As demais confundem vitalidade com crescimento, concentram poder ou prometem efeitos sem evidência."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto oficial sobre finalidade, necessidade, transparência, segurança e direitos no tratamento de dados pessoais."
+    },
+    {
+      "label": "Guia da ANPD sobre segurança para agentes de pequeno porte",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Orientações oficiais de segurança da informação e boas práticas para operações de pequeno porte."
+    },
+    {
+      "label": "ONU — Objetivo de Desenvolvimento Sustentável 17",
+      "url": "https://sdgs.un.org/goals/goal17",
+      "description": "Página oficial sobre parcerias multissetoriais, compartilhamento de conhecimento e cooperação para desenvolvimento sustentável."
+    }
+  ],
+  "course_id": "curso-07",
+  "course_title": "Comunidade, Redes e Parcerias de Missão"
+}

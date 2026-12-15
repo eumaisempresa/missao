@@ -1,0 +1,28 @@
+{
+  "number": 3,
+  "title": "Formatos e acessibilidade: remover barreiras no desenho",
+  "outcome": "Matriz de formato e checklist de acessibilidade para texto, imagem, áudio e vídeo.",
+  "lesson": "Acessibilidade editorial começa antes da publicação. Significa desenhar conteúdo para que pessoas com diferentes percepções, movimentos, formas de leitura, idiomas e condições de conexão possam localizar, compreender e usar a informação. Não existe um formato universalmente acessível. Um vídeo sem legendas exclui parte do público; um texto sem estrutura de títulos dificulta navegação; uma imagem com texto essencial sem descrição impede acesso; um PDF escaneado pode ser ilegível para tecnologia assistiva. Cada escolha deve considerar a tarefa que o público precisa realizar.\n\nUse redundância útil, não duplicação automática. Uma peça audiovisual pode ter fala clara, legendas revisadas, descrição de elementos visuais relevantes e transcrição. Um carrossel pode ser acompanhado por texto equivalente em ordem linear. Contraste, tamanho de fonte, foco visível, linguagem direta e controles identificáveis ajudam, mas não substituem teste com pessoas e ferramentas. Escreva alternativas textuais que transmitam função e informação, não uma enumeração decorativa. Se uma fotografia mostra uma fila interrompida por falta de atendimento, a descrição deve explicar esse sentido apenas quando ele for sustentado pelo contexto, sem inventar emoção ou intenção.\n\nAcessibilidade também é uma questão de poder e participação. Não fale de pessoas com deficiência apenas como destinatárias passivas; quando possível, convide revisão remunerada ou reconhecida e respeite a autonomia de quem participa. Evite prometer conformidade total só porque um checklist foi preenchido. Padrões técnicos, como as WCAG, são referências para critérios testáveis, não selo automático de experiência inclusiva. Na atividade, escolha um conteúdo e faça a mesma mensagem passar por dois formatos, registrando barreiras, solução, limitação restante e teste que ainda falta. O objetivo é ampliar acesso sem transformar acessibilidade em favor ou ornamento.",
+  "activity": "Em 35 minutos, escolha um texto, cartaz ou vídeo existente e faça uma matriz com público, tarefa, barreira provável, adaptação e teste. Produza uma versão alternativa: descrição de imagem, transcrição, legenda ou texto linear. Produto: matriz e checklist com pelo menos oito verificações e uma limitação declarada.",
+  "book_prompt": "No registro 3 do seu Book, compare dois formatos para a mesma mensagem. Registre contexto, público e tarefa, evidência de cada barreira, decisão de adaptação e próximo passo de teste com pessoa ou tecnologia pertinente. Descreva o que a adaptação resolve, o que permanece incerto e qual evidência levaria a uma revisão.",
+  "quiz": {
+    "question": "Qual prática amplia acessibilidade de uma peça audiovisual?",
+    "options": [
+      "Adicionar música de fundo para manter o interesse de quem assiste.",
+      "Reduzir o texto falado para tornar o vídeo mais rápido.",
+      "Usar imagens decorativas para compensar uma explicação difícil.",
+      "Oferecer fala clara, legendas revisadas e transcrição equivalente."
+    ],
+    "answer_index": 3,
+    "explanation": "Fala clara, legendas e transcrição oferecem caminhos complementares para localizar e compreender a mensagem. Música, velocidade reduzida de texto ou decoração podem até criar novas barreiras e não substituem informação acessível."
+  },
+  "references": [
+    {
+      "label": "Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei nº 13.146/2015)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+      "description": "Texto legal oficial brasileiro sobre direitos, acessibilidade, desenho universal e participação da pessoa com deficiência."
+    }
+  ],
+  "course_id": "curso-06",
+  "course_title": "Produção, Acessibilidade e Distribuição de Conteúdo"
+}

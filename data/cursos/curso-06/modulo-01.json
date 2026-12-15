@@ -1,0 +1,22 @@
+{
+  "number": 1,
+  "title": "Objetivo editorial: propósito antes da publicação",
+  "outcome": "Cartão editorial com público prioritário, pergunta central, contribuição, evidências, limites e critério de sucesso.",
+  "lesson": "Produzir conteúdo com propósito editorial é decidir que mudança de compreensão, conversa ou possibilidade de participação você quer favorecer. Isso é diferente de publicar para preencher um calendário, acumular alcance ou responder a toda tendência. Um objetivo bem formulado nomeia público, situação, pergunta e contribuição: por exemplo, ajudar conselhos comunitários a reconhecer barreiras digitais antes de escolher um canal. O propósito não precisa prometer transformação; precisa delimitar uma contribuição verificável. Pergunte também o que o conteúdo não fará, como substituir atendimento especializado, resolver uma disputa ou falar por pessoas sem sua participação.\n\nUma pauta começa quando existe uma tensão real entre o que as pessoas precisam entender e o que costuma ser omitido. Reúna evidências de contexto: perguntas recorrentes, documentos públicos, relatos autorizados, dados com origem clara e observações do campo. Diferencie fato, interpretação, hipótese e posicionamento. Um título como “acessibilidade é boa para todos” é amplo demais; uma pauta mais útil pergunta quais barreiras aparecem em um formulário de inscrição e quais ajustes são possíveis sem expor dados pessoais. O público não é homogêneo: idade, idioma, deficiência, letramento, conexão e posição de poder alteram a experiência.\n\nHá limites éticos importantes. Não transforme sofrimento em matéria-prima sem consentimento e contexto; não use uma história individual para provar uma afirmação geral; não trate métricas de atenção como evidência de benefício. Quando houver incerteza, escreva-a na pauta e indique como será revisada. Na prática, faça um cartão editorial com propósito, público prioritário, pergunta central, evidência disponível, risco de dano, exclusões e critério de sucesso. Esse cartão orienta decisões posteriores e ajuda uma instituição a preservar memória sem confundir legado com autopromoção.",
+  "activity": "Em 30 minutos, escolha uma iniciativa, memória ou questão pública real e preencha um cartão com público prioritário, situação, pergunta, contribuição, evidência, risco, o que ficará fora e critério de sucesso. Reescreva um objetivo genérico em uma frase verificável. Produto: cartão editorial de uma página.",
+  "book_prompt": "No registro 1 do seu Book, documente o propósito editorial de uma pauta real, incluindo contexto, público prioritário, pergunta central, evidências disponíveis, limites e risco de dano. Registre a decisão sobre o que não será publicado, o próximo passo de apuração e qual observação fará você revisar o objetivo.",
+  "quiz": {
+    "question": "Qual formulação expressa melhor um objetivo editorial responsável?",
+    "options": [
+      "Publicar algo inspirador para aumentar a visibilidade da instituição.",
+      "Ajudar famílias a comparar barreiras de acesso em um serviço público, com fontes verificáveis.",
+      "Falar sobre inclusão de modo amplo para alcançar públicos variados.",
+      "Contar uma história emocionante como se representasse toda a comunidade atendida."
+    ],
+    "answer_index": 1,
+    "explanation": "A formulação delimita público, situação e contribuição verificável, além de apontar a necessidade de fontes. As demais priorizam visibilidade, generalidade ou representação totalizante sem definir aprendizagem, evidência ou limite."
+  },
+  "references": [],
+  "course_id": "curso-06",
+  "course_title": "Produção, Acessibilidade e Distribuição de Conteúdo"
+}

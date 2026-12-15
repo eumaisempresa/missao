@@ -1,0 +1,28 @@
+{
+  "number": 4,
+  "title": "Histórias com consentimento",
+  "outcome": "Protocolo de seleção e uso de histórias que protege autoria, contexto, consentimento, privacidade e retirada.",
+  "lesson": "Histórias aproximam pessoas de uma missão porque mostram situações, escolhas e consequências. Mas uma pessoa não é prova, personagem ou propriedade da instituição. Pergunte quem pode narrar, que partes são necessárias, quem pode ser identificado e quais riscos surgem fora do contexto original. A melhor história nem sempre é a mais dramática; pode ser a que explica uma prática sem expor alguém.\n\nConsentimento responsável é específico, informado e proporcional ao uso. Explique finalidade, canais, período, edição, identificação e como pedir retirada quando viável. Não condicione benefício essencial à autorização de divulgação. Dê espaço para recusa e registre apenas o necessário. Crianças, pessoas vulneráveis e relatos sobre saúde, origem ou crença exigem cuidado adicional; este curso não substitui orientação especializada.\n\nA LGPD trata de finalidade, transparência e consentimento específico em hipóteses determinadas; não basta dizer que um relato foi público ou que houve concordância vaga. Aplique minimização, retire detalhes desnecessários, devolva texto para revisão quando seguro, reconheça autoria e registre limites. Se a pessoa mudar de ideia, não pressione. Narrativa ética torna riscos e responsabilidades visíveis. Antes de arquivar a ficha, pergunte se a pessoa teria poder real para dizer não e se compreenderia usos futuros. Quando a resposta for incerta, substitua o caso por composição anonimizada ou exemplo fictício. A proteção não é obstáculo à narrativa; é parte do compromisso que a narrativa pretende comunicar.",
+  "activity": "Em 35 minutos, preencha ficha de uma história: finalidade, público, identificadores, riscos, partes indispensáveis, consentimento e retirada. Reescreva minimizando detalhes. Produto: ficha e versão editada.",
+  "book_prompt": "No registro 4 do seu Book, selecione história autorizada ou caso fictício. Registre autoria, finalidade, evidência, riscos, dados minimizados e retirada. Decida se deve usar, justifique e descreva o próximo passo de consentimento ou substituição segura.",
+  "quiz": {
+    "question": "Qual prática é adequada ao usar história de uma pessoa?",
+    "options": [
+      "Pedir autorização genérica e preservar todos os detalhes.",
+      "Escolher a parte dramática e editar a fala para reforçar mensagem.",
+      "Explicar finalidade, minimizar dados e respeitar recusa ou retirada.",
+      "Publicar porque foi contada uma vez em espaço público."
+    ],
+    "answer_index": 2,
+    "explanation": "A prática correta combina finalidade clara, redução de exposição e respeito à autonomia. As demais confundem publicidade com autorização, aceitam consentimento vago ou priorizam impacto sobre autoria e segurança."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Referência oficial sobre finalidade, transparência e consentimento específico; uso educativo, sem assessoria jurídica."
+    }
+  ],
+  "course_id": "curso-04",
+  "course_title": "Narrativa, Identidade e Posicionamento"
+}

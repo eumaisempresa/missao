@@ -1,0 +1,22 @@
+{
+  "number": 1,
+  "title": "Públicos e contexto",
+  "outcome": "Mapa de públicos, relações, impactos, barreiras e lacunas, distinguindo afetados, participantes e decisores.",
+  "lesson": "Escutar para construir propósito e legado começa reconhecendo que um público não é um rótulo demográfico nem uma persona imóvel. É um conjunto de pessoas em relação com uma questão: alguém pode ser afetado por uma decisão, usar um espaço, cuidar de outra pessoa, oferecer conhecimento, contestar uma proposta ou ficar ausente por barreiras. A mesma pessoa ocupa posições diferentes em situações diferentes, e cada posição altera o que percebe, pode dizer e arrisca perder. Por isso, antes de formular perguntas, descreva o contexto e a relação.\n\nSepare quem é afetado, quem tem experiência direta, quem costuma ficar ausente e quem decide ou distribui recursos. Não presuma que o público mais vocal representa todos. Observe acesso, horário, linguagem, mobilidade, confiança e histórico de promessas não cumpridas. Uma biblioteca pode ouvir frequentadores atuais e ignorar quem não vai por custo, transporte, racismo, deficiência ou experiências anteriores de exclusão. Ausência não é desinteresse automaticamente; pode ser barreira.\n\nO mapa é hipótese para orientar escuta, não censo nem autorização para falar em nome de alguém. Evite coletar dados íntimos antes de saber por que são necessários. Registre o que não sabe e quais grupos deveriam escolher canal, horário ou modo de participação. A finalidade é decidir com mais responsabilidade sobre propósito e legado, não otimizar vendas ou montar uma persona. Escolha uma pergunta de contexto que somente uma escuta respeitosa poderá esclarecer.",
+  "activity": "Em 30 minutos, escolha uma iniciativa cultural, educativa ou comunitária e faça uma matriz com seis públicos. Registre relação, impacto, poder de decisão, barreira, canal preferível e hipótese. Produto: matriz de seis linhas, duas lacunas prioritárias e decisão sobre quem convidar primeiro.",
+  "book_prompt": "No registro 1 do Book, descreva a iniciativa e mapeie seis públicos, distinguindo afetados, participantes, ausentes e decisores. Registre contexto, evidência, barreira e desconhecido; justifique a decisão de priorizar um público sem falar por ele e defina convite, canal, horário e critério de revisão.",
+  "quiz": {
+    "question": "Qual formulação trata públicos de modo contextual e não como rótulos fixos?",
+    "options": [
+      "Público é qualquer pessoa com o mesmo perfil demográfico e comportamento esperado.",
+      "Público é quem se relaciona com a questão em posição situada e pode ser afetado de modo distinto.",
+      "Público é o grupo mais numeroso, pois representa naturalmente os demais.",
+      "Público é somente quem já participa e demonstra interesse declarado."
+    ],
+    "answer_index": 1,
+    "explanation": "Essa formulação considera relação, posição e efeitos diferentes, permitindo investigar ausências. As outras reduzem público a demografia, quantidade ou participação prévia e podem apagar barreiras."
+  },
+  "references": [],
+  "course_id": "curso-02",
+  "course_title": "Escuta, Públicos e Necessidades Reais"
+}

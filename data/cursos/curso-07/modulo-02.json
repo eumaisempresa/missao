@@ -1,0 +1,22 @@
+{
+  "number": 2,
+  "title": "Convite e reciprocidade: aproximar sem capturar",
+  "outcome": "Convite de participação claro, voluntário e recíproco, com expectativas, contrapartidas, recusa e retorno de aprendizagem.",
+  "lesson": "Convidar alguém para uma missão é abrir uma possibilidade de relação, não anunciar uma obrigação invisível ou pedir disponibilidade ilimitada. Um convite responsável informa propósito, motivo do contato, pedido, tempo estimado, custos possíveis, o que pode ser oferecido e como dizer não. Reciprocidade não significa troca imediata ou simétrica em dinheiro. Pode ser acesso a informação, reconhecimento, aprendizagem, autoria compartilhada, apoio material, cuidado com o tempo ou devolução de resultados ao território.\n\nUm convite bom separa pedido de obrigação. “Estamos investigando como preservar memórias do bairro; gostaríamos de ouvir sua experiência por quarenta minutos. Compartilharemos a síntese antes de publicar e você pode recusar qualquer pergunta” é mais claro que “precisamos muito de você”. Confirme escopo, prazo, canal, remuneração ou ausência dela e quem decidirá sobre uso da contribuição. Não prometa influência que você não controla. Se o propósito mudar, volte a conversar antes de ampliar o uso do material.\n\nReciprocidade exige perceber custos invisíveis: deslocamento, horário, exposição pública, cuidado de dependentes e risco reputacional. Compare versões do mesmo convite para alguém próximo e para um grupo que não conhece você; o que precisa ser explicitado muda. Um “não” respeitado pode manter a relação e a missão. Se a participação for de pessoas afetadas diretamente, ofereça alternativas de canal e não transforme vulnerabilidade em conteúdo obrigatório. A decisão de participar precisa ser informada, voluntária e proporcional ao pedido.",
+  "activity": "Em 30 minutos, escreva convite de até 180 palavras com propósito, motivo, pedido, tempo, custos, reciprocidade, uso previsto, canal e recusa. Revise frases que pressionam ou prometem demais. Produto: convite revisado e checklist de clareza.",
+  "book_prompt": "No registro 2 do seu Book, arquive um convite real ou simulado, com contexto e destinatário. Demonstre que informa escopo, custos, reciprocidade, uso e recusa; decida se enviará ou adaptará e descreva próximo passo e como devolverá resposta respeitosa a qualquer retorno.",
+  "quiz": {
+    "question": "O que caracteriza reciprocidade responsável em um convite?",
+    "options": [
+      "Prometer uso público de toda contribuição para gerar visibilidade.",
+      "Pedir ajuda urgente e combinar os detalhes somente depois.",
+      "Oferecer recompensa idêntica sem considerar contextos diferentes.",
+      "Explicitar pedido, custos, reconhecimento, uso e liberdade real de recusar."
+    ],
+    "answer_index": 3,
+    "explanation": "Reciprocidade responsável torna claros pedido, custos, reconhecimento, uso e liberdade de recusa. As demais dependem de exposição, urgência ou padronização e podem esconder desigualdades e expectativas que deveriam ser conversadas."
+  },
+  "references": [],
+  "course_id": "curso-07",
+  "course_title": "Comunidade, Redes e Parcerias de Missão"
+}

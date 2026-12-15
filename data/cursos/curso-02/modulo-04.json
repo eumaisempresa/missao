@@ -1,0 +1,28 @@
+{
+  "number": 4,
+  "title": "Diversidade e acessibilidade",
+  "outcome": "Plano de participação acessível que reconhece barreiras físicas, digitais, sensoriais, linguísticas, econômicas e relacionais.",
+  "lesson": "Diversidade não é lista decorativa de identidades; reúne experiências e posições que podem alterar o significado de uma iniciativa. Acessibilidade não se resume a rampa ou fonte maior: envolve barreiras físicas, digitais, sensoriais, linguísticas, cognitivas, econômicas e relacionais. A Convenção da ONU trata pessoas com deficiência como sujeitos de direitos e destaca adaptações para participação efetiva. A pergunta prática é o que precisa mudar para compreender, escolher, responder e influenciar.\n\nPergunte preferências sem exigir diagnóstico. Ofereça texto e áudio, linguagem simples, contraste, legenda, intérprete ou comunicação alternativa conforme demanda. Escolha local acessível, horário compatível com transporte e cuidado, pausas e participação assíncrona. Não presuma que uma solução serve a todos; aceite que alguém não queira explicar. Grupos historicamente ignorados podem avaliar o risco antes de falar.\n\nAcessibilidade não autoriza falar pelo grupo nem garante representatividade estatística. Adaptação sem consulta pode constranger. Registre o possível, o impossível e o efeito percebido, sem transformar pessoa em prova de inclusão. Se houver apoio especializado, combine responsabilidades e não prometa recurso inexistente. Participação que exige esforço desproporcional de quem já enfrenta barreiras não é plenamente voluntária; por isso, revise desenho com as próprias pessoas.\n\nA inclusão precisa aparecer no orçamento e no calendário, não somente na intenção. Se uma adaptação não puder ser feita, comunique a limitação antes do encontro e ofereça alternativa realista. Depois, pergunte se o formato permitiu participação e trate a resposta como evidência para a próxima decisão, sem exigir gratidão ou exposição pessoal.",
+  "activity": "Em 35 minutos, audite convite e encontro quanto a local, horário, linguagem, tecnologia, comunicação, custo, privacidade e confiança. Proponha uma adaptação barata e uma que exige recurso. Produto: checklist priorizado, pergunta de preferência e revisão participativa.",
+  "book_prompt": "No registro 4, analise barreiras da escuta sem exigir diagnóstico ou falar por grupos. Registre duas adaptações, quem deve escolhê-las, decisão associada e incerteza; defina próximo passo, recurso e critério de participação efetiva.",
+  "quiz": {
+    "question": "Qual decisão aplica acessibilidade sem presumir solução única?",
+    "options": [
+      "Perguntar preferências, oferecer formatos e revisar barreiras com quem participará.",
+      "Solicitar diagnósticos detalhados antes de oferecer adaptação. mesmo quando a pessoa não quer expor sua condição.",
+      "Convidar somente pessoas familiarizadas com a tecnologia escolhida. para evitar adaptações em vez de revisar barreiras.",
+      "Usar o mesmo formato para todos mantém neutralidade. sem verificar barreiras específicas para cada participante."
+    ],
+    "answer_index": 0,
+    "explanation": "Perguntar preferências e revisar barreiras reconhece diversidade sem exigir exposição. As outras confundem igualdade com uniformidade, condicionam apoio a diagnóstico ou excluem pessoas."
+  },
+  "references": [
+    {
+      "label": "ONU — Convenção sobre os Direitos das Pessoas com Deficiência",
+      "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html",
+      "description": "Fonte oficial sobre direitos, participação, consentimento informado e adaptações para participação efetiva."
+    }
+  ],
+  "course_id": "curso-02",
+  "course_title": "Escuta, Públicos e Necessidades Reais"
+}

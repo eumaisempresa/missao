@@ -1,0 +1,22 @@
+{
+  "number": 6,
+  "title": "Medir resposta sem vaidade: aprender com sinais proporcionais",
+  "outcome": "Quadro de avaliação que combina evidência de compreensão, acesso, participação, qualidade da resposta e limites das métricas.",
+  "lesson": "Medir resposta editorial não é procurar o maior número; é investigar se o conteúdo cumpriu a contribuição que motivou sua produção. Alcance, visualizações e curtidas descrevem exposição ou interação dentro de um sistema, mas não provam compreensão, mudança de prática ou benefício. Uma peça pode ter pouca audiência e ser decisiva para um grupo específico; outra pode viralizar porque provoca confusão. Comece pelo objetivo do módulo 1 e formule uma pergunta de avaliação: quem encontrou a informação, conseguiu usá-la, encontrou barreira ou ofereceu correção?\n\nCombine sinais quantitativos e qualitativos. Registre visualizações ou downloads quando forem pertinentes, mas também procure conclusão de uma tarefa, perguntas recorrentes, pedidos de formato alternativo, correções, relatos voluntários e tempo de resposta. Defina previamente período, público observado e limitações. Não compare canais como se tivessem o mesmo algoritmo ou audiência. Não peça dados pessoais desnecessários para provar impacto. Uma pesquisa curta pode incluir opção de não responder e perguntas que não induzam elogio. Dados de comentários exigem moderação e cuidado com exposição.\n\nUma métrica útil conduz a uma decisão. Se muitas pessoas abandonam uma página antes da instrução principal, teste estrutura e clareza; se surgem pedidos de transcrição, priorize formato alternativo; se uma correção recorrente aparece, pause a distribuição e revise a fonte. Declare o que o dado não permite concluir. O objetivo é aprendizagem institucional, não ranking entre pessoas ou equipes. Use um ciclo curto: hipótese, sinal, interpretação cautelosa, ajuste e nova observação. Assim, a resposta do público vira parte do legado editorial sem transformar indivíduos em números nem incentivar manipulação de atenção.",
+  "activity": "Em 30 minutos, escolha um conteúdo publicado ou simulado. Escreva objetivo, três perguntas de avaliação, dois sinais quantitativos, três qualitativos, limitações, proteção de dados e decisão associada a cada resultado. Produto: quadro de avaliação de uma página, sem métrica de vaidade isolada.",
+  "book_prompt": "No registro 6 do seu Book, analise a resposta a um conteúdo a partir do objetivo editorial: registre contexto, sinais observados, evidências de acesso ou compreensão, relatos e limitações. Tome uma decisão de ajuste, indique o próximo passo e escreva qual resultado não pode ser concluído a partir dos dados disponíveis.",
+  "quiz": {
+    "question": "Qual uso de métrica apoia melhor aprendizagem editorial?",
+    "options": [
+      "Celebrar a peça com mais visualizações como a mais bem-sucedida.",
+      "Comparar curtidas entre canais para definir um ranking permanente.",
+      "Relacionar sinais ao objetivo, combinar dados e decidir um ajuste testável.",
+      "Coletar identificadores detalhados para provar que cada pessoa foi impactada."
+    ],
+    "answer_index": 2,
+    "explanation": "Relacionar sinais ao objetivo, combinar evidências e decidir um teste evita confundir exposição com benefício. Rankings, curtidas isoladas e identificadores excessivos podem distorcer a leitura e criar riscos sem provar compreensão."
+  },
+  "references": [],
+  "course_id": "curso-06",
+  "course_title": "Produção, Acessibilidade e Distribuição de Conteúdo"
+}

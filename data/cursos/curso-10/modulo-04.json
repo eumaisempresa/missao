@@ -1,0 +1,33 @@
+{
+  "number": 4,
+  "title": "Proteção de dados e direitos de memória",
+  "outcome": "Matriz de dados, finalidades, permissões, minimização, segurança e escolhas de acesso sem substituir orientação jurídica.",
+  "lesson": "Memória pode conter dados pessoais mesmo quando foi criada para fins afetivos, históricos ou educativos. Nome, voz, imagem, endereço, relatos de saúde, opiniões e identificadores aparecem em fotografias, cadernos, mensagens e entrevistas. Antes de compartilhar, pergunte qual é a finalidade, quem precisa acessar, quais dados são realmente necessários e que dano poderia ocorrer se o material circulasse fora do contexto. A Lei Geral de Proteção de Dados apresenta princípios como finalidade, adequação, necessidade, transparência e segurança; neste curso, eles funcionam como perguntas de prudência, não como conclusão jurídica sobre um caso.\n\nFaça uma matriz simples: item, pessoas identificáveis, finalidade pretendida, base de autorização ou outra hipótese a confirmar, acesso previsto, prazo de revisão e medida de proteção. Diferencie guardar para uso privado, compartilhar com um grupo restrito, publicar e destruir. Consentimento não deve ser presumido só porque alguém enviou uma mensagem ou participou de uma conversa; explique o uso de forma compreensível e permita recusa quando aplicável. Para registros antigos, anote a incerteza e evite ampliar o público até esclarecer. Se houver crianças, dados sensíveis, conflito, assimetria de poder ou possível dano, pare a publicação e busque orientação especializada.\n\nSegurança é camada prática: senhas únicas, autenticação disponível, cópias protegidas, atualização, controle de permissões e plano para revogar acessos. O guia da ANPD para pequenos agentes oferece checklist e medidas proporcionais, mas nenhuma lista elimina riscos. Não transforme proteção em segredo absoluto: acessibilidade também importa, e uma pessoa autorizada precisa conseguir encontrar a versão correta. Em caso de incidente, registre o que ocorreu, preserve evidências e procure os canais competentes; não faça diagnóstico jurídico no exercício. A decisão madura pode ser restringir, anonimizar, adiar ou apagar, e todas são formas legítimas de cuidar da memória.",
+  "activity": "Em 30 minutos, selecione cinco itens do seu mapa e monte uma matriz com identificabilidade, finalidade, público, permissão a confirmar, prazo e proteção. Para um item, desenhe três níveis de acesso e escolha o mínimo necessário. Produto: matriz datada, decisão de acesso por item e uma ação de segurança executável.",
+  "book_prompt": "No registro 4 do seu Book, avalie cinco itens quanto a pessoas identificáveis, finalidade, necessidade, público, autorização ou dúvida, prazo de revisão e proteção. Fundamente uma decisão de restringir, anonimizar, compartilhar ou apagar, registre a evidência e o próximo passo; indique o que faria você mudar a decisão e ressalve que o caso pode exigir orientação especializada.",
+  "quiz": {
+    "question": "Qual decisão aplica melhor minimização e cuidado com dados de memória?",
+    "options": [
+      "Compartilhar somente o necessário, com acesso delimitado e revisão de autorização.",
+      "Guardar cópias em vários serviços sem revisar permissões ou finalidade.",
+      "Publicar o arquivo completo porque a história pode interessar a qualquer pessoa.",
+      "Presumir que toda participação em uma entrevista autoriza usos futuros."
+    ],
+    "answer_index": 0,
+    "explanation": "A opção correta limita dados e público à finalidade, preserva revisão e não presume autorização ampla. As demais ampliam exposição, acumulam risco técnico ou tratam participação como permissão indefinida."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto legal sobre princípios, direitos dos titulares e segurança; referência educativa, não aconselhamento jurídico."
+    },
+    {
+      "label": "ANPD — Guia de segurança para agentes de pequeno porte",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Guia e checklist oficiais para medidas proporcionais de segurança da informação."
+    }
+  ],
+  "course_id": "curso-10",
+  "course_title": "Legado, Memória e Continuidade"
+}

@@ -1,0 +1,22 @@
+{
+  "number": 3,
+  "title": "Cadeia de transformação",
+  "outcome": "Cadeia causal provisória que liga condições, ações, entregas, resultados e efeitos, com dependências e limites de atribuição.",
+  "lesson": "A cadeia de transformação conecta o que uma missão faz às mudanças que espera favorecer, sem fingir que existe uma linha causal automática. Comece pelos insumos e condições disponíveis, passe pelas ações e entregas, depois descreva resultados próximos, mudanças de comportamento ou capacidade e efeitos mais amplos. Uma biblioteca comunitária pode mobilizar acervo e mediadores, oferecer encontros e orientação, ampliar o uso de informação por participantes e contribuir para decisões mais autônomas. A contribuição da biblioteca não é a mesma coisa que atribuir a ela todo resultado social.\n\nUse verbos observáveis e indique dependências. “Oferecer escuta” é uma atividade; “participantes identificam ao menos duas opções de apoio” é um resultado próximo; “aumenta a capacidade de escolher apoio adequado em situações futuras” é uma mudança mais distante. Para cada seta, escreva a condição que precisa ser verdadeira: confiança, acesso, continuidade, disponibilidade de serviço ou adesão voluntária. Se a condição falhar, a cadeia não deve culpar automaticamente o público; deve indicar que a hipótese de desenho precisa ser revista.\n\nA cadeia também revela onde medir e onde parar. Uma missão pode acompanhar a participação e a compreensão sem alegar que produziu uma mudança estrutural. Pode ainda usar estratégias diferentes para públicos diferentes, em vez de um caminho único. Evite o diagrama decorativo: uma boa cadeia permite perguntar qual elo tem evidência, qual é apenas suposição e qual efeito adverso pode surgir. Registre uma alternativa plausível para cada elo frágil e escolha um teste pequeno, reversível e ético. O valor do modelo está em orientar aprendizagem e decisão, não em prometer certeza.",
+  "activity": "Em 35 minutos, desenhe seis elos de uma missão real e anote uma condição necessária, uma evidência possível e uma alternativa para o elo mais frágil. Produto: diagrama comentado de uma página.",
+  "book_prompt": "No registro 3 do seu Book, conecte insumos, ações, entregas, resultados e efeitos, indicando evidência, dependências e o que não pode ser atribuído à missão. Feche com a decisão de testar o elo mais incerto e seu próximo passo reversível.",
+  "quiz": {
+    "question": "Por que uma cadeia de transformação deve explicitar condições e atribuição?",
+    "options": [
+      "Para mostrar hipóteses, dependências e limites entre contribuição e causalidade.",
+      "Para trocar resultados complexos por uma lista fixa de tarefas executadas.",
+      "Para dispensar escuta quando as entregas previstas forem realizadas.",
+      "Para garantir que toda mudança social possa ser creditada à iniciativa."
+    ],
+    "answer_index": 0,
+    "explanation": "A cadeia é uma hipótese de contribuição: explicitar dependências ajuda a testar elos e evita atribuir à missão mudanças produzidas por muitos fatores. As demais prometem crédito total, reduzem mudança a tarefa ou eliminam aprendizagem."
+  },
+  "references": [],
+  "course_id": "curso-03",
+  "course_title": "Transformação e Impacto da Missão"
+}

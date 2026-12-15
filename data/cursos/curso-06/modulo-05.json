@@ -1,0 +1,33 @@
+{
+  "number": 5,
+  "title": "Canais e distribuição responsável: chegar sem invadir",
+  "outcome": "Plano de distribuição por público e canal, com consentimento, proteção de dados, acessibilidade, moderação e contingência.",
+  "lesson": "Distribuir conteúdo é escolher onde, quando e sob quais condições ele pode ser encontrado e usado. O canal não é neutro: cada plataforma define formatos, notificações, mecanismos de busca, moderação, métricas e formas de coleta de dados. Comece pela necessidade do público, não pelo canal mais popular. Uma informação urgente pode exigir página estável, texto simples e alternativa offline; uma memória institucional pode precisar de arquivo com contexto, data, autoria e permissão de reutilização. Reaproveitar uma peça exige revisão de linguagem, proporção, legendas e chamada à ação.\n\nResponsabilidade inclui tratar dados pessoais com finalidade, necessidade, transparência, segurança e prevenção. A LGPD apresenta esses princípios e não deve ser resumida a “pedir consentimento para tudo”; a base e o tratamento dependem do caso concreto. Em conteúdo participativo, explique por que um dado é solicitado, quem poderá vê-lo, por quanto tempo e como a pessoa pode escolher não fornecer. Colete o mínimo. Não publique rosto, nome, voz ou localização apenas porque apareceram em uma atividade. Para dúvidas jurídicas, encaminhe à pessoa ou área competente; este curso não presta assessoria jurídica.\n\nMonte uma matriz canal–público–finalidade–risco–adaptação–moderação. Inclua o que acontece com comentários abusivos, correções, denúncias e indisponibilidade da plataforma. Distribuição responsável não significa falar baixo; significa tornar a circulação previsível, proporcional e reversível quando possível. Um plano bom aceita que certos canais não são adequados, que uma audiência não autorizada pode surgir e que retirar uma publicação não apaga cópias. Por isso, decisão de publicação deve considerar durabilidade, contexto e capacidade real de acompanhar respostas.",
+  "activity": "Em 35 minutos, escolha um conteúdo e compare três canais. Para cada um, registre público, finalidade, acessibilidade, dados envolvidos, risco, moderação, alternativa e contingência. Escreva uma mensagem de transparência de até 600 caracteres. Produto: matriz de distribuição e plano de resposta inicial.",
+  "book_prompt": "No registro 5 do seu Book, registre a decisão de distribuição de um conteúdo: contexto, público, finalidade de cada canal, dados mínimos, consentimentos ou outra base a confirmar, adaptação acessível, risco e moderação. Defina o próximo passo, uma alternativa de canal e a evidência que faria você suspender ou redirecionar a publicação.",
+  "quiz": {
+    "question": "Qual decisão demonstra distribuição responsável?",
+    "options": [
+      "Escolher o canal mais popular sem avaliar adequação, acessibilidade ou público.",
+      "Relacionar canal à finalidade, minimizar dados e prever acessibilidade e moderação.",
+      "Coletar todos os dados possíveis para personalizar mensagens futuras.",
+      "Publicar rostos e nomes porque a atividade ocorreu em espaço público."
+    ],
+    "answer_index": 1,
+    "explanation": "Distribuição responsável relaciona canal e finalidade, limita dados e prevê acesso, moderação e contingência. Popularidade não resolve adequação; espaço público não elimina proteção; coleta ampla contraria minimização e previsibilidade."
+  },
+  "references": [
+    {
+      "label": "Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Guia público da ANPD com orientações e materiais de apoio sobre segurança da informação para agentes de pequeno porte."
+    },
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto oficial da LGPD sobre princípios e medidas de proteção de dados pessoais."
+    }
+  ],
+  "course_id": "curso-06",
+  "course_title": "Produção, Acessibilidade e Distribuição de Conteúdo"
+}

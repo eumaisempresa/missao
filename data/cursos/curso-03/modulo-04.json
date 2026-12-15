@@ -1,0 +1,28 @@
+{
+  "number": 4,
+  "title": "Premissas e escolhas responsáveis",
+  "outcome": "Registro de premissas contextuais, comportamentais e institucionais, com evidências, incertezas e testes prudentes.",
+  "lesson": "Premissas são condições que tratamos como suficientemente prováveis para agir, embora ainda não estejam demonstradas. Uma cadeia de transformação pode parecer sólida e depender de várias premissas frágeis: que as pessoas confiem no convite, que a linguagem seja compreensível, que um serviço parceiro tenha capacidade, que a participação não produza exposição ou que o benefício não dependa de uma única pessoa. Tornar essas premissas explícitas evita que o fracasso seja atribuído ao público quando o desenho ignorou uma condição essencial.\n\nListe premissas em três grupos: sobre o contexto, sobre a resposta das pessoas e sobre a capacidade institucional. Para cada uma, escreva o que sustenta a crença, o que a contradiz e qual teste prudente pode produzir aprendizagem. “Participantes usarão a informação” é ampla demais; “em duas semanas, parte dos participantes conseguirá localizar um serviço e explicar por que o escolheu” é mais delimitada. O teste não deve exigir que alguém revele dados sensíveis nem criar uma barreira para quem não consegue responder.\n\nA missão precisa também declarar valores que orientam escolhas. Uma decisão pode aumentar alcance e reduzir profundidade; outra pode proteger privacidade e exigir mais tempo. Não há fórmula neutra que resolva todos os conflitos. Use uma matriz simples de importância, incerteza e reversibilidade: premissas importantes e incertas merecem atenção antes de escalar; decisões reversíveis podem ser testadas; decisões difíceis de desfazer pedem participação e cautela. Na análise de dados pessoais, finalidade, necessidade, transparência, segurança e prevenção são princípios relevantes da LGPD; este curso não presta assessoria jurídica. O produto do módulo é um registro honesto do que ainda precisa ser aprendido.",
+  "activity": "Em 30 minutos, liste oito premissas da cadeia, classifique importância e incerteza, e escolha duas para teste de baixo risco. Produto: matriz com sustentação, contradição, teste e condição de pausa.",
+  "book_prompt": "No registro 4 do seu Book, explicite pelo menos seis premissas da cadeia e, para cada uma, contexto, evidência, decisão e incerteza. Escolha um teste prudente, descreva o próximo passo, a condição de pausa e como finalidade, necessidade e proteção de dados serão consideradas.",
+  "quiz": {
+    "question": "Qual é uma boa maneira de lidar com uma premissa importante e incerta?",
+    "options": [
+      "Tratá-la como fato para evitar atrasos na execução da missão.",
+      "Formulá-la explicitamente e testá-la com evidência proporcional e baixo risco.",
+      "Substituí-la por uma meta numérica que pareça objetiva e definitiva.",
+      "Ignorá-la até que um efeito negativo torne a revisão inevitável."
+    ],
+    "answer_index": 1,
+    "explanation": "Formular e testar a premissa torna a incerteza visível e permite aprender sem escalar exposição ou dano. As demais escondem a dúvida, adiam responsabilidade ou confundem uma meta com evidência da condição necessária."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto oficial da Lei nº 13.709/2018 sobre finalidade, necessidade, transparência, segurança, prevenção e responsabilização."
+    }
+  ],
+  "course_id": "curso-03",
+  "course_title": "Transformação e Impacto da Missão"
+}

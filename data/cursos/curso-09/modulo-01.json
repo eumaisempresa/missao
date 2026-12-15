@@ -1,0 +1,22 @@
+{
+  "number": 1,
+  "title": "O custo real de cumprir a missão",
+  "outcome": "Mapa de uma entrega institucional com recursos visíveis, custos ocultos, dependências e limites de escopo.",
+  "lesson": "Sustentar uma missão começa por tornar visível o que custa cumpri-la. Custo, aqui, não significa apenas dinheiro: inclui horas de pessoas, atenção, deslocamentos, manutenção de ferramentas, acesso a informação, exigências de acessibilidade e o tempo necessário para prestar contas. Uma iniciativa pode parecer barata porque parte do trabalho é voluntário ou invisível, mas isso não significa que seja gratuita. O primeiro mapa pergunta qual entrega ou efeito a instituição promete, quais atividades o tornam possível e quais recursos cada atividade consome. A resposta deve separar recurso utilizado de valor produzido, sem presumir que tudo possa ser convertido em preço.\n\nUma forma prática é montar uma cadeia missão–entrega–atividade–recurso. Imagine um coletivo que oferece orientação cultural mensal. A entrega é a orientação; as atividades incluem preparação, acolhimento, comunicação, registro e avaliação; os recursos incluem horas de facilitação, espaço, internet, tradução e cuidado com informações dos participantes. Registre também coordenação e recuperação, como reuniões, pausas e correções. Depois, diferencie custos recorrentes, ocasionais e condicionais. Um evento extraordinário pode exigir mais espaço, enquanto uma obrigação de privacidade pode existir em toda edição. Essa distinção evita decisões baseadas em uma média enganosa.\n\nO mapa não é um orçamento financeiro nem uma autorização para cortar tudo que não aparece na entrega final. Há recursos relacionais, culturais e de cuidado cuja remoção pode reduzir segurança ou qualidade. Use o inventário para perguntar o que é indispensável, o que pode ser compartilhado, o que depende de uma pessoa só e qual custo foi empurrado para o futuro. Valide o mapa com quem executa e com quem recebe a missão, registrando incertezas. O resultado útil é um retrato revisável que permite comparar escopo, capacidade e compromisso sem prometer eficiência total ou transformar pessoas em unidades descartáveis.",
+  "activity": "Em 30 minutos, escolha uma entrega real da instituição e desenhe a cadeia missão–entrega–atividade–recurso. Liste ao menos oito recursos, classifique cada custo como recorrente, ocasional ou condicional e marque dois custos invisíveis ou transferidos para alguém. Produto claro: uma matriz de uma página e uma pergunta de escopo a ser discutida.",
+  "book_prompt": "No registro 1 do seu Book, documente uma entrega institucional concreta, sua cadeia de atividades e pelo menos oito recursos consumidos, incluindo horas, cuidado, acessibilidade e prestação de contas. Registre evidências, incertezas, custos invisíveis e dependências; então tome uma decisão de escopo proporcional ao mapa e indique o próximo passo com responsável e data de revisão.",
+  "quiz": {
+    "question": "Qual prática representa melhor um mapa institucional de custos da missão?",
+    "options": [
+      "Relacionar entrega, atividades, horas, apoios, cuidados e custos recorrentes ou condicionais.",
+      "Registrar somente despesas pagas, pois tempo voluntário não constitui recurso institucional.",
+      "Escolher o menor custo possível e reduzir qualquer atividade que não apareça na entrega.",
+      "Converter toda contribuição humana em preço para comparar pessoas e decidir cortes rápidos."
+    ],
+    "answer_index": 0,
+    "explanation": "A alternativa correta relaciona a entrega aos recursos que a tornam possível, incluindo trabalho, cuidado e dependências que não aparecem como pagamento. As outras estreitam custo a desembolso, tratam redução como objetivo automático ou transformam pessoas em unidades comparáveis sem contexto."
+  },
+  "references": [],
+  "course_id": "curso-09",
+  "course_title": "Sustentabilidade Institucional e Recursos"
+}

@@ -1,0 +1,33 @@
+{
+  "number": 6,
+  "title": "Cenários de interrupção",
+  "outcome": "Plano proporcional para perda de acesso, ausência, dano, conflito, mudança de plataforma ou impossibilidade de continuidade, com prioridades e testes.",
+  "lesson": "Interrupção é qualquer mudança que impeça o cuidado habitual: uma senha perdida, uma nuvem encerrada, uma enchente, um afastamento, uma doença, um conflito entre guardiões ou simplesmente a falta de tempo. Planejar não significa imaginar catástrofes com precisão; significa escolher o que merece proteção primeiro e qual ação é possível quando a informação é incompleta. Um cenário útil descreve evento, efeito, itens afetados, primeira resposta, pessoa convocada e critério para escalar.\n\nPriorize por valor de reconstrução, vulnerabilidade e impacto humano, não apenas por tamanho de arquivo. Uma fotografia duplicada pode ter menos urgência que a única legenda que explica quem aparece nela. Para cada prioridade, defina uma alternativa: cópia em outro suporte, instrução impressa, contato de um guardião, formato aberto ou janela de consulta. Cópias não são automaticamente independentes se usam a mesma senha, aparelho, sala ou provedor. Teste restauração com pequena amostra e registre o resultado; um backup que nunca foi aberto é uma hipótese, não garantia.\n\nInclua cenários sociais: o que fazer se uma pessoa pedir remoção, se dois participantes discordarem, se uma plataforma mudar seus termos ou se uma gravação tiver sido compartilhada além do combinado? A resposta pode ser pausar, restringir, preservar a versão original, consultar envolvidos ou destruir uma cópia. Evite heroísmo e improviso sob pressão. O plano precisa dizer quando não agir sozinho e quais dados não devem circular durante a resposta. Ele também deve ter data de revisão, porque pessoas, ferramentas e riscos mudam. Continuidade responsável aceita interrupções e define como aprender com elas, em vez de prometer invulnerabilidade.",
+  "activity": "Em 35 minutos, escolha dois cenários de interrupção: um técnico e um humano. Para cada um, registre evento, impacto, itens prioritários, primeira resposta, pessoa convocada, alternativa e condição de escalonamento. Faça um teste pequeno de restauração ou leitura. Produto: duas fichas e registro do que o teste revelou.",
+  "book_prompt": "No registro 6 do seu Book, descreva um cenário técnico e um humano de interrupção, com evento, impacto, itens prioritários, primeira resposta, responsável, alternativa, limite e condição de escalonamento. Registre evidência de um teste pequeno ou simulação, decida uma correção e indique o próximo passo e a data de revisão do plano.",
+  "quiz": {
+    "question": "Qual prática torna um plano de interrupção mais confiável?",
+    "options": [
+      "Declarar que todos os arquivos serão recuperados sem testar cópias.",
+      "Focar apenas no maior volume de dados e ignorar contexto humano.",
+      "Definir prioridades, alternativas, responsáveis e testar uma restauração pequena.",
+      "Esperar o incidente acontecer para escolher pessoas e procedimentos."
+    ],
+    "answer_index": 2,
+    "explanation": "Prioridades contextualizadas, alternativas, papéis e teste pequeno transformam uma promessa em evidência revisável. As demais superestimam cópias, ignoram impactos humanos ou adiam decisões até o momento de maior pressão."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto legal sobre princípios, direitos dos titulares e segurança; referência educativa, não aconselhamento jurídico."
+    },
+    {
+      "label": "ANPD — Guia de segurança para agentes de pequeno porte",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Guia e checklist oficiais para medidas proporcionais de segurança da informação."
+    }
+  ],
+  "course_id": "curso-10",
+  "course_title": "Legado, Memória e Continuidade"
+}

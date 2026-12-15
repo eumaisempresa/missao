@@ -1,0 +1,22 @@
+{
+  "number": 2,
+  "title": "Valores em ação: princípios que orientam escolhas",
+  "outcome": "Matriz de valores observáveis, conflitos e critérios de decisão que traduz princípios em comportamentos verificáveis.",
+  "lesson": "Valor não é apenas uma palavra admirável escrita numa lista. É um princípio que ganha significado quando orienta uma escolha com custo, tensão ou renúncia. Justiça, cuidado, autonomia, honestidade, beleza, aprendizagem e responsabilidade podem conviver, mas não garantem respostas idênticas em todos os contextos. Para estudar valores, comece por situações em que você precisou escolher entre duas coisas boas ou entre uma conveniência e um compromisso. A pergunta não é qual valor soa mais bonito, mas qual critério foi usado, por quem e com que efeito.\n\nTraduza cada valor em sinais de ação. Se você escolhe transparência, talvez informe limites antes de aceitar uma tarefa; se escolhe cuidado, talvez considere a vulnerabilidade de quem receberá uma decisão; se escolhe autonomia, talvez ofereça informação sem decidir pelo outro. Esses sinais não são regras universais. Eles ajudam a testar coerência e revelam conflitos: transparência pode colidir com confidencialidade; rapidez pode colidir com consulta; lealdade pode colidir com justiça. Em vez de esconder o conflito, nomeie-o e explicite qual critério pesou.\n\nValores também têm fronteiras. Uma pessoa pode valorizar contribuição e ainda recusar uma demanda que produziria exaustão, dependência ou dano. Pode defender sustentabilidade e aceitar uma solução provisória quando recursos são escassos, desde que reconheça a transição e revise seus efeitos. Evite usar valores para julgar pessoas inteiras ou para ganhar uma discussão. Um princípio é útil quando melhora uma decisão concreta, torna uma expectativa comunicável e permite avaliar consequências. Nesta sessão, a matriz servirá como ponte entre a história registrada e um propósito que não seja apenas desejo abstrato.",
+  "activity": "Em 30 minutos, escolha quatro valores e descreva, para cada um, dois comportamentos observáveis, uma situação em que ele entrou em conflito com outro valor e um critério de desempate. Produto observável: uma matriz de quatro linhas, seguida de uma escolha real recente reanalisada com os critérios, incluindo uma consequência positiva e uma consequência indesejada.",
+  "book_prompt": "No registro 2 do seu Book, transforme quatro valores em sinais de ação, registre um conflito real entre eles, explique o critério usado e reconheça uma consequência indesejada. Decida qual princípio deve orientar uma escolha futura, descreva a evidência que mostrará coerência e indique o próximo passo e a data de revisão dessa decisão.",
+  "quiz": {
+    "question": "O que torna um valor utilizável como princípio de contribuição?",
+    "options": [
+      "Uma palavra positiva escolhida por parecer admirável e universalmente aceita.",
+      "Um comportamento observável, um conflito reconhecido e um critério para escolher.",
+      "Uma regra fixa que elimina a necessidade de considerar contexto ou consequências.",
+      "Uma convicção pessoal usada para provar que outras prioridades são inferiores."
+    ],
+    "answer_index": 1,
+    "explanation": "Um valor se torna critério quando pode ser traduzido em ação, comparado a outros valores e aplicado considerando contexto e efeitos. As demais alternativas confundem valor com slogan, regra cega ou instrumento de superioridade moral."
+  },
+  "references": [],
+  "course_id": "curso-01",
+  "course_title": "Propósito e Princípios de Contribuição"
+}

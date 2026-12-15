@@ -1,0 +1,28 @@
+{
+  "number": 4,
+  "title": "Revisão factual e inclusiva: confiança sem apagar incertezas",
+  "outcome": "Registro de revisão com alegações, fontes, status, linguagem inclusiva, consentimentos e correções previstas.",
+  "lesson": "Revisar conteúdo é testar se cada afirmação importante está apoiada, delimitada e apresentada de modo que o público possa avaliar sua relevância. Faça um inventário de alegações: nomes, cargos, datas, números, relações de causa, citações, imagens e generalizações. Para cada item, registre a fonte primária disponível, a data de acesso, o que a fonte realmente sustenta e o grau de incerteza. Uma fonte oficial pode confirmar um dado administrativo, mas não necessariamente explicar experiência vivida ou provar causalidade. A revisão não deve inventar precisão onde há estimativa.\n\nA revisão inclusiva olha para quem aparece, quem é descrito, quem fala e quem fica responsável pelo problema. Procure sujeito oculto, linguagem que atribui culpa a grupos, metáforas capacitistas, estereótipos raciais, apagamento de gênero e exemplos que tratam uma experiência como universal. Substitua generalizações por escopo: “nos relatos coletados neste período” é diferente de “a comunidade pensa”. Se usar testemunho, confirme contexto, pronúncia, cargo, autorização e a possibilidade de retirar informação identificável. Consentimento não é licença para explorar vulnerabilidade nem elimina dever de proteger.\n\nEstabeleça um protocolo simples: autor marca dúvidas; revisor verifica; pessoa responsável decide manter, qualificar, corrigir ou retirar; versão publicada registra a correção quando necessário. Não terceirize toda revisão para uma ferramenta automática: sistemas podem reproduzir vieses, perder ironia e sugerir segurança indevida. Em caso de dano potencial, interrompa a publicação e escale para a instância adequada da instituição. O resultado não é um texto sem risco, e sim um conteúdo mais honesto sobre evidência, voz, limites e caminho de correção.",
+  "activity": "Em 30 minutos, revise um rascunho de 400 a 600 palavras. Monte uma tabela com ao menos oito alegações, fonte, suporte real, dúvida e decisão. Faça uma segunda leitura procurando apagamentos, estereótipos e dados identificáveis. Produto: registro de revisão e rascunho com alterações justificadas.",
+  "book_prompt": "No registro 4 do seu Book, documente a revisão factual e inclusiva de um rascunho: contexto, alegações verificadas, fontes, incertezas, escolhas de linguagem, consentimentos e decisão de manter, qualificar, corrigir ou retirar. Indique a evidência que sustenta a decisão e o próximo passo caso surja contestação ou nova informação.",
+  "quiz": {
+    "question": "Como revisar uma afirmação factual de maneira responsável?",
+    "options": [
+      "Registrar a alegação, verificar a fonte, delimitar o alcance e declarar incerteza.",
+      "Preferir a fonte mais recente, mesmo quando ela não sustenta a relação causal.",
+      "Confirmar se a frase combina com a intenção e publicar sem fonte aparente.",
+      "Substituir todos os dados por relatos pessoais para evitar linguagem técnica."
+    ],
+    "answer_index": 0,
+    "explanation": "A revisão responsável conecta alegação e fonte, testa o suporte real, delimita alcance e torna incertezas visíveis. Intenção, atualidade isolada ou relatos pessoais não garantem comprovação nem eliminam a necessidade de contexto."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Lei oficial que estabelece princípios como finalidade, necessidade, transparência, segurança, prevenção e não discriminação para dados pessoais."
+    }
+  ],
+  "course_id": "curso-06",
+  "course_title": "Produção, Acessibilidade e Distribuição de Conteúdo"
+}

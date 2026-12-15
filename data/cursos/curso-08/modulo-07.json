@@ -1,0 +1,38 @@
+{
+  "number": 7,
+  "title": "Protocolo de governança proporcional",
+  "outcome": "Protocolo institucional enxuto que integra papéis, princípios, transparência, conflitos, dados, registros, revisão e resposta a riscos.",
+  "lesson": "Um protocolo de governança proporcional é um conjunto pequeno de regras e práticas que torna o propósito institucional praticável sem copiar estruturas de organizações maiores. Proporcional não significa informal ou menos responsável. Significa ajustar controles ao risco, ao impacto da decisão, ao volume de recursos, à vulnerabilidade das pessoas afetadas e à capacidade real de execução. Um coletivo de cinco pessoas não precisa de vinte comitês, mas precisa saber quem decide, como conflitos são tratados, que dados podem circular, o que será registrado e quando alguém poderá questionar.\n\nIntegre os seis registros anteriores em um ciclo. Primeiro, descreva propósito, papéis e mandato. Depois, aplique princípios éticos e mapeie impactos. Em seguida, comunique critérios e limites de transparência. Antes de decidir, declare conflitos de interesse. Se houver dados pessoais, aplique finalidade, necessidade, segurança e acesso controlado. Registre decisão, recursos, evidências, resultado e correção. Por fim, marque uma revisão proporcional: uma decisão de baixo risco pode ser revisada em uma reunião; uma concessão relevante ou tratamento sensível pode exigir consulta, documentação e revisão independente.\n\nUm protocolo também precisa funcionar quando algo dá errado. Defina sinais de alerta, pessoa ou órgão a notificar, preservação de evidências, comunicação às pessoas afetadas e autoridade para pausar a decisão. Não crie um canal de denúncia que ninguém consegue proteger. Não prometa anonimato absoluto se a infraestrutura não o sustenta. Para sistemas automatizados ou de inteligência artificial, acrescente supervisão humana, explicação adequada, teste de vieses, possibilidade de contestação e avaliação de impacto; recomendações internacionais, como a da UNESCO, podem servir de referência, mas não substituem normas locais ou análise do caso.\n\nTeste o protocolo com um cenário adverso: parceiro pressionando por favorecimento, planilha enviada por engano, denúncia sem prova ou atraso em recurso. Se a regra não indicar responsável, prazo, informação mínima e possibilidade de revisão, ela é apenas intenção. Mantenha um documento vivo, com versão, data e responsável por revisar. Governança não é promessa de risco zero; é capacidade institucional de perceber, justificar, reparar e aprender. Este curso não certifica conformidade jurídica, financeira ou de segurança, e situações de alto risco devem ser encaminhadas a profissionais e autoridades competentes.",
+  "activity": "Em 35 minutos, monte um protocolo de uma a duas páginas para uma instituição escolhida. Inclua propósito, papéis, princípios, transparência, declaração de conflitos, proteção de dados, registro, canal de questionamento, alerta, resposta e revisão. Teste-o em um cenário adverso e marque o que falhou. Produto claro: protocolo versionado com uma correção incorporada.",
+  "book_prompt": "No registro 7 do seu Book, integre os seis registros em um protocolo versionado: propósito, papéis, princípios, transparência, conflitos, dados, prestação de contas, canal de questionamento, resposta a incidentes e revisão. Mostre evidências e lacunas, escolha uma decisão de adoção, descreva o próximo passo com responsável e data e defina o cenário que fará você revisar o protocolo.",
+  "quiz": {
+    "question": "O que torna um protocolo de governança proporcional realmente aplicável?",
+    "options": [
+      "Reunir muitas regras padronizadas, mesmo que ninguém consiga executá-las.",
+      "Definir controles, responsáveis, registros, salvaguardas e revisão ajustados ao risco e à capacidade.",
+      "Concentrar todas as decisões em uma pessoa para acelerar respostas e evitar divergência.",
+      "Substituir consultas e evidências por uma declaração geral de que a instituição age com ética."
+    ],
+    "answer_index": 1,
+    "explanation": "Um protocolo aplicável ajusta controles ao risco e à capacidade, mas mantém responsáveis, salvaguardas, registros, contestação e revisão. As demais criam excesso impraticável, concentração de poder ou intenção sem mecanismo verificável."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto oficial da Lei nº 13.709/2018, com princípios de finalidade, necessidade, transparência, segurança, prevenção, responsabilização e prestação de contas."
+    },
+    {
+      "label": "ANPD — Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Guia oficial com medidas proporcionais de segurança, checklist e modelos para pequenos agentes de tratamento."
+    },
+    {
+      "label": "UNESCO — Recommendation on the Ethics of Artificial Intelligence",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "description": "Recomendação internacional sobre direitos humanos, transparência, responsabilidade, supervisão humana e avaliação de impactos em sistemas de IA."
+    }
+  ],
+  "course_id": "curso-08",
+  "course_title": "Governança, Ética e Responsabilidade Institucional"
+}

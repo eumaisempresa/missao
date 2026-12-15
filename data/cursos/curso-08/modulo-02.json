@@ -1,0 +1,22 @@
+{
+  "number": 2,
+  "title": "Princípios éticos em situações de tensão",
+  "outcome": "Análise de dilemas éticos com princípios explícitos, impactos diferenciados, limites de justificativa e decisão proporcional.",
+  "lesson": "Ética institucional não é apenas ter boas intenções; é decidir de maneira coerente com princípios quando interesses, informações e consequências entram em tensão. Um princípio funciona como orientação que pode ser aplicada a casos diferentes: respeito à dignidade, imparcialidade, cuidado, não discriminação, honestidade, autonomia e responsabilidade pelo impacto. Valores podem entrar em conflito. Preservar a privacidade de uma pessoa pode reduzir a transparência imediata; proteger um patrimônio pode limitar acesso; cumprir uma regra pode exigir uma exceção documentada quando o caso concreto revela risco injusto. O trabalho ético é tornar o conflito visível, não fingir que existe uma resposta sem custo.\n\nUma análise útil começa separando fatos confirmados, suposições e perguntas. Depois, identifique quem pode ganhar, perder, ser exposto ou ficar sem voz. Nomeie pelo menos dois princípios relevantes e descreva como cada alternativa os atende ou viola. Pergunte se há uma opção intermediária, uma salvaguarda ou uma forma de reduzir dano. Também examine o poder: uma mesma decisão pode afetar de forma muito diferente uma pessoa beneficiária, uma pessoa voluntária, um financiador e uma instituição. Igualdade de procedimento não garante justiça de resultado quando os pontos de partida são desiguais.\n\nImagine um arquivo comunitário que recebe um depoimento valioso, mas a pessoa pede que seu nome não seja divulgado. Publicar tudo pode aumentar o alcance do acervo; respeitar a restrição protege autonomia e segurança. Uma resposta responsável pode usar descrição anonimizada, confirmar o escopo do consentimento, limitar acesso e combinar revisão posterior. Isso não transforma anonimização em solução universal: o contexto pode permitir reidentificação. Tampouco basta dizer “a maioria prefere”; a maioria não autoriza sacrificar direitos básicos de uma minoria.\n\nAo decidir, registre o princípio priorizado, a razão, a medida de mitigação, quem foi consultado e o que faria a decisão mudar. Evite usar ética como arma para desqualificar discordantes. Se houver suspeita de crime, risco físico, discriminação ou obrigação legal específica, interrompa a improvisação e busque o canal competente. O curso desenvolve raciocínio e documentação, não oferece parecer jurídico nem garante que uma escolha será moralmente perfeita.",
+  "activity": "Em 30 minutos, analise um dilema de uma instituição cultural, comunitária ou educacional. Separe fatos, suposições e perguntas; identifique ao menos dois princípios em tensão; compare duas opções, impactos sobre grupos diferentes e uma salvaguarda. Produto claro: quadro decisório de uma página com decisão provisória e condição de revisão.",
+  "book_prompt": "No registro 2 do seu Book, descreva um dilema real ou plausível com fatos confirmados, suposições e lacunas. Registre quem é afetado de forma desigual, quais princípios entram em tensão, quais alternativas foram consideradas e qual decisão proporcional você recomenda. Anote a evidência que sustenta a escolha, o próximo passo de consulta e o sinal que exigirá revisão.",
+  "quiz": {
+    "question": "O que caracteriza uma análise ética institucional responsável diante de um dilema?",
+    "options": [
+      "Listar fatos, princípios em tensão, impactos, salvaguardas e condição de revisão.",
+      "Escolher a intenção mais bem-vista e dispensar o exame de consequências.",
+      "Aplicar a preferência da maioria sem registrar impactos sobre grupos menores.",
+      "Evitar decidir até que todas as pessoas concordem com uma única interpretação."
+    ],
+    "answer_index": 0,
+    "explanation": "A análise responsável explicita evidências, princípios conflitantes, impactos diferenciados, mitigação e revisão, sem prometer certeza absoluta. As demais reduzem ética a intenção, maioria ou unanimidade, deixando invisíveis danos, poder e incerteza."
+  },
+  "references": [],
+  "course_id": "curso-08",
+  "course_title": "Governança, Ética e Responsabilidade Institucional"
+}

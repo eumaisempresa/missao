@@ -1,0 +1,22 @@
+{
+  "number": 7,
+  "title": "Política de curadoria: memória, coerência e sustentabilidade institucional",
+  "outcome": "Consolidar critérios de curadoria em uma política curta, aplicável e revisável, com papéis editoriais, trilha de decisões e resposta a correções.",
+  "lesson": "Uma política de curadoria transforma boas intenções em memória institucional. Ela não precisa ser um documento burocrático extenso; precisa tornar decisões repetíveis, explicáveis e revisáveis. Comece pelo propósito: que tipo de conteúdo a instituição preserva, para quem e com quais compromissos? Em seguida, defina critérios de inclusão, exclusão, atualização, atribuição, acessibilidade, privacidade, uso de IA e tratamento de correções. Diferencie conteúdo informativo, testemunho, opinião, material histórico e comunicação de decisão. Cada categoria pode exigir revisão e linguagem diferentes.\n\n\n\nUma política útil atribui responsabilidades sem virar manual de gestão operacional. Indique quem propõe, quem verifica, quem autoriza publicação sensível e quem recebe pedidos de correção ou retirada. Crie uma ficha mínima: pergunta, fontes, data de checagem, direitos, dados pessoais, uso de IA, revisão humana, versão e decisão. A trilha não serve para punir pessoas; serve para que a instituição consiga reconstruir por que publicou algo e corrigir sem apagar a história do processo. Inclua exceções e um canal de escalonamento para riscos, sem prometer resposta universal.\n\n\n\nSustentabilidade institucional aqui significa continuidade de critérios, preservação de contexto e capacidade de aprender, não crescimento de audiência ou eficiência de equipe. Revise a política em período definido e quando houver mudança legal, tecnológica ou de finalidade. Meça qualidade por sinais coerentes com o propósito: correções registradas, fontes recuperáveis, créditos preservados, pedidos tratados e lacunas assumidas. Não use métricas de alcance para substituir responsabilidade. Uma política madura permite recusar conteúdo sensacionalista, proteger pessoas e reconhecer incerteza mesmo quando isso reduz impacto imediato. Na atividade, transforme os seis registros anteriores em uma página de princípios e um fluxo de decisão que outra pessoa consiga aplicar e contestar com argumentos.",
+  "activity": "Em 35 minutos, redija uma política de curadoria de uma página com propósito, escopo, seis critérios, ficha mínima de registro, papéis de revisão, procedimento de correção, regra para dados pessoais, regra para direitos autorais, regra para IA e data de revisão. Produto observável: política versionada com dois exemplos de aplicação e uma exceção explícita.",
+  "book_prompt": "No registro 7 do seu Book, sintetize os seis registros anteriores em uma política de curadoria: declare propósito, público, critérios, evidências exigidas, direitos, privacidade, uso de IA, revisão humana, correções e revisão periódica. Explique a decisão de cada regra, indique lacunas e riscos, e defina o próximo passo para testar a política em um conteúdo real.",
+  "quiz": {
+    "question": "O que torna uma política de curadoria institucional realmente aplicável?",
+    "options": [
+      "Uma lista de valores inspiradores sem responsáveis, registros ou procedimento de revisão.",
+      "Uma regra de publicar tudo que gerar interesse para preservar liberdade editorial.",
+      "Critérios explícitos, trilha de decisão, proteção, revisão humana e resposta a correções.",
+      "Um documento fixo que dispensa análise de contexto quando a fonte é conhecida."
+    ],
+    "answer_index": 2,
+    "explanation": "Critérios, registros, revisão e correção tornam a política praticável e auditável sem eliminar análise contextual. As demais são vagas, priorizam interesse sobre responsabilidade ou tratam uma política como regra imutável e suficiente por si só."
+  },
+  "references": [],
+  "course_id": "curso-05",
+  "course_title": "Repertório, Curadoria e Ética do Conteúdo"
+}

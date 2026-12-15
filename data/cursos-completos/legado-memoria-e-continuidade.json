@@ -1,0 +1,219 @@
+{
+  "course_id": "curso-10",
+  "slug": "legado-memoria-e-continuidade",
+  "title": "Legado, Memória e Continuidade",
+  "summary": "Percurso prático para definir um legado desejado, mapear conhecimentos, documentar contextos, proteger dados e direitos de memória, distribuir responsabilidades, preparar interrupções e produzir uma carta e um plano de legado revisáveis.",
+  "objective": "Ao final, produzir uma carta e um plano de legado revisáveis, baseados em sete registros, com evidências, limites, documentação, proteção de dados, responsabilidades, cenários de interrupção e critérios claros de revisão, sem substituir orientação jurídica, financeira ou profissional especializada.",
+  "estimated_workload_hours": 9,
+  "modules": [
+    {
+      "number": 1,
+      "title": "Legado desejado e limites",
+      "outcome": "Declaração inicial de legado, com valores, públicos, limites de exposição e distinção entre contribuição, reconhecimento e controle.",
+      "lesson": "Legado costuma ser tratado como monumento, herança ou reputação, mas pode ser mais concreto e modesto: uma explicação que alguém consegue reutilizar, uma prática de cuidado que continua sem sua presença, um conjunto de histórias preservadas com contexto ou uma decisão de não publicar algo íntimo. Pensar em legado é perguntar o que você deseja tornar possível depois de sua participação, para quem, em quais condições e por quanto tempo. Essa pergunta desloca o foco da imagem que você gostaria de deixar para os efeitos que aceita sustentar.\n\nComece separando intenção, evidência e limite. A intenção pode ser “facilitar que aprendizes compreendam um método”; a evidência seria um caderno, gravação autorizada ou exemplo que outra pessoa consegue consultar; o limite pode ser “não expor nomes, conflitos familiares ou material que dependa de consentimento”. Legado não é sinônimo de alcance máximo, permanência eterna ou aprovação pública. Uma contribuição pode ser valiosa mesmo se permanecer em um círculo pequeno, e uma obra amplamente compartilhada pode produzir efeitos que você não pretendia.\n\nUm exercício responsável também reconhece que outras pessoas têm agência. Você não controla como familiares, leitores ou instituições interpretarão seus registros. Evite prometer que uma narrativa representa todos os envolvidos; marque sua perspectiva, convide correções quando apropriado e aceite que alguns materiais devem ser apagados, restritos ou permanecer privados. A UNESCO trata o patrimônio documental como algo a preservar e tornar acessível com reconhecimento de contextos e práticas culturais; isso não transforma toda memória pessoal em patrimônio público. O primeiro resultado desta trilha é uma direção provisória, revisável e limitada, não um manifesto definitivo.",
+      "activity": "Em 30 minutos, escreva uma declaração de legado de 120 a 180 palavras: que contribuição deseja tornar possível, para quem, por meio de quais vestígios e com quais limites? Liste três coisas que não quer legar ou publicar e duas pessoas ou grupos cuja perspectiva precisa ser considerada. Produto: uma página datada com intenção, evidências, limites e perguntas abertas.",
+      "book_prompt": "No registro 1 do seu Book, documente a intenção de legado que hoje parece mais importante, o público beneficiário, a evidência que permitiria reconhecê-la, um limite de exposição, uma incerteza e a decisão que você tomará sobre o primeiro vestígio. Registre o contexto, a razão, o próximo passo datado e o que faria essa intenção ser revisada.",
+      "quiz": {
+        "question": "Qual formulação apresenta um legado responsável e delimitado?",
+        "options": [
+          "Quero ser lembrado por todos e manter minha história intacta.",
+          "Desejo deixar um método útil a aprendizes, sem expor relatos de terceiros.",
+          "Pretendo controlar como cada pessoa interpretará meus arquivos.",
+          "Meu legado será valioso apenas se permanecer disponível para sempre."
+        ],
+        "answer_index": 1,
+        "explanation": "A formulação liga contribuição, público e limite de privacidade, sem prometer alcance ou controle sobre interpretações. As demais confundem legado com fama, domínio da memória ou permanência obrigatória."
+      },
+      "references": [
+        {
+          "label": "UNESCO — Memory of the World",
+          "url": "https://www.unesco.org/en/memory-world",
+          "description": "Programa sobre preservação, proteção, acesso e consciência do patrimônio documental, respeitando contextos culturais."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Mapear conhecimentos e arquivos",
+      "outcome": "Mapa de conhecimentos, suportes, localização, dependências e lacunas, distinguindo memória viva de arquivo documental.",
+      "lesson": "Mapear memória não é simplesmente listar pastas. É descobrir onde um conhecimento existe, em que formato, quem consegue interpretá-lo e o que se perderia se um suporte falhasse. Um procedimento pode estar em um arquivo digital, mas também na experiência de uma pessoa, em uma conversa gravada, em objetos, legendas ou decisões tomadas ao longo do tempo. O mapa precisa mostrar relações: “este conjunto explica aquele”, “esta senha depende daquela pessoa” e “este termo só faz sentido com a história do projeto”.\n\nUse campos simples: item ou conjunto, finalidade, suporte, localização, responsável pelo contexto, sensibilidade, dependência técnica, estado de conservação e próxima ação. Diferencie original, cópia, rascunho e versão publicada. Um arquivo sem data, autor ou contexto pode sobreviver como objeto e ainda assim perder valor interpretativo. Por isso, registre metadados mínimos sem inventar certezas: quando não souber, escreva “desconhecido” e indique como investigar. Faça também um inventário de conhecimentos não documentados, como uma sequência que só alguém sabe executar.\n\nO limite importante é não transformar o mapeamento em coleta indiscriminada. Não copie tudo para uma nova plataforma nem fotografe documentos sensíveis sem finalidade. Comece por amostra representativa e priorize aquilo que é único, difícil de reconstruir ou necessário para compreender uma decisão. O programa Memória do Mundo da UNESCO enfatiza preservação e acesso ao patrimônio documental, mas acesso responsável depende de contexto, condições e direitos. Neste módulo, o produto não é uma migração tecnológica nem um projeto de negócio: é um mapa legível que orienta escolhas futuras e revela lacunas.",
+      "activity": "Em 30 minutos, escolha um conjunto real de arquivos e faça um mapa com pelo menos oito itens ou grupos. Para cada um, registre suporte, localização, contexto, sensibilidade, dependência e estado. Marque três itens críticos e uma lacuna de conhecimento vivo. Produto: tabela datada e lista priorizada de três ações de baixo risco.",
+      "book_prompt": "No registro 2 do seu Book, mapeie pelo menos oito itens ou conjuntos reais, indicando suporte, localização, contexto, pessoa que sabe explicá-los, sensibilidade, dependência técnica e lacuna. Converta a evidência em uma decisão de prioridade, descreva o próximo passo reversível e indique o critério que fará você reordenar o mapa.",
+      "quiz": {
+        "question": "Qual prática produz um mapa de memória mais útil?",
+        "options": [
+          "Copiar todos os arquivos sem distinguir versões, contexto ou sensibilidade.",
+          "Manter o mapa apenas na memória de uma pessoa para evitar complexidade.",
+          "Priorizar itens únicos, registrar contexto e marcar desconhecimentos como lacunas.",
+          "Publicar o inventário inteiro para que qualquer visitante complete os dados."
+        ],
+        "answer_index": 2,
+        "explanation": "Um mapa útil relaciona item, contexto, localização, sensibilidade e lacunas, permitindo priorização sem fingir certeza. As outras opções ampliam risco, concentram dependência ou expõem informação sem finalidade clara."
+      },
+      "references": [
+        {
+          "label": "UNESCO — Memory of the World",
+          "url": "https://www.unesco.org/en/memory-world",
+          "description": "Programa sobre preservação, proteção, acesso e consciência do patrimônio documental, respeitando contextos culturais."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Documentação essencial",
+      "outcome": "Conjunto mínimo de documentos de contexto, descrição, decisão e acesso, com versões e critérios de atualização.",
+      "lesson": "Documentação essencial é a que permite a outra pessoa entender, localizar e usar um legado sem depender de uma explicação oral improvisada. Ela não significa escrever tudo nem produzir manuais intermináveis. Um conjunto mínimo costuma incluir uma descrição do acervo ou prática, um glossário de termos, uma linha do tempo curta, a origem dos materiais, critérios de organização, decisões relevantes e instruções para encontrar a versão vigente. O documento deve dizer também o que não sabe e quais partes não devem ser alteradas.\n\nUma boa nota de contexto responde: o que é este material, por que existe, quem participou, em que período foi criado, que fontes o sustentam e quais limites de interpretação existem? Para arquivos digitais, acrescente formato, nomeação, versão, localização e teste de abertura. Para memória oral, registre consentimento, data, participantes e se a transcrição é literal, editada ou resumida. Uma cópia não substitui contexto; duas versões contraditórias exigem registrar a divergência, não escolher silenciosamente a mais conveniente.\n\nDocumentar também é decidir o que ficará fora. Evite inserir dados pessoais, segredos ou histórias de terceiros apenas porque parecem interessantes. Use linguagem acessível e uma arquitetura que permita revisão: responsável pelo contexto, data da última leitura, mudanças feitas e próxima revisão. A documentação deve ser suficiente para continuidade, mas não precisa prometer que qualquer pessoa compreenderá tudo. Teste-a com alguém que não acompanhou o trabalho; dúvidas e erros desse teste são evidências para melhorar a orientação. O foco continua sendo legado e memória: clareza, contexto e transmissão responsável, não produtividade ou controle operacional.",
+      "activity": "Em 35 minutos, crie uma ficha de documentação essencial para um arquivo, prática ou história: propósito, origem, período, participantes, glossário, localização, versão, limites de uso e data de revisão. Simule um teste de compreensão. Produto: ficha de uma página, duas dúvidas descobertas e uma correção.",
+      "book_prompt": "No registro 3 do seu Book, documente um item usando propósito, origem, período, participantes, versão, localização, glossário, limites de uso e revisão. Anote a evidência de uma dúvida ou teste de compreensão, a decisão de corrigir ou manter uma lacuna e o próximo passo com data e responsável pelo contexto.",
+      "quiz": {
+        "question": "O que caracteriza documentação essencial para continuidade?",
+        "options": [
+          "Um texto extenso que elimina qualquer possibilidade de interpretação diferente.",
+          "Uma cópia digital sem data, origem, versão ou instrução de acesso.",
+          "Um conjunto de opiniões pessoais apresentado como histórico definitivo.",
+          "Uma ficha contextual que permite localizar, compreender e revisar o material."
+        ],
+        "answer_index": 3,
+        "explanation": "A ficha contextual torna o material encontrável e interpretável, explicita versão e revisão sem prometer neutralidade absoluta. As demais confundem volume com clareza, preservam apenas o objeto ou tratam opinião como fato definitivo."
+      },
+      "references": []
+    },
+    {
+      "number": 4,
+      "title": "Proteção de dados e direitos de memória",
+      "outcome": "Matriz de dados, finalidades, permissões, minimização, segurança e escolhas de acesso sem substituir orientação jurídica.",
+      "lesson": "Memória pode conter dados pessoais mesmo quando foi criada para fins afetivos, históricos ou educativos. Nome, voz, imagem, endereço, relatos de saúde, opiniões e identificadores aparecem em fotografias, cadernos, mensagens e entrevistas. Antes de compartilhar, pergunte qual é a finalidade, quem precisa acessar, quais dados são realmente necessários e que dano poderia ocorrer se o material circulasse fora do contexto. A Lei Geral de Proteção de Dados apresenta princípios como finalidade, adequação, necessidade, transparência e segurança; neste curso, eles funcionam como perguntas de prudência, não como conclusão jurídica sobre um caso.\n\nFaça uma matriz simples: item, pessoas identificáveis, finalidade pretendida, base de autorização ou outra hipótese a confirmar, acesso previsto, prazo de revisão e medida de proteção. Diferencie guardar para uso privado, compartilhar com um grupo restrito, publicar e destruir. Consentimento não deve ser presumido só porque alguém enviou uma mensagem ou participou de uma conversa; explique o uso de forma compreensível e permita recusa quando aplicável. Para registros antigos, anote a incerteza e evite ampliar o público até esclarecer. Se houver crianças, dados sensíveis, conflito, assimetria de poder ou possível dano, pare a publicação e busque orientação especializada.\n\nSegurança é camada prática: senhas únicas, autenticação disponível, cópias protegidas, atualização, controle de permissões e plano para revogar acessos. O guia da ANPD para pequenos agentes oferece checklist e medidas proporcionais, mas nenhuma lista elimina riscos. Não transforme proteção em segredo absoluto: acessibilidade também importa, e uma pessoa autorizada precisa conseguir encontrar a versão correta. Em caso de incidente, registre o que ocorreu, preserve evidências e procure os canais competentes; não faça diagnóstico jurídico no exercício. A decisão madura pode ser restringir, anonimizar, adiar ou apagar, e todas são formas legítimas de cuidar da memória.",
+      "activity": "Em 30 minutos, selecione cinco itens do seu mapa e monte uma matriz com identificabilidade, finalidade, público, permissão a confirmar, prazo e proteção. Para um item, desenhe três níveis de acesso e escolha o mínimo necessário. Produto: matriz datada, decisão de acesso por item e uma ação de segurança executável.",
+      "book_prompt": "No registro 4 do seu Book, avalie cinco itens quanto a pessoas identificáveis, finalidade, necessidade, público, autorização ou dúvida, prazo de revisão e proteção. Fundamente uma decisão de restringir, anonimizar, compartilhar ou apagar, registre a evidência e o próximo passo; indique o que faria você mudar a decisão e ressalve que o caso pode exigir orientação especializada.",
+      "quiz": {
+        "question": "Qual decisão aplica melhor minimização e cuidado com dados de memória?",
+        "options": [
+          "Compartilhar somente o necessário, com acesso delimitado e revisão de autorização.",
+          "Guardar cópias em vários serviços sem revisar permissões ou finalidade.",
+          "Publicar o arquivo completo porque a história pode interessar a qualquer pessoa.",
+          "Presumir que toda participação em uma entrevista autoriza usos futuros."
+        ],
+        "answer_index": 0,
+        "explanation": "A opção correta limita dados e público à finalidade, preserva revisão e não presume autorização ampla. As demais ampliam exposição, acumulam risco técnico ou tratam participação como permissão indefinida."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais — Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto legal sobre princípios, direitos dos titulares e segurança; referência educativa, não aconselhamento jurídico."
+        },
+        {
+          "label": "ANPD — Guia de segurança para agentes de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Guia e checklist oficiais para medidas proporcionais de segurança da informação."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Responsabilidades e sucessão",
+      "outcome": "Quadro de responsabilidades, autoridade, substituição e critérios de decisão para que o legado não dependa de uma única pessoa.",
+      "lesson": "Continuidade não é apenas deixar arquivos; é deixar claro quem pode cuidar deles, quem pode decidir sobre acesso e quem deve ser consultado. Responsabilidade significa uma tarefa delimitada, como verificar a integridade de uma cópia ou responder a um pedido de correção. Autoridade é a permissão para agir naquela tarefa. Consulta é ouvir alguém afetado ou detentor de conhecimento, sem necessariamente transferir a decisão. Misturar esses papéis cria tanto abandono quanto concentração indevida.\n\nMonte uma matriz com item ou decisão, responsável primário, substituto, autoridade, pessoa a consultar, informação necessária, limite e data de revisão. Evite escolher alguém apenas por proximidade afetiva ou disponibilidade atual. Pergunte se a pessoa entende o compromisso, tem acesso ao suporte e pode recusar. Para conhecimento comunitário, a sucessão pode ser compartilhada: duas pessoas aprendem o contexto, uma instituição guarda cópia e um grupo define condições de uso. Para uma coleção íntima, a melhor continuidade talvez seja um guardião restrito e uma instrução de não publicação.\n\nSucessão não é delegação irreversível nem autorização para alterar a história em nome do autor. Defina o que pode ser corrigido, o que requer consulta e o que deve permanecer lacrado. Inclua uma rota para ausência, conflito de interesses, incapacidade técnica ou mudança de contexto. Conversas sobre morte, afastamento ou encerramento podem ser sensíveis; convide participantes, respeite o tempo e não pressione ninguém a revelar informações. Este curso não substitui testamento, contrato, procuração, política institucional ou aconselhamento profissional. Seu produto é um arranjo conversável e revisável que reduz dependência sem fingir resolver direitos ou obrigações legais.",
+      "activity": "Em 30 minutos, escolha três decisões de continuidade e preencha uma matriz com responsável, substituto, autoridade, consulta, limite e revisão. Converse ou simule uma conversa de consentimento do substituto. Produto: matriz de sucessão com três linhas, uma recusa ou lacuna registrada e uma regra de escalonamento para conflito.",
+      "book_prompt": "No registro 5 do seu Book, escolha três decisões de continuidade e nomeie responsável, substituto, autoridade, pessoa a consultar, informação necessária, limite e revisão. Registre a evidência de disponibilidade ou a lacuna, a decisão de convidar ou não cada pessoa e o próximo passo. Explique quais questões devem ser confirmadas por instrumento ou orientação profissional.",
+      "quiz": {
+        "question": "Qual arranjo reduz dependência sem concentrar poder indevido?",
+        "options": [
+          "Uma pessoa decide tudo, inclusive publicar materiais de terceiros.",
+          "Um responsável e um substituto conhecem limites, consultas e critérios de revisão.",
+          "Qualquer pessoa com a senha pode alterar o acervo para mantê-lo atualizado.",
+          "Nenhuma responsabilidade é registrada para preservar espontaneidade futura."
+        ],
+        "answer_index": 1,
+        "explanation": "Responsável, substituto, limites, consultas e revisão tornam a continuidade praticável sem autorizar mudanças ilimitadas. As demais concentram poder, confundem acesso técnico com autoridade ou deixam o legado sem cuidado definido."
+      },
+      "references": []
+    },
+    {
+      "number": 6,
+      "title": "Cenários de interrupção",
+      "outcome": "Plano proporcional para perda de acesso, ausência, dano, conflito, mudança de plataforma ou impossibilidade de continuidade, com prioridades e testes.",
+      "lesson": "Interrupção é qualquer mudança que impeça o cuidado habitual: uma senha perdida, uma nuvem encerrada, uma enchente, um afastamento, uma doença, um conflito entre guardiões ou simplesmente a falta de tempo. Planejar não significa imaginar catástrofes com precisão; significa escolher o que merece proteção primeiro e qual ação é possível quando a informação é incompleta. Um cenário útil descreve evento, efeito, itens afetados, primeira resposta, pessoa convocada e critério para escalar.\n\nPriorize por valor de reconstrução, vulnerabilidade e impacto humano, não apenas por tamanho de arquivo. Uma fotografia duplicada pode ter menos urgência que a única legenda que explica quem aparece nela. Para cada prioridade, defina uma alternativa: cópia em outro suporte, instrução impressa, contato de um guardião, formato aberto ou janela de consulta. Cópias não são automaticamente independentes se usam a mesma senha, aparelho, sala ou provedor. Teste restauração com pequena amostra e registre o resultado; um backup que nunca foi aberto é uma hipótese, não garantia.\n\nInclua cenários sociais: o que fazer se uma pessoa pedir remoção, se dois participantes discordarem, se uma plataforma mudar seus termos ou se uma gravação tiver sido compartilhada além do combinado? A resposta pode ser pausar, restringir, preservar a versão original, consultar envolvidos ou destruir uma cópia. Evite heroísmo e improviso sob pressão. O plano precisa dizer quando não agir sozinho e quais dados não devem circular durante a resposta. Ele também deve ter data de revisão, porque pessoas, ferramentas e riscos mudam. Continuidade responsável aceita interrupções e define como aprender com elas, em vez de prometer invulnerabilidade.",
+      "activity": "Em 35 minutos, escolha dois cenários de interrupção: um técnico e um humano. Para cada um, registre evento, impacto, itens prioritários, primeira resposta, pessoa convocada, alternativa e condição de escalonamento. Faça um teste pequeno de restauração ou leitura. Produto: duas fichas e registro do que o teste revelou.",
+      "book_prompt": "No registro 6 do seu Book, descreva um cenário técnico e um humano de interrupção, com evento, impacto, itens prioritários, primeira resposta, responsável, alternativa, limite e condição de escalonamento. Registre evidência de um teste pequeno ou simulação, decida uma correção e indique o próximo passo e a data de revisão do plano.",
+      "quiz": {
+        "question": "Qual prática torna um plano de interrupção mais confiável?",
+        "options": [
+          "Declarar que todos os arquivos serão recuperados sem testar cópias.",
+          "Focar apenas no maior volume de dados e ignorar contexto humano.",
+          "Definir prioridades, alternativas, responsáveis e testar uma restauração pequena.",
+          "Esperar o incidente acontecer para escolher pessoas e procedimentos."
+        ],
+        "answer_index": 2,
+        "explanation": "Prioridades contextualizadas, alternativas, papéis e teste pequeno transformam uma promessa em evidência revisável. As demais superestimam cópias, ignoram impactos humanos ou adiam decisões até o momento de maior pressão."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais — Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto legal sobre princípios, direitos dos titulares e segurança; referência educativa, não aconselhamento jurídico."
+        },
+        {
+          "label": "ANPD — Guia de segurança para agentes de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Guia e checklist oficiais para medidas proporcionais de segurança da informação."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Carta e plano de legado revisável",
+      "outcome": "Carta de legado e plano integrado, com decisões, evidências, limites, responsáveis, cenários e ciclos de revisão.",
+      "lesson": "A carta de legado é uma orientação humana, não um documento mágico que controla o futuro. Ela pode explicar o que você considera importante, que histórias ou conhecimentos gostaria de preservar, para quem, sob quais condições e o que prefere não compartilhar. O plano complementar transforma a intenção em registros: onde estão os materiais, quem conhece o contexto, quais acessos existem, como responder a uma interrupção e quando revisar. Carta e plano devem conversar, mas não se substituir: uma carta sem localização é difícil de executar; um inventário sem valores pode autorizar escolhas incoerentes.\n\nIntegre os seis registros anteriores sem apagar suas incertezas. Comece com uma síntese de propósito e escopo; depois liste conjuntos prioritários, contexto e versões; em seguida indique permissões, restrições, responsabilidades, substitutos e cenários. Diferencie instrução, preferência e decisão que depende de confirmação. Inclua uma tabela de “se acontecer..., então...” e uma seção “o que não deve ser feito”. Para cada escolha, cite evidência, reconheça quem pode ser afetado e informe quando a decisão será reaberta. Uma carta pode usar primeira pessoa e linguagem afetiva, desde que não atribua consentimento a terceiros.\n\nRevise em ciclos modestos, por exemplo, após uma mudança de guardião, plataforma, relação ou finalidade, e não apenas em uma data fixa. Convide leitores adequados a apontar ambiguidades, mas não distribua cópias sensíveis indiscriminadamente. A UNESCO lembra que preservar e dar acesso ao patrimônio documental envolve responsabilidade cultural; a proteção de dados acrescenta necessidade, transparência e segurança quando pessoas são identificáveis. O plano final não promete permanência, reconhecimento ou ausência de conflito. Ele oferece um ponto de partida legível, uma decisão atual e condições explícitas para mudar de ideia.",
+      "activity": "Em 35 minutos, redija uma carta de 180 a 250 palavras e um plano de uma página. Inclua propósito, materiais prioritários, limites, acessos, responsáveis, substitutos, dois cenários de interrupção e revisão. Leia para detectar ordens impossíveis ou autorizações vagas. Produto: carta assinável, plano tabelado e três pendências.",
+      "book_prompt": "No registro 7 do seu Book, integre propósito, evidências, materiais, limites, acessos, responsabilidades, cenários e revisão em uma carta e um plano. Explique a decisão central, cite registros que a sustentam, reconheça pendências e defina o próximo passo de validação, quem será consultado e o evento ou data que reabrirá o documento.",
+      "quiz": {
+        "question": "O que torna uma carta e um plano de legado revisáveis?",
+        "options": [
+          "Uma declaração emotiva que não identifica materiais nem responsáveis.",
+          "Um inventário fechado que não admite novas evidências ou mudanças de contexto.",
+          "Uma promessa de permanência e acesso amplo, independentemente de direitos.",
+          "Intenção, evidências, limites, responsabilidades e critérios explícitos para revisão."
+        ],
+        "answer_index": 3,
+        "explanation": "A combinação torna a orientação executável e aberta a mudança, sem prometer permanência ou ignorar direitos. As demais separam emoção de ação, congelam o contexto ou ampliam acesso sem critério."
+      },
+      "references": [
+        {
+          "label": "UNESCO — Memory of the World",
+          "url": "https://www.unesco.org/en/memory-world",
+          "description": "Programa sobre preservação, proteção, acesso e consciência do patrimônio documental, respeitando contextos culturais."
+        },
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais — Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto legal sobre princípios, direitos dos titulares e segurança; referência educativa, não aconselhamento jurídico."
+        },
+        {
+          "label": "ANPD — Guia de segurança para agentes de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Guia e checklist oficiais para medidas proporcionais de segurança da informação."
+        }
+      ]
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: carta e plano de legado revisáveis",
+    "challenge": "Integre os sete registros do Book para construir uma carta e um plano de legado aplicáveis a uma coleção, conhecimento, prática ou memória real. Explique o legado desejado e seus limites; mostre como mapeou e documentou materiais; aplique minimização e proteção; atribua responsabilidades e sucessão; descreva respostas a um cenário técnico e um humano; e defina revisão. Respeite a privacidade, reconheça incertezas e não apresente o trabalho como aconselhamento jurídico ou garantia de continuidade.",
+    "deliverable": "Entregue uma carta de 180 a 250 palavras e um plano de 2 a 4 páginas, ou equivalente editável, integrando os sete registros. Inclua no mínimo 150 caracteres de resposta substantiva e uma justificativa separada de pelo menos 80 caracteres explicando por que as decisões são proporcionais às evidências, aos limites e às pessoas afetadas. O plano deve conter: materiais e contexto; finalidades e níveis de acesso; lacunas; responsáveis e substitutos; duas fichas de interrupção; próxima revisão; três pendências e o evento ou data que reabrirá o documento.",
+    "rubric": [
+      {
+        "criterion": "Evidência e integração",
+        "description": "Integra os sete registros com exemplos concretos, contexto e versões, distinguindo intenção, fato, hipótese, lacuna e preferência."
+      },
+      {
+        "criterion": "Cuidado e aplicabilidade",
+        "description": "Define limites de exposição, minimização, acessos, responsabilidades, sucessão e respostas proporcionais, sem autorizar direitos de terceiros nem prometer invulnerabilidade."
+      },
+      {
+        "criterion": "Revisabilidade e continuidade",
+        "description": "Apresenta próximos passos, teste ou simulação, critérios de revisão, cenários técnico e humano e condições explícitas para alterar ou interromper o plano."
+      }
+    ]
+  }
+}

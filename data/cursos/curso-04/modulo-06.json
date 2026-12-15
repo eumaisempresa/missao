@@ -1,0 +1,28 @@
+{
+  "number": 6,
+  "title": "Coerência entre frentes",
+  "outcome": "Mapa de coerência entre missão, programas, parcerias, presença pública e práticas de sustentabilidade institucional.",
+  "lesson": "Coerência não é repetir a mesma frase em todos os lugares. É conseguir explicar como diferentes frentes expressam o mesmo compromisso, inclusive quando têm públicos, recursos e formatos distintos. Uma organização pode oferecer formação, manter um arquivo, fazer incidência e buscar financiamento; cada frente terá linguagem própria, mas não deveria negar a promessa central. O mapa de coerência torna visíveis conexões e tensões entre discurso, experiência e decisão.\n\nMonte uma matriz com colunas para compromisso, frente de atuação, público, prática observável, evidência, dependência e tensão. Se a instituição fala em participação, procure onde pessoas participam de fato e quem decide o quê. Se fala em acesso, observe preço, horário, barreiras digitais, localização e condições de acolhimento. Sustentabilidade institucional entra como capacidade de manter o compromisso sem exaurir pessoas, apropriar-se de histórias ou depender de uma promessa que não consegue cumprir. Não é plano operacional nem orçamento; é honestidade sobre condições de continuidade.\n\nQuando houver incoerência, não maquie o texto para parecer alinhado. Escolha uma de três respostas: corrigir a prática, delimitar a promessa ou reconhecer publicamente uma transição. Priorize o que afeta direitos, segurança e confiança. Uma parceria pode trazer recursos e também tensionar valores; a narrativa precisa nomear critérios de escolha, não apenas celebrar apoio. Consulte quem vive a frente avaliada, registre discordâncias e defina uma revisão. A coerência madura admite que a instituição está em processo e transforma essa admissão em compromisso verificável.",
+  "activity": "Em 35 minutos, escolha quatro frentes reais e preencha uma matriz de coerência com compromisso, público, prática, evidência, dependência e tensão. Marque cada relação como sustentada, incerta ou contraditória. Para uma contradição, escreva três respostas possíveis e escolha a que protege melhor o compromisso. Produto: matriz e decisão de ajuste ou delimitação da promessa.",
+  "book_prompt": "No registro 6 do seu Book, compare quatro frentes de atuação com a identidade e a promessa formuladas. Traga evidências de práticas, públicos, dependências, tensões e condições de sustentabilidade; registre pelo menos uma divergência real. Decida se corrigirá prática, delimitará promessa ou comunicará transição, justifique com contexto e defina o próximo passo e critério de revisão.",
+  "quiz": {
+    "question": "Qual atitude demonstra coerência narrativa madura?",
+    "options": [
+      "Comparar compromisso e prática, reconhecer lacunas e ajustar ação ou promessa.",
+      "Ocultar tensões internas para preservar uma imagem pública uniforme.",
+      "Escolher apenas a frente mais bem-sucedida para representar toda a instituição.",
+      "Repetir a promessa em todas as frentes, mesmo quando a prática diverge."
+    ],
+    "answer_index": 0,
+    "explanation": "A atitude correta confronta discurso e experiência, tornando lacunas visíveis e escolhendo um ajuste responsável. As demais confundem coerência com repetição, ocultam informação relevante ou usam um recorte favorável para representar o todo."
+  },
+  "references": [
+    {
+      "label": "Guia orientativo da ANPD sobre segurança da informação para agentes de tratamento de pequeno porte",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Guia e checklist oficiais lembram que práticas proporcionais de segurança e proteção devem acompanhar o tratamento de dados em iniciativas de menor porte."
+    }
+  ],
+  "course_id": "curso-04",
+  "course_title": "Narrativa, Identidade e Posicionamento"
+}

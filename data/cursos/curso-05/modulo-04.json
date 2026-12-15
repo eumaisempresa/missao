@@ -1,0 +1,28 @@
+{
+  "number": 4,
+  "title": "Direitos autorais: usar, citar e transformar com responsabilidade",
+  "outcome": "Distinguir autoria, licença, citação, paráfrase e reprodução, mantendo registro de origem e escolhendo usos proporcionais ao propósito.",
+  "lesson": "Encontrar uma imagem, um parágrafo, uma música ou um gráfico na internet não significa que o material esteja livre para qualquer uso. Direitos autorais envolvem dimensões morais e patrimoniais, e a regra prática é verificar titularidade, licença, finalidade, extensão e condições de atribuição antes de incorporar uma obra. Copiar não é a única forma de uso: adaptar, recortar, traduzir, sincronizar com vídeo ou disponibilizar publicamente também pode demandar análise. A compra de um exemplar, por si só, não equivale à aquisição dos direitos de exploração.\n\n\n\nCitação responsável identifica autor e origem, utiliza apenas o trecho necessário para estudo, crítica ou finalidade compatível e não substitui a obra citada. Paráfrase exige compreensão e reescrita genuína; trocar algumas palavras mantendo estrutura e argumento pode continuar sendo apropriação indevida. Licenças abertas não são um “vale tudo”: podem exigir atribuição, proibir uso comercial ou impedir adaptações. Domínio público também precisa ser conferido conforme a obra, a versão e o território. Guarde URL, autor, título, data de acesso, licença e alterações feitas, como parte da memória editorial.\n\n\n\nA legislação brasileira prevê hipóteses específicas de limitações e sanções, mas este curso não oferece assessoria jurídica e uma situação concreta pode exigir consulta especializada. Na dúvida, prefira produzir material próprio, pedir autorização ou substituir o recurso. Não retire créditos para deixar o layout mais limpo. Se uma fonte não informa licença, trate isso como ausência de autorização presumida, não como permissão. Na prática, escolha um recurso usado em uma peça institucional e faça uma auditoria: identifique a origem, a base de uso, a atribuição necessária, a transformação realizada e o plano caso a autorização não seja suficiente. Ética autoral protege criadores e também a credibilidade de quem publica.",
+  "activity": "Em 30 minutos, audite três recursos de um conteúdo real: uma imagem, um trecho textual e um áudio ou gráfico. Registre autor, origem, licença ou autorização, finalidade, transformação, atribuição necessária e risco residual. Produto observável: tabela de direitos e uma decisão para manter, substituir ou solicitar autorização.",
+  "book_prompt": "No registro 4 do seu Book, documente três recursos que poderiam entrar no conteúdo: autor, origem, licença ou autorização, finalidade, extensão do uso, transformação e crédito. Explique a evidência que sustenta cada uso, decida manter, substituir ou pedir permissão e registre o próximo passo, sem tratar o exercício como parecer jurídico.",
+  "quiz": {
+    "question": "Qual conduta representa melhor uma citação e um uso autoral responsável?",
+    "options": [
+      "Baixar uma imagem pública, remover a assinatura e presumir autorização por estar acessível.",
+      "Copiar o texto inteiro, acrescentar o link e considerar o crédito suficiente em qualquer finalidade.",
+      "Parafrasear trocando palavras, omitindo a fonte e chamando o argumento de criação original.",
+      "Usar trecho necessário, indicar autor e origem e não apresentar a citação como obra própria."
+    ],
+    "answer_index": 3,
+    "explanation": "A conduta limita o trecho ao propósito, preserva atribuição e distingue voz própria de material alheio. As outras confundem link com licença, paráfrase com apropriação ou acesso público com autorização de uso."
+  },
+  "references": [
+    {
+      "label": "Lei de Direitos Autorais — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "description": "Texto oficial sobre direitos morais e patrimoniais, citações, limitações, licenças e consequências de usos não autorizados."
+    }
+  ],
+  "course_id": "curso-05",
+  "course_title": "Repertório, Curadoria e Ética do Conteúdo"
+}

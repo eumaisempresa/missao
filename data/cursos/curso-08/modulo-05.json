@@ -1,0 +1,33 @@
+{
+  "number": 5,
+  "title": "Proteção de dados como responsabilidade institucional",
+  "outcome": "Mapa proporcional de dados, finalidade, minimização, segurança, direitos e resposta a incidentes, sem transformar o curso em assessoria jurídica.",
+  "lesson": "Proteger dados pessoais é uma responsabilidade institucional porque uma informação sobre alguém pode afetar autonomia, segurança, reputação e acesso a oportunidades. Dado pessoal não é apenas um cadastro formal: uma combinação de nome, contato, imagem, localização, relato ou identificador pode tornar uma pessoa reconhecível. A primeira pergunta não é “qual ferramenta comprar?”, mas “qual finalidade legítima exige este dado, por quanto tempo, com quem será compartilhado e que dano ocorreria se fosse perdido ou usado de outra forma?”. A Lei Geral de Proteção de Dados estabelece princípios como finalidade, adequação, necessidade, transparência, segurança, prevenção, não discriminação e responsabilização; a aplicação concreta depende do contexto e das regras vigentes.\n\nFaça um inventário simples das operações: coleta em formulário, armazenamento em planilha, acesso por voluntários, envio a parceiro, publicação de imagem e descarte. Para cada operação, registre finalidade, categorias de dados, pessoas com acesso, prazo ou critério de retenção, riscos e salvaguardas. Colete o mínimo necessário. Se um evento precisa emitir certificado, talvez nome e contato bastem; data de nascimento, documento ou relato de saúde podem ser excessivos. Consentimento não é uma autorização universal: deve ser compreensível, específico quando aplicável e não elimina outros deveres de segurança e cuidado.\n\nA segurança combina medidas administrativas e técnicas: perfis de acesso, senhas fortes e únicas, autenticação adicional quando disponível, atualização, cópia de segurança, canais adequados, treinamento, descarte seguro e registro de incidentes. O Guia da ANPD para agentes de pequeno porte oferece orientações e checklist, mas não transforma uma lista em garantia de conformidade. Uma instituição pequena pode começar por limitar a planilha compartilhada, remover dados que não usa e definir quem deve ser avisado quando ocorrer envio indevido. Em um incidente, preserve fatos, contenha o acesso, avalie risco e siga os canais e prazos aplicáveis; não apague evidências nem prometa que não houve impacto sem apuração.\n\nTransparência também requer explicar às pessoas como os dados serão usados e como podem exercer direitos, sem prometer resposta que a instituição não consegue cumprir. Não publique histórias identificáveis para “dar visibilidade” sem avaliar autorização, contexto e risco de reidentificação. Este conteúdo é educacional e não substitui encarregado, orientação profissional, autoridade competente ou análise jurídica. Em caso de dados sensíveis, crianças, violência, saúde ou risco de dano, a cautela deve aumentar e o tratamento deve ser encaminhado a quem tem competência.",
+  "activity": "Em 35 minutos, escolha uma operação de dados de uma instituição e preencha um mapa com finalidade, dados coletados, necessidade, acesso, compartilhamento, retenção, risco, salvaguarda e resposta inicial a incidente. Produto claro: inventário de uma página e uma mudança imediata de minimização ou controle de acesso.",
+  "book_prompt": "No registro 5 do seu Book, documente uma operação de tratamento de dados: finalidade, categorias, necessidade, base ou justificativa a confirmar, acesso, compartilhamento, retenção e risco. Apoie a análise nas fontes oficiais indicadas, sem oferecer parecer jurídico. Registre uma evidência, uma lacuna, a decisão de reduzir ou proteger algo, o próximo passo datado e o que fará se ocorrer incidente.",
+  "quiz": {
+    "question": "Qual ação traduz melhor responsabilidade proporcional na proteção de dados?",
+    "options": [
+      "Guardar todos os dados indefinidamente, pois podem ser úteis em uma decisão futura.",
+      "Publicar os dados principais para que a instituição demonstre transparência à comunidade.",
+      "Usar consentimento genérico para dispensar segurança, revisão de acesso e descarte.",
+      "Coletar apenas o necessário, limitar acessos, informar a finalidade e preparar resposta a incidentes."
+    ],
+    "answer_index": 3,
+    "explanation": "A ação correta combina minimização, finalidade clara, controle de acesso e preparação para incidentes, em linha com princípios oficiais. As demais ampliam retenção, confundem transparência com exposição ou tratam consentimento como dispensa de responsabilidade."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto oficial da Lei nº 13.709/2018, com princípios de finalidade, necessidade, transparência, segurança, prevenção, responsabilização e prestação de contas."
+    },
+    {
+      "label": "ANPD — Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Guia oficial com medidas proporcionais de segurança, checklist e modelos para pequenos agentes de tratamento."
+    }
+  ],
+  "course_id": "curso-08",
+  "course_title": "Governança, Ética e Responsabilidade Institucional"
+}

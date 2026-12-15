@@ -1,0 +1,22 @@
+{
+  "number": 5,
+  "title": "Linguagem e voz",
+  "outcome": "Guia breve de voz institucional com escolhas de tom, vocabulário, acessibilidade e limites de representação.",
+  "lesson": "Voz é o padrão de escolhas que torna uma instituição reconhecível sem fingir personalidade humana onde ela não existe. Ela aparece em verbos, ritmo, grau de certeza, tratamento do público, relação com conflito e disposição para explicar limites. Tom é a variação dessa voz conforme situação: uma convocação pode ser calorosa e direta; um aviso sobre mudança de acesso precisa ser preciso e transparente. Ter voz não significa usar sempre as mesmas palavras ou adotar intimidade artificial.\n\nConstrua um pequeno guia com três pares de escolha. Por exemplo: concreto em vez de grandioso; convidativo em vez de impositivo; firme sobre direitos em vez de paternalista. Liste termos preferidos e evitados, explique por quê e crie exemplos antes e depois. Verifique acessibilidade: frases com sujeito claro, siglas explicadas, contraste e alternativas quando o canal exigir. Não use simplicidade como desculpa para apagar conhecimento local, conflito ou diferença. Uma linguagem inclusiva também precisa considerar quem é nomeado, quem fica invisível e quem é colocado como problema.\n\nTeste a voz em situações que exigem coragem, como reconhecer erro, negar uma expectativa impossível ou comunicar uma decisão difícil. Se a voz só funciona em celebração, ela é decoração. Peça a pessoas de contextos diferentes que identifiquem o que a mensagem promete e como ela as trata. Preserve divergências em vez de buscar uma uniformidade neutra. O guia deve ser uma ferramenta de discernimento: ajuda a revisar textos, mas não substitui escuta, conhecimento do contexto nem responsabilidade de quem assina a mensagem.",
+  "activity": "Em 30 minutos, escreva um guia de voz com cinco escolhas preferidas, cinco termos a evitar e três pares antes/depois. Adapte a mensagem central para convite, limite e reconhecimento de erro. Peça a duas pessoas que descrevam o tom percebido e anote diferenças. Produto: guia de uma página com regra de revisão e uma pergunta de acessibilidade.",
+  "book_prompt": "No registro 5 do seu Book, documente as escolhas de voz que melhor expressam sua identidade, incluindo vocabulário, tom, acessibilidade e situações difíceis. Compare três versões antes/depois, registre reações de leitores e evidências de compreensão ou desconforto. Decida quais regras entram no guia provisório e defina o próximo passo para revisá-lo com alguém afetado pela linguagem.",
+  "quiz": {
+    "question": "Como diferenciar voz institucional de tom?",
+    "options": [
+      "Voz é um slogan fixo; tom é o conjunto de valores da organização.",
+      "Voz depende apenas de identidade visual; tom depende apenas do canal.",
+      "Voz e tom são sinônimos e devem permanecer idênticos em qualquer contexto.",
+      "Voz é o padrão de escolhas; tom varia conforme situação e relação."
+    ],
+    "answer_index": 3,
+    "explanation": "A distinção correta preserva uma identidade verbal reconhecível e permite adaptações responsáveis de situação, relação e finalidade. As demais confundem linguagem com slogan, reduzem tom a canal ou eliminam a variação necessária para comunicar com cuidado."
+  },
+  "references": [],
+  "course_id": "curso-04",
+  "course_title": "Narrativa, Identidade e Posicionamento"
+}

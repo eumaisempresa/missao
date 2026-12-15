@@ -1,0 +1,172 @@
+{
+  "course_id": "curso-04",
+  "slug": "narrativa-identidade-e-posicionamento",
+  "title": "Narrativa, Identidade e Posicionamento",
+  "summary": "Percurso autoral para transformar propósito, legado e práticas em narrativa institucional honesta e revisável, sem confundir posicionamento com gestão operacional.",
+  "objective": "Ao final, produzir manifesto narrativo integrado, apoiado por evidências, consentimentos, limites e revisão.",
+  "estimated_workload_hours": 9,
+  "modules": [
+    {
+      "number": 1,
+      "title": "Identidade e promessa honesta",
+      "outcome": "Formulação de identidade institucional e promessa verificável, distinguindo valores, capacidades, aspirações e limites.",
+      "lesson": "Identidade narrativa não é slogan nem essência imutável. É um compromisso reconhecível que orienta escolhas e pode ser examinado em situações reais. Diferencie valores que orientam decisões, capacidades já demonstradas, aspirações ainda em construção e limites que impedem promessas irresponsáveis. Uma iniciativa pode valorizar escuta, ter evidências de rodas de conversa bem conduzidas, aspirar ampliar acesso e admitir que ainda não atende todos os territórios. Essa combinação é mais confiável que um adjetivo grandioso.\n\nA promessa traduz esse compromisso em benefício compreensível para alguém. Deve indicar para quem, em qual contexto, qual mudança observável e por meio de que prática. Transformamos vidas não delimita público nem evidência. Ajudamos coletivos culturais locais a organizar memórias em ações públicas mediadas é mais específico, mas ainda precisa ser testado. Honestidade não é linguagem tímida: é não ocultar dependências, incertezas, contrapartidas ou trabalho necessário.\n\nCompare a frase com três episódios, procure um contraexemplo e registre o que ainda não pode ser prometido. Identidade não é reputação; outras pessoas podem perceber efeitos diferentes dos pretendidos. Também não é obrigação de parecer sempre coerente: revisar uma promessa diante de evidências é responsabilidade. O resultado será uma hipótese de identidade, uma promessa delimitada e provas e limites para orientar as próximas decisões. Use também a pergunta de responsabilidade: quem ganha clareza com essa promessa e quem poderia ser enganado por ela? Registre a resposta no Book. Uma identidade forte não precisa agradar a todos; precisa orientar escolhas e permitir que alguém diga, com exemplos, quando a iniciativa cumpriu ou não cumpriu o compromisso.",
+      "activity": "Em 30 minutos, reúna três episódios reais. Registre valor, capacidade, público, resultado e limite. Escreva duas promessas e escolha a mais verificável. Produto: ficha com quatro camadas, promessa, três evidências e dois limites.",
+      "book_prompt": "No registro 1 do seu Book, documente três episódios que sustentem uma identidade provisória. Separe valor, capacidade, aspiração e limite; formule promessa para público e contexto, cite evidências, registre o que não pode prometer, decida qual frase testará e descreva o próximo passo para colher reação concreta.",
+      "quiz": {
+        "question": "Qual formulação apresenta promessa mais honesta?",
+        "options": [
+          "Inspiramos qualquer pessoa a transformar completamente sua vida.",
+          "Somos a principal referência nacional em impacto, inovação e acolhimento.",
+          "Oferecemos experiências únicas que resolvem desafios complexos de toda comunidade.",
+          "Apoiamos grupos culturais locais a organizar memórias em ações públicas mediadas."
+        ],
+        "answer_index": 3,
+        "explanation": "A formulação correta delimita público, prática e contexto, permitindo buscar evidências sem garantir transformação total. As demais usam alcance universal, liderança não demonstrada ou resultados amplos demais."
+      },
+      "references": []
+    },
+    {
+      "number": 2,
+      "title": "Público e contexto",
+      "outcome": "Mapa de públicos prioritários, contextos de escuta, necessidades narrativas e relações de poder.",
+      "lesson": "Público não é apenas categoria demográfica. É um conjunto de pessoas situado em condições concretas, com repertórios, interesses, barreiras e formas próprias de interpretar uma mensagem. Uma biblioteca pode falar com jovens, famílias, educadores, artistas, financiadores e vizinhos; cada grupo traz expectativa diferente. Escolher um prioritário não apaga os demais: ajuda a decidir para quem a frase precisa ser imediatamente compreensível.\n\nContexto inclui momento, lugar, canal, relação anterior e assimetria de poder. Investigue que problema o público nomeia, o que já tentou, que desconfiança tem razão para carregar e que consequência sofreria se acreditasse numa promessa descumprida. Escuta não é coleta de frases para decorar texto; é oportunidade de ajustar intenção, vocabulário e limites.\n\nEvite falar por um grupo inteiro a partir de uma única voz. Registre divergências e preserve o direito de não participar. Não transforme vulnerabilidade em recurso persuasivo. Uma matriz relaciona público, situação, expectativa, risco de mal-entendido, evidência valorizada e linguagem a evitar. O objetivo é reduzir distância entre compromisso real e interpretação possível, mantendo espaço para discordância e revisão. Inclua ainda o que o público já sabe e o que não deve ser presumido. Uma pessoa pode reconhecer o problema e discordar da solução proposta. Essa diferença é dado narrativo relevante: ela ajuda a ajustar o convite, explicitar contrapartidas e evitar que a instituição trate sua própria linguagem como universal.",
+      "activity": "Em 30 minutos, construa matriz com três públicos. Registre contexto, pergunta de escuta, expectativa, mal-entendido, barreira e evidência de confiança. Escreva uma frase para cada público. Produto: matriz e três perguntas.",
+      "book_prompt": "No registro 2 do seu Book, descreva três públicos e contextos. Reúna evidências de escuta ou lacunas, registre expectativas, barreiras, riscos e relações de poder. Decida qual será prioritário, explique sem apagar os demais e defina o próximo passo para validar a linguagem.",
+      "quiz": {
+        "question": "O que caracteriza definição responsável de público?",
+        "options": [
+          "Um grupo situado, com contexto, expectativas, barreiras e formas de escuta.",
+          "Um perfil fixo definido apenas por idade, renda e localização.",
+          "Uma audiência idealizada que confirma a intenção sem questioná-la.",
+          "Uma categoria ampla escolhida para alcançar o maior número possível."
+        ],
+        "answer_index": 0,
+        "explanation": "A definição correta considera pessoas em contexto, expectativas, barreiras e escuta, evitando tratá-las como categoria imóvel. As demais priorizam alcance, reduzem pessoas a dados ou eliminam discordâncias."
+      },
+      "references": []
+    },
+    {
+      "number": 3,
+      "title": "Mensagem central",
+      "outcome": "Mensagem central curta, expandida em razões, prova e convite, sem simplificar excessivamente.",
+      "lesson": "Mensagem central é a ideia que permanece reconhecível quando o texto muda de canal, tamanho ou audiência. Não é necessariamente publicidade; é uma âncora para apresentar propósito, prática e relevância. Responde por que a iniciativa existe, o que faz de modo particular, para quem importa e que participação torna possível. O núcleo cabe numa frase, enquanto nuances entram na expansão.\n\nTrabalhe em camadas: frase de até vinte palavras, parágrafo de contexto e parágrafo de evidências, limites e convite. Troque abstrações por verbos e cenas. Teste se a frase descreve escolha real ou valor que qualquer organização reivindicaria. Evite empilhar missão, visão e adjetivos numa sentença impossível de lembrar.\n\nClareza não exige apagar conflito ou converter causa complexa em solução instantânea. Reconheça que mudança depende de colaboração e que o alcance é limitado. Leia para alguém que não conhece o trabalho e peça que repita o entendido. Compare interpretação e intenção, ajuste ambiguidades e preserve versão anterior. A mensagem serve quando orienta escolhas entre exemplos, canais e convites, não quando é apenas texto bonito. Uma mensagem também tem silêncio: aquilo que decide não afirmar. Identifique uma promessa sedutora que será recusada porque não há capacidade ou evidência suficiente. Essa renúncia protege confiança e ajuda colaboradores a reconhecerem o sentido do trabalho mesmo quando o canal exige uma forma breve. Revise também o verbo principal antes de publicar.",
+      "activity": "Em 25 minutos, escreva cinco mensagens de até vinte palavras. Elimine as que não nomeiam prática ou público. Expanda a escolhida em dois parágrafos e teste com uma pessoa. Produto: três camadas e nota de revisão.",
+      "book_prompt": "No registro 3 do seu Book, apresente cinco tentativas, critérios de escolha e reação de leitor sem contexto. Registre compreensão, ambiguidades e limites. Decida a versão provisória, justifique e indique o próximo passo para adaptá-la a dois canais sem alterar o compromisso.",
+      "quiz": {
+        "question": "Qual é a função principal de mensagem central?",
+        "options": [
+          "Produzir frase impactante, mesmo que a prática ainda não exista.",
+          "Manter núcleo de sentido reconhecível ao adaptar a narrativa a contextos.",
+          "Substituir evidências, escuta e limites por uma declaração memorável.",
+          "Reunir todos os detalhes institucionais em um único parágrafo definitivo."
+        ],
+        "answer_index": 1,
+        "explanation": "A função correta é preservar compromisso e sentido enquanto exemplos e formatos mudam. As outras exigem excesso, aceitam promessa sem prática ou tratam impacto verbal como substituto de evidência."
+      },
+      "references": []
+    },
+    {
+      "number": 4,
+      "title": "Histórias com consentimento",
+      "outcome": "Protocolo de seleção e uso de histórias que protege autoria, contexto, consentimento, privacidade e retirada.",
+      "lesson": "Histórias aproximam pessoas de uma missão porque mostram situações, escolhas e consequências. Mas uma pessoa não é prova, personagem ou propriedade da instituição. Pergunte quem pode narrar, que partes são necessárias, quem pode ser identificado e quais riscos surgem fora do contexto original. A melhor história nem sempre é a mais dramática; pode ser a que explica uma prática sem expor alguém.\n\nConsentimento responsável é específico, informado e proporcional ao uso. Explique finalidade, canais, período, edição, identificação e como pedir retirada quando viável. Não condicione benefício essencial à autorização de divulgação. Dê espaço para recusa e registre apenas o necessário. Crianças, pessoas vulneráveis e relatos sobre saúde, origem ou crença exigem cuidado adicional; este curso não substitui orientação especializada.\n\nA LGPD trata de finalidade, transparência e consentimento específico em hipóteses determinadas; não basta dizer que um relato foi público ou que houve concordância vaga. Aplique minimização, retire detalhes desnecessários, devolva texto para revisão quando seguro, reconheça autoria e registre limites. Se a pessoa mudar de ideia, não pressione. Narrativa ética torna riscos e responsabilidades visíveis. Antes de arquivar a ficha, pergunte se a pessoa teria poder real para dizer não e se compreenderia usos futuros. Quando a resposta for incerta, substitua o caso por composição anonimizada ou exemplo fictício. A proteção não é obstáculo à narrativa; é parte do compromisso que a narrativa pretende comunicar.",
+      "activity": "Em 35 minutos, preencha ficha de uma história: finalidade, público, identificadores, riscos, partes indispensáveis, consentimento e retirada. Reescreva minimizando detalhes. Produto: ficha e versão editada.",
+      "book_prompt": "No registro 4 do seu Book, selecione história autorizada ou caso fictício. Registre autoria, finalidade, evidência, riscos, dados minimizados e retirada. Decida se deve usar, justifique e descreva o próximo passo de consentimento ou substituição segura.",
+      "quiz": {
+        "question": "Qual prática é adequada ao usar história de uma pessoa?",
+        "options": [
+          "Pedir autorização genérica e preservar todos os detalhes.",
+          "Escolher a parte dramática e editar a fala para reforçar mensagem.",
+          "Explicar finalidade, minimizar dados e respeitar recusa ou retirada.",
+          "Publicar porque foi contada uma vez em espaço público."
+        ],
+        "answer_index": 2,
+        "explanation": "A prática correta combina finalidade clara, redução de exposição e respeito à autonomia. As demais confundem publicidade com autorização, aceitam consentimento vago ou priorizam impacto sobre autoria e segurança."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Referência oficial sobre finalidade, transparência e consentimento específico; uso educativo, sem assessoria jurídica."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Linguagem e voz",
+      "outcome": "Guia breve de voz institucional com escolhas de tom, vocabulário, acessibilidade e limites de representação.",
+      "lesson": "Voz é o padrão de escolhas que torna uma instituição reconhecível sem fingir personalidade humana onde ela não existe. Ela aparece em verbos, ritmo, grau de certeza, tratamento do público, relação com conflito e disposição para explicar limites. Tom é a variação dessa voz conforme situação: uma convocação pode ser calorosa e direta; um aviso sobre mudança de acesso precisa ser preciso e transparente. Ter voz não significa usar sempre as mesmas palavras ou adotar intimidade artificial.\n\nConstrua um pequeno guia com três pares de escolha. Por exemplo: concreto em vez de grandioso; convidativo em vez de impositivo; firme sobre direitos em vez de paternalista. Liste termos preferidos e evitados, explique por quê e crie exemplos antes e depois. Verifique acessibilidade: frases com sujeito claro, siglas explicadas, contraste e alternativas quando o canal exigir. Não use simplicidade como desculpa para apagar conhecimento local, conflito ou diferença. Uma linguagem inclusiva também precisa considerar quem é nomeado, quem fica invisível e quem é colocado como problema.\n\nTeste a voz em situações que exigem coragem, como reconhecer erro, negar uma expectativa impossível ou comunicar uma decisão difícil. Se a voz só funciona em celebração, ela é decoração. Peça a pessoas de contextos diferentes que identifiquem o que a mensagem promete e como ela as trata. Preserve divergências em vez de buscar uma uniformidade neutra. O guia deve ser uma ferramenta de discernimento: ajuda a revisar textos, mas não substitui escuta, conhecimento do contexto nem responsabilidade de quem assina a mensagem.",
+      "activity": "Em 30 minutos, escreva um guia de voz com cinco escolhas preferidas, cinco termos a evitar e três pares antes/depois. Adapte a mensagem central para convite, limite e reconhecimento de erro. Peça a duas pessoas que descrevam o tom percebido e anote diferenças. Produto: guia de uma página com regra de revisão e uma pergunta de acessibilidade.",
+      "book_prompt": "No registro 5 do seu Book, documente as escolhas de voz que melhor expressam sua identidade, incluindo vocabulário, tom, acessibilidade e situações difíceis. Compare três versões antes/depois, registre reações de leitores e evidências de compreensão ou desconforto. Decida quais regras entram no guia provisório e defina o próximo passo para revisá-lo com alguém afetado pela linguagem.",
+      "quiz": {
+        "question": "Como diferenciar voz institucional de tom?",
+        "options": [
+          "Voz é um slogan fixo; tom é o conjunto de valores da organização.",
+          "Voz depende apenas de identidade visual; tom depende apenas do canal.",
+          "Voz e tom são sinônimos e devem permanecer idênticos em qualquer contexto.",
+          "Voz é o padrão de escolhas; tom varia conforme situação e relação."
+        ],
+        "answer_index": 3,
+        "explanation": "A distinção correta preserva uma identidade verbal reconhecível e permite adaptações responsáveis de situação, relação e finalidade. As demais confundem linguagem com slogan, reduzem tom a canal ou eliminam a variação necessária para comunicar com cuidado."
+      },
+      "references": []
+    },
+    {
+      "number": 6,
+      "title": "Coerência entre frentes",
+      "outcome": "Mapa de coerência entre missão, programas, parcerias, presença pública e práticas de sustentabilidade institucional.",
+      "lesson": "Coerência não é repetir a mesma frase em todos os lugares. É conseguir explicar como diferentes frentes expressam o mesmo compromisso, inclusive quando têm públicos, recursos e formatos distintos. Uma organização pode oferecer formação, manter um arquivo, fazer incidência e buscar financiamento; cada frente terá linguagem própria, mas não deveria negar a promessa central. O mapa de coerência torna visíveis conexões e tensões entre discurso, experiência e decisão.\n\nMonte uma matriz com colunas para compromisso, frente de atuação, público, prática observável, evidência, dependência e tensão. Se a instituição fala em participação, procure onde pessoas participam de fato e quem decide o quê. Se fala em acesso, observe preço, horário, barreiras digitais, localização e condições de acolhimento. Sustentabilidade institucional entra como capacidade de manter o compromisso sem exaurir pessoas, apropriar-se de histórias ou depender de uma promessa que não consegue cumprir. Não é plano operacional nem orçamento; é honestidade sobre condições de continuidade.\n\nQuando houver incoerência, não maquie o texto para parecer alinhado. Escolha uma de três respostas: corrigir a prática, delimitar a promessa ou reconhecer publicamente uma transição. Priorize o que afeta direitos, segurança e confiança. Uma parceria pode trazer recursos e também tensionar valores; a narrativa precisa nomear critérios de escolha, não apenas celebrar apoio. Consulte quem vive a frente avaliada, registre discordâncias e defina uma revisão. A coerência madura admite que a instituição está em processo e transforma essa admissão em compromisso verificável.",
+      "activity": "Em 35 minutos, escolha quatro frentes reais e preencha uma matriz de coerência com compromisso, público, prática, evidência, dependência e tensão. Marque cada relação como sustentada, incerta ou contraditória. Para uma contradição, escreva três respostas possíveis e escolha a que protege melhor o compromisso. Produto: matriz e decisão de ajuste ou delimitação da promessa.",
+      "book_prompt": "No registro 6 do seu Book, compare quatro frentes de atuação com a identidade e a promessa formuladas. Traga evidências de práticas, públicos, dependências, tensões e condições de sustentabilidade; registre pelo menos uma divergência real. Decida se corrigirá prática, delimitará promessa ou comunicará transição, justifique com contexto e defina o próximo passo e critério de revisão.",
+      "quiz": {
+        "question": "Qual atitude demonstra coerência narrativa madura?",
+        "options": [
+          "Comparar compromisso e prática, reconhecer lacunas e ajustar ação ou promessa.",
+          "Ocultar tensões internas para preservar uma imagem pública uniforme.",
+          "Escolher apenas a frente mais bem-sucedida para representar toda a instituição.",
+          "Repetir a promessa em todas as frentes, mesmo quando a prática diverge."
+        ],
+        "answer_index": 0,
+        "explanation": "A atitude correta confronta discurso e experiência, tornando lacunas visíveis e escolhendo um ajuste responsável. As demais confundem coerência com repetição, ocultam informação relevante ou usam um recorte favorável para representar o todo."
+      },
+      "references": [
+        {
+          "label": "Guia orientativo da ANPD sobre segurança da informação para agentes de tratamento de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Guia e checklist oficiais lembram que práticas proporcionais de segurança e proteção devem acompanhar o tratamento de dados em iniciativas de menor porte."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Manifesto narrativo",
+      "outcome": "Manifesto narrativo revisável que integra identidade, público, mensagem, histórias, voz, coerência e sustentabilidade institucional.",
+      "lesson": "Um manifesto narrativo não é uma declaração grandiosa sobre o futuro nem um texto para encerrar perguntas. É um documento de orientação pública: explica de onde a iniciativa fala, que compromisso assume, com quem deseja construir, quais práticas sustentam a promessa e quais limites ainda existem. Sua força vem da combinação entre convicção e verificabilidade. O leitor deve conseguir encontrar uma situação concreta, uma escolha, uma responsabilidade e um convite, não apenas adjetivos inspiradores.\n\nOrganize o manifesto em movimentos curtos. Comece pelo contexto e pelo problema como pessoas envolvidas o nomeiam; declare a identidade e a mensagem central; apresente duas histórias ou cenas com consentimento ou anonimização; explique práticas e voz; reconheça uma tensão; e finalize com convite, limite e próximo passo. Não use uma história para falar por um grupo inteiro. Dê crédito, restitua contexto e diga quando uma experiência não pode ser generalizada. Se o documento falar de dados, cuidado, saúde, direitos ou vulnerabilidade, revise com referência pública pertinente e apoio especializado quando necessário.\n\nAntes de publicar, faça três leituras: factual, ética e de recepção. Na factual, cada afirmação importante encontra evidência ou é marcada como intenção. Na ética, pessoas identificáveis, consentimentos, riscos e retiradas foram considerados. Na recepção, leitores de contextos diferentes conseguem dizer o que a iniciativa faz, para quem e com que limites. Defina uma data ou condição de revisão. Um manifesto sustentável não promete permanência absoluta; promete atenção continuada, prestação de contas e abertura para alterar a narrativa quando práticas e relações mudarem.",
+      "activity": "Em 35 minutos, escreva um manifesto de 500 a 800 palavras usando os seis registros anteriores. Inclua contexto, identidade, público prioritário, mensagem central, uma história consentida ou fictícia, escolhas de voz, uma tensão, práticas de coerência, limite e convite. Faça as três leituras factual, ética e de recepção. Produto: manifesto datado com lista de três revisões necessárias.",
+      "book_prompt": "No registro 7 do seu Book, integre os seis registros em um manifesto narrativo provisório. Inclua contexto, evidências, decisões, consentimentos ou anonimização, linguagem, tensões entre frentes, condições de sustentabilidade e um convite limitado. Registre quais leitores revisarão o texto, que evidência ainda falta, a decisão de publicar ou revisar e o próximo passo com data ou critério de revisão.",
+      "quiz": {
+        "question": "O que torna um manifesto narrativo responsável e revisável?",
+        "options": [
+          "Grande quantidade de histórias para provar impacto em qualquer contexto social.",
+          "Integração de compromisso, evidências, autoria, limites, convite e revisão futura.",
+          "Texto definitivo que substitui escuta, prática institucional e prestação de contas.",
+          "Convicção forte, linguagem inspiradora e nenhuma menção a limites ou dúvidas."
+        ],
+        "answer_index": 1,
+        "explanation": "A alternativa correta integra sentido e responsabilidade: mostra evidências, protege autoria, declara limites, convida sem impor e prevê revisão. As demais valorizam inspiração sem transparência, quantidade sem contexto ou um texto fechado que dispensaria prática e escuta."
+      },
+      "references": []
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: manifesto narrativo integrado",
+    "challenge": "Use os sete registros do Book para produzir um manifesto narrativo aplicável a uma iniciativa, coletivo ou frente institucional real. Conecte identidade e promessa honesta, público e contexto, mensagem central, histórias com consentimento, voz, coerência entre frentes e sustentabilidade institucional. Diferencie evidência, interpretação e aspiração; reconheça tensões e limites; não apresente o texto como assessoria jurídica, financeira ou diagnóstico.",
+    "deliverable": "Entregue um manifesto narrativo datado de 2 a 4 páginas, com resposta principal de no mínimo 150 caracteres, integrando os sete registros: identidade e promessa; público e contexto; mensagem central; história autorizada, anonimizada ou fictícia; guia de voz; mapa de coerência; e manifesto revisável. Inclua ao menos quatro evidências concretas, uma tensão institucional, limites explícitos, decisão de publicação ou revisão e próximo passo. Acrescente uma justificativa separada de no mínimo 80 caracteres explicando por que a narrativa é proporcional às evidências, aos consentimentos e às condições de sustentabilidade.",
+    "rubric": [
+      "Integração e evidência: conecta os sete registros, distingue fatos, interpretações e aspirações e formula promessa e mensagem adequadas ao público e contexto.",
+      "Cuidado e responsabilidade: trata histórias, autoria, consentimento, privacidade, voz e tensões institucionais com limites concretos, sem promessas indevidas.",
+      "Aplicação e revisão: transforma a narrativa em decisão, convite e próximo passo verificáveis, explicita condições de sustentabilidade e define quando novas evidências poderão alterar o manifesto."
+    ]
+  }
+}

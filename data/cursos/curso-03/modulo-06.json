@@ -1,0 +1,28 @@
+{
+  "number": 6,
+  "title": "Limites e efeitos indesejados",
+  "outcome": "Análise de benefícios, custos, riscos e efeitos sobre terceiros, com limites de promessa, alertas e autoridade de pausa.",
+  "lesson": "Nenhuma intervenção é boa apenas porque alcança um resultado desejado. Toda missão opera em sistemas e pode criar efeitos indesejados: deslocar trabalho invisível, aumentar dependência, expor histórias, reforçar estigmas, consumir recursos de um serviço público ou excluir quem não se encaixa no desenho. Limite é o contorno da promessa e da responsabilidade: o que a missão não afirma produzir, não pode controlar ou não deve fazer. Declarar limites protege expectativas e abre espaço para encaminhar necessidades que estão fora do escopo.\n\nFaça uma análise de efeitos em quatro campos: benefícios pretendidos, custos ou riscos para participantes, efeitos sobre terceiros e consequências institucionais. Pergunte quem ganha, quem paga, quem decide e quem pode contestar. Um projeto de comunicação pode dar visibilidade a uma causa e, ao mesmo tempo, revelar a identidade de pessoas vulneráveis. Uma plataforma de inscrições pode facilitar acesso e criar uma base de dados excessiva. Para cada risco plausível, escolha prevenção, mitigação, transferência responsável ou não realização; não transforme toda preocupação em certeza, mas também não espere um dano ocorrer para reconhecê-lo.\n\nDefina sinais de alerta e autoridade de pausa. Uma missão sustentável deve aceitar feedback negativo, registrar incidentes sem culpabilizar automaticamente indivíduos e explicar o que fará com a informação. Limites devem ser revisados quando o contexto muda ou quando novos públicos são afetados. A análise não é uma matriz burocrática para encerrar debate; é uma prática de humildade institucional. Ela pergunta se o resultado ainda merece ser buscado daquele modo, e se existe uma alternativa que preserve mais autonomia, privacidade, equidade e continuidade.",
+  "activity": "Em 30 minutos, analise uma missão em quatro campos: benefícios, custos para participantes, efeitos sobre terceiros e consequências institucionais. Produto: matriz de riscos com prevenção, mitigação, sinal de alerta e decisão de não realizar quando necessário.",
+  "book_prompt": "No registro 6 do seu Book, examine benefícios, custos, terceiros e instituição, identificando dois efeitos indesejados plausíveis. Registre evidência, decisão de prevenir ou mitigar, próximo passo, limite da promessa e sinal que acionará pausa ou encerramento.",
+  "quiz": {
+    "question": "O que caracteriza uma análise responsável de efeitos indesejados?",
+    "options": [
+      "Listar riscos apenas para cumprir documentação, sem alterar a decisão da missão.",
+      "Assumir que um benefício comprovado compensa qualquer custo distribuído.",
+      "Evitar críticas públicas para proteger a reputação e a continuidade institucional.",
+      "Perguntar quem ganha, quem arca com custos e quais respostas podem interromper danos."
+    ],
+    "answer_index": 3,
+    "explanation": "A análise responsável distribui atenção entre benefícios, encargos, terceiros e mecanismos de pausa, podendo alterar ou encerrar a estratégia. As demais tratam riscos como burocracia, justificam qualquer custo ou silenciam contestação."
+  },
+  "references": [
+    {
+      "label": "Objetivos de Desenvolvimento Sustentável (Nações Unidas Brasil)",
+      "url": "https://brasil.un.org/pt-br/sdgs",
+      "description": "Referência pública da ONU para relacionar impactos sociais, ambientais e institucionais a objetivos de desenvolvimento sustentável."
+    }
+  ],
+  "course_id": "curso-03",
+  "course_title": "Transformação e Impacto da Missão"
+}

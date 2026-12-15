@@ -1,0 +1,33 @@
+{
+  "number": 3,
+  "title": "Ambiente seguro e participação: condições para pertencer",
+  "outcome": "Diagnóstico participativo de barreiras, acessibilidade, privacidade e formas variadas de participação, com medidas de cuidado proporcionais.",
+  "lesson": "Participação não se resume a estar presente. Uma pessoa pode comparecer e ainda não conseguir falar, discordar, compreender o vocabulário, proteger sua privacidade ou influenciar decisões. Ambiente seguro é condição construída e revisável, não promessa de desconforto zero. Ele combina previsibilidade, acolhimento de diferenças, canais de escuta, limites para exposição e resposta a comportamentos que ameacem dignidade. Segurança física, emocional, digital e relacional podem exigir medidas distintas.\n\nPergunte quem pode ficar de fora por horário, transporte, deficiência, idioma, conectividade, cuidado de dependentes, receio de retaliação ou falta de familiaridade. Ofereça fala, texto, áudio, consulta individual ou participação anônima quando possível. Explique quem verá registros, por quanto tempo e para qual finalidade. Ao coletar nomes, relatos ou imagens, reduza a coleta e proteja o acesso; a LGPD estabelece finalidade, necessidade, transparência e segurança, mas a aplicação concreta pode exigir orientação especializada.\n\nSegurança não significa eliminar conflito. Significa que discordâncias ocorrem sem humilhação, ameaça ou exposição indevida, com caminho para interromper dinâmica prejudicial. Combine sinal de pausa, pessoa de referência e procedimento para preocupação. Não prometa sigilo absoluto se não puder garanti-lo. Teste uma melhoria, como pauta antecipada ou formulário acessível, e verifique quem participou, quem faltou e que custos surgiram. Revise com participantes, sem tornar vulnerabilidade um requisito de pertencimento.\n\nUma prática simples é publicar antes do encontro uma nota de acessibilidade e perguntar, sem exigir justificativa, quais condições ajudariam. Depois do encontro, devolva uma síntese que diferencie participação de consentimento para publicação. Assim, o grupo aprende que inclusão inclui poder permanecer anônimo, mudar de ideia e deixar uma atividade sem perder dignidade.",
+  "activity": "Em 30 minutos, analise uma atividade em acesso, voz, privacidade e resposta a danos. Liste oito barreiras, reúna uma evidência de pessoa afetada e proponha três medidas simples e uma estrutural. Produto: plano de participação com canais, responsável, limite de exposição e pergunta de revisão.",
+  "book_prompt": "No registro 3 do seu Book, descreva atividade, evidências de acesso, voz, privacidade e resposta a danos, incluindo ausências. Decida testar uma medida, explique proteção de dados e dignidade sem prometer sigilo absoluto e indique próximo passo, responsável, prazo e evidência de revisão.",
+  "quiz": {
+    "question": "Qual desenho favorece participação segura e significativa?",
+    "options": [
+      "Oferecer canais variados, limites de exposição, escuta e resposta a danos.",
+      "Oferecer um único canal, pois alternativas reduzem eficiência.",
+      "Definir silêncio para evitar toda discordância durante encontros.",
+      "Exigir fala pública para demonstrar compromisso com o grupo."
+    ],
+    "answer_index": 0,
+    "explanation": "A alternativa correta reconhece barreiras diferentes e combina acesso, escolha, privacidade e responsabilização. As demais confundem participação com exposição, tratam diversidade como ineficiência ou tentam eliminar discordâncias em vez de criar condições para atravessá-las."
+  },
+  "references": [
+    {
+      "label": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "description": "Texto oficial sobre finalidade, necessidade, transparência, segurança e direitos no tratamento de dados pessoais."
+    },
+    {
+      "label": "Guia da ANPD sobre segurança para agentes de pequeno porte",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Orientações oficiais de segurança da informação e boas práticas para operações de pequeno porte."
+    }
+  ],
+  "course_id": "curso-07",
+  "course_title": "Comunidade, Redes e Parcerias de Missão"
+}

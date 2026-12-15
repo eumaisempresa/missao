@@ -1,0 +1,183 @@
+{
+  "course_id": "curso-05",
+  "slug": "repertorio-curadoria-e-etica-do-conteudo",
+  "title": "Repertório, Curadoria e Ética do Conteúdo",
+  "summary": "Um percurso prático para transformar perguntas em repertório confiável, contextualizado e responsável. O curso acompanha a seleção de fontes, checagem, direitos autorais, privacidade, consentimento, inteligência artificial e revisão humana até a criação de uma política de curadoria aplicável à sustentabilidade institucional.",
+  "objective": "Ao final, produzir um dossiê de curadoria de conteúdo com pergunta delimitada, fontes avaliadas, checagens documentadas, contexto, decisões sobre direitos autorais, privacidade e consentimento, registro de uso de inteligência artificial, revisão humana e uma política institucional curta de curadoria.",
+  "estimated_workload_hours": 9,
+  "modules": [
+    {
+      "number": 1,
+      "title": "Perguntas e lacunas: antes de procurar, delimitar",
+      "outcome": "Transformar uma intenção ampla de conteúdo em pergunta delimitada, público, escopo, termos de busca e lacunas explicitamente registradas.",
+      "lesson": "Curadoria começa antes da busca. Quando alguém decide produzir um texto sobre “sustentabilidade”, “memória institucional” ou “educação”, ainda não existe uma pergunta suficientemente delimitada. Há um campo de possibilidades, com públicos, finalidades e riscos diferentes. Uma pergunta operacional explicita quem precisa saber o quê, para qual decisão ou compreensão, em qual contexto e até onde a resposta deve ir. “Quais práticas de preservação de memória são viáveis para um arquivo comunitário sem expor dados pessoais?” orienta uma busca muito diferente de “o que é memória?”. A delimitação não empobrece o repertório; ela evita acumular links sem critério.\n\n\n\nUse um quadro com cinco elementos: pergunta principal, público afetado, finalidade do conteúdo, termos e sinônimos, e o que ainda não se sabe. Inclua também uma hipótese inicial, marcada como hipótese, e um limite de escopo. A hipótese ajuda a procurar evidência que confirme ou contrarie uma expectativa, mas não deve virar conclusão antecipada. Registre vocabulário alternativo, inclusive termos usados por grupos diferentes; isso reduz o risco de pesquisar apenas com a linguagem de quem já domina o tema. Quando a pergunta envolver pessoas, cultura, território ou vulnerabilidade, acrescente quais danos poderiam resultar de uma resposta simplista.\n\n\n\nUma lacuna não é um fracasso da pesquisa. É uma informação sobre o que ainda não foi localizado, medido ou compreendido. Diferencie “não encontrei” de “não existe evidência” e “não tenho competência para concluir”. A decisão de publicar pode ser adiada, estreitada ou assumida como exploratória. Na prática, escolha uma pergunta real de um conteúdo futuro, produza três versões mais específicas e compare o que cada uma permitiria afirmar. Evite usar esta etapa para planejar calendário, produtividade ou negócio; o foco é a responsabilidade intelectual e institucional do que será compartilhado. Uma boa delimitação já antecipa qual evidência seria suficiente, insuficiente ou contraditória.",
+      "activity": "Em 30 minutos, escolha um tema institucional real e preencha um mapa com pergunta principal, público, finalidade, contexto, seis termos ou sinônimos, hipótese inicial, limite de escopo e pelo menos três lacunas. Reescreva a pergunta em três níveis de especificidade e selecione uma versão final. Produto observável: uma folha de escopo com justificativa da escolha e riscos de uma resposta simplista.",
+      "book_prompt": "No registro 1 do seu Book, documente uma pergunta real de conteúdo, o público afetado, a finalidade, o contexto, termos de busca, hipótese inicial, limite de escopo e lacunas ainda abertas. Compare três formulações e explique qual decisão de delimitação você tomou, qual evidência pretende procurar e qual será o próximo passo concreto para testar ou revisar a pergunta.",
+      "quiz": {
+        "question": "Qual formulação transforma melhor um tema amplo em pergunta de curadoria investigável?",
+        "options": [
+          "Quais práticas de preservação de memória reduzem exposição de dados em arquivos comunitários?",
+          "O que toda instituição deveria saber sobre memória e sustentabilidade?",
+          "Como produzir conteúdo interessante sobre arquivos, pessoas e histórias?",
+          "Por que a memória institucional é sempre essencial para qualquer projeto? em qualquer situação semelhante"
+        ],
+        "answer_index": 0,
+        "explanation": "A formulação delimita objeto, contexto e aspecto a investigar, permitindo buscar evidências e reconhecer limites. As demais permanecem genéricas, pressupõem uma conclusão ou usam critérios vagos que não orientam uma checagem responsável."
+      },
+      "references": []
+    },
+    {
+      "number": 2,
+      "title": "Fontes confiáveis: origem, autoridade e finalidade",
+      "outcome": "Montar uma hierarquia contextual de fontes, registrar autoria e finalidade e justificar por que cada fonte é adequada ao tipo de afirmação.",
+      "lesson": "Fonte confiável não é sinônimo de fonte famosa, recente ou alinhada ao que você já pensa. Confiabilidade depende da pergunta e da afirmação que se quer sustentar. Uma lei é fonte primária para o texto legal; não necessariamente explica suas consequências sociais. Uma pesquisa acadêmica pode discutir evidências, mas talvez não descreva a versão atual de uma política pública. Uma organização comunitária pode oferecer conhecimento situado que não aparece em um relatório nacional. Curadoria madura identifica o papel de cada fonte em vez de ordenar tudo em uma escala única.\n\n\n\nPara cada item, registre autoria ou instituição, data, método ou base apresentada, finalidade, público, vínculos relevantes, escopo geográfico e possibilidade de verificação. Diferencie fonte primária, síntese especializada, reportagem, depoimento, dado administrativo e comentário. A ausência de uma informação não prova que a fonte seja falsa, mas reduz o que você pode afirmar com segurança. Compare duas fontes independentes e procure convergências, divergências e silêncios. Uma página que apenas repete números sem metodologia pode ser pista de busca, não evidência final.\n\n\n\nTambém examine a linguagem. Promessas absolutas, números sem denominador, apelos à urgência e citações sem acesso ao original são sinais para desacelerar. Não descarte automaticamente uma fonte por ter linguagem simples, nem aceite automaticamente uma fonte institucional: órgãos e entidades também possuem escopo, interesses e limites. Quando a informação for sensível, prefira documentos oficiais e fontes especializadas, cite a data de consulta e escreva a conclusão na mesma escala da evidência. O objetivo não é criar uma bibliografia ornamental, mas uma trilha que outra pessoa consiga auditar. Na atividade, construa uma matriz curta e classifique cada fonte por função, não por prestígio abstrato.",
+      "activity": "Em 30 minutos, reúna quatro fontes sobre a pergunta do módulo 1: uma primária, uma síntese especializada, uma fonte situada e uma fonte inicialmente encontrada em busca aberta. Para cada uma, registre autoria, data, finalidade, evidência apresentada, limites e função no conteúdo. Produto observável: matriz comparativa e uma justificativa de quais fontes sustentam quais afirmações.",
+      "book_prompt": "No registro 2 do seu Book, avalie quatro fontes ligadas à pergunta delimitada: identifique origem, autoria, data, finalidade, método ou evidência, escopo e limites. Registre uma convergência, uma divergência e uma lacuna entre elas; tome a decisão de incluir, excluir ou usar cada fonte como pista, justifique-a e indique o próximo passo de verificação.",
+      "quiz": {
+        "question": "Qual prática avalia uma fonte de modo mais responsável para uma afirmação específica?",
+        "options": [
+          "Preferir sempre a página mais compartilhada e com maior número de comentários.",
+          "Verificar autoria, finalidade, método, data, escopo e possibilidade de conferência.",
+          "Escolher a fonte mais recente, mesmo que não apresente dados ou contexto.",
+          "Usar apenas instituições conhecidas para evitar qualquer perspectiva situada."
+        ],
+        "answer_index": 1,
+        "explanation": "A avaliação precisa combinar origem, propósito, evidência, recorte e possibilidade de conferência; popularidade, novidade isolada ou prestígio institucional não bastam. As outras práticas eliminam critérios importantes ou confundem visibilidade com adequação."
+      },
+      "references": []
+    },
+    {
+      "number": 3,
+      "title": "Checagem e contexto: o que a evidência realmente permite dizer",
+      "outcome": "Checar afirmações, rastrear números e contextualizar recortes, distinguindo fato, inferência, opinião e incerteza antes da publicação.",
+      "lesson": "Checar não é apenas procurar uma segunda página que repita a primeira. É decompor a frase em afirmações menores e perguntar que tipo de evidência poderia sustentá-las. “A iniciativa cresceu 40%” exige saber 40% de quê, em qual período, segundo qual base e com que comparação. “Causou melhoria” exige um desenho de investigação muito mais forte do que uma associação temporal. Separe fato documentado, interpretação, hipótese, opinião e ausência de informação. Essa separação muda o verbo: “o relatório registra”, “os dados sugerem”, “não foi possível determinar”.\n\n\n\nUse uma ficha de checagem com afirmação, fonte original, trecho ou dado, data, unidade de análise, denominador, recorte e conclusão autorizada. Tente encontrar o documento primário, leia além do título e procure notas metodológicas, definições e limitações. Em imagens e gráficos, confira legenda, escala, edição e data. Em depoimentos, preserve que se trata de experiência relatada, não de medida universal. Contexto inclui o que foi omitido: população não observada, comparação indisponível, mudança de definição ou condição que não se repete.\n\n\n\nA checagem também é ética porque um erro bem formatado pode circular por anos e afetar reputações, decisões e memória institucional. Se duas fontes divergem, não esconda a divergência para parecer seguro; explique o motivo possível e reduza o alcance da frase. Se a correção ocorrer depois da publicação, registre o que foi alterado e por quê, conforme a prática institucional aplicável. Não transforme este método em investigação sobre pessoas privadas nem publique dados identificáveis para “provar” um ponto. A aplicação consiste em desmontar uma frase tentadora, localizar a fonte primária e reescrever a conclusão com a força proporcional à evidência.",
+      "activity": "Em 30 minutos, selecione uma afirmação numérica ou causal de um conteúdo público. Quebre-a em subafirmações, localize a fonte original, confira período, unidade, denominador, método e limitações, e reescreva a frase em uma versão comprovada e outra explicitamente incerta. Produto observável: ficha de checagem com trilha de evidências e decisão de publicar, ajustar ou retirar.",
+      "book_prompt": "No registro 3 do seu Book, escolha uma afirmação relevante, decomponha-a e registre fonte original, trecho ou dado, data, unidade, denominador, recorte, limitações e conclusão permitida. Documente uma divergência ou lacuna, decida se reduzirá, corrigirá ou retirará a frase e indique o próximo passo e o critério que faria você revisá-la.",
+      "quiz": {
+        "question": "Qual reescrita respeita melhor a diferença entre associação e causalidade?",
+        "options": [
+          "O resultado prova que a metodologia funciona para qualquer grupo e contexto.",
+          "A ação elevou o indicador, pois a melhora apareceu logo depois da implementação.",
+          "Após a ação, o indicador subiu; os dados disponíveis não isolam a causa da mudança.",
+          "Como não há números contrários, é seguro afirmar que a ação foi decisiva."
+        ],
+        "answer_index": 2,
+        "explanation": "A frase registra a sequência observada e declara que os dados não permitem atribuir causa isolada. As demais transformam proximidade temporal ou ausência de dado contrário em prova causal e generalização ampla."
+      },
+      "references": []
+    },
+    {
+      "number": 4,
+      "title": "Direitos autorais: usar, citar e transformar com responsabilidade",
+      "outcome": "Distinguir autoria, licença, citação, paráfrase e reprodução, mantendo registro de origem e escolhendo usos proporcionais ao propósito.",
+      "lesson": "Encontrar uma imagem, um parágrafo, uma música ou um gráfico na internet não significa que o material esteja livre para qualquer uso. Direitos autorais envolvem dimensões morais e patrimoniais, e a regra prática é verificar titularidade, licença, finalidade, extensão e condições de atribuição antes de incorporar uma obra. Copiar não é a única forma de uso: adaptar, recortar, traduzir, sincronizar com vídeo ou disponibilizar publicamente também pode demandar análise. A compra de um exemplar, por si só, não equivale à aquisição dos direitos de exploração.\n\n\n\nCitação responsável identifica autor e origem, utiliza apenas o trecho necessário para estudo, crítica ou finalidade compatível e não substitui a obra citada. Paráfrase exige compreensão e reescrita genuína; trocar algumas palavras mantendo estrutura e argumento pode continuar sendo apropriação indevida. Licenças abertas não são um “vale tudo”: podem exigir atribuição, proibir uso comercial ou impedir adaptações. Domínio público também precisa ser conferido conforme a obra, a versão e o território. Guarde URL, autor, título, data de acesso, licença e alterações feitas, como parte da memória editorial.\n\n\n\nA legislação brasileira prevê hipóteses específicas de limitações e sanções, mas este curso não oferece assessoria jurídica e uma situação concreta pode exigir consulta especializada. Na dúvida, prefira produzir material próprio, pedir autorização ou substituir o recurso. Não retire créditos para deixar o layout mais limpo. Se uma fonte não informa licença, trate isso como ausência de autorização presumida, não como permissão. Na prática, escolha um recurso usado em uma peça institucional e faça uma auditoria: identifique a origem, a base de uso, a atribuição necessária, a transformação realizada e o plano caso a autorização não seja suficiente. Ética autoral protege criadores e também a credibilidade de quem publica.",
+      "activity": "Em 30 minutos, audite três recursos de um conteúdo real: uma imagem, um trecho textual e um áudio ou gráfico. Registre autor, origem, licença ou autorização, finalidade, transformação, atribuição necessária e risco residual. Produto observável: tabela de direitos e uma decisão para manter, substituir ou solicitar autorização.",
+      "book_prompt": "No registro 4 do seu Book, documente três recursos que poderiam entrar no conteúdo: autor, origem, licença ou autorização, finalidade, extensão do uso, transformação e crédito. Explique a evidência que sustenta cada uso, decida manter, substituir ou pedir permissão e registre o próximo passo, sem tratar o exercício como parecer jurídico.",
+      "quiz": {
+        "question": "Qual conduta representa melhor uma citação e um uso autoral responsável?",
+        "options": [
+          "Baixar uma imagem pública, remover a assinatura e presumir autorização por estar acessível.",
+          "Copiar o texto inteiro, acrescentar o link e considerar o crédito suficiente em qualquer finalidade.",
+          "Parafrasear trocando palavras, omitindo a fonte e chamando o argumento de criação original.",
+          "Usar trecho necessário, indicar autor e origem e não apresentar a citação como obra própria."
+        ],
+        "answer_index": 3,
+        "explanation": "A conduta limita o trecho ao propósito, preserva atribuição e distingue voz própria de material alheio. As outras confundem link com licença, paráfrase com apropriação ou acesso público com autorização de uso."
+      },
+      "references": [
+        {
+          "label": "Lei de Direitos Autorais — Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+          "description": "Texto oficial sobre direitos morais e patrimoniais, citações, limitações, licenças e consequências de usos não autorizados."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Privacidade e consentimento: pessoas não são matéria-prima",
+      "outcome": "Planejar coleta, registro e publicação de informações pessoais com finalidade definida, minimização, consentimento adequado e proteção proporcional.",
+      "lesson": "Conteúdo institucional frequentemente cruza histórias, imagens, depoimentos, listas de presença e mensagens privadas. O fato de uma informação ter chegado até você não autoriza automaticamente sua publicação. Comece pela finalidade: por que este dado é necessário, para quem, por quanto tempo e em qual canal? A minimização pede que se use apenas o que é pertinente, proporcional e não excessivo. Às vezes, uma história pode ser preservada com nome alterado, imagem não identificável, faixa etária ou descrição agregada. Anonimizar não é apenas apagar o nome se o conjunto ainda permite reidentificação.\n\n\n\nConsentimento responsável é informação clara e manifestação livre para uma finalidade determinada; não deve ser escondido em linguagem ambígua nem presumido a partir de silêncio. Explique onde o material aparecerá, por quanto tempo, quem poderá acessá-lo e se haverá compartilhamento. Ofereça recusa sem punição quando isso for possível e registre a decisão. Consentimento não elimina todos os deveres de proteção, nem torna aceitável uma exposição desnecessária. Em relações de poder, vulnerabilidade, infância, saúde, denúncia ou conflito, a liberdade de consentir pode ser limitada; reduza exposição e busque orientação apropriada.\n\n\n\nA LGPD estabelece princípios como finalidade, adequação, necessidade, transparência, segurança e não discriminação, além de hipóteses legais que não se resumem ao consentimento. Este curso não presta assessoria jurídica: a aplicação concreta depende do papel da instituição, do dado, do contexto e da legislação vigente. Faça um mapa simples de dados: categoria, origem, finalidade, acesso, retenção, descarte e risco. Antes de publicar, pergunte se a pessoa esperaria aquele uso e se existe uma alternativa menos invasiva. A ética da curadoria inclui poder dizer “não precisamos deste detalhe” e criar um processo para corrigir, retirar ou atualizar um registro quando cabível.",
+      "activity": "Em 30 minutos, escolha um depoimento, foto ou registro de evento e preencha um mapa com finalidade, dados envolvidos, base de uso, expectativa da pessoa, público, prazo, acesso, risco e alternativa minimizada. Produto observável: decisão documentada de publicar, editar, restringir ou não usar, acompanhada de uma mensagem de consentimento claro quando aplicável.",
+      "book_prompt": "No registro 5 do seu Book, analise um caso de conteúdo com pessoas: descreva finalidade, dados, origem, público, acesso, retenção, risco de reidentificação e expectativa da pessoa. Indique a evidência de consentimento ou outra base pertinente, decida minimizar, restringir, retirar ou publicar, e defina próximo passo e critério de revisão, sem oferecer conclusão jurídica.",
+      "quiz": {
+        "question": "Qual decisão aplica melhor finalidade, necessidade e consentimento responsável?",
+        "options": [
+          "Manter apenas dados necessários, explicar o uso e obter manifestação específica quando cabível.",
+          "Publicar todos os detalhes porque a pessoa participou voluntariamente da atividade.",
+          "Ocultar o nome, mas preservar local, data, imagem e contexto que permitam identificação.",
+          "Reutilizar autorização de um evento para qualquer canal, finalidade e período futuro."
+        ],
+        "answer_index": 0,
+        "explanation": "A decisão combina minimização, transparência e autorização específica quando necessária, sem tratar participação como permissão ilimitada. As demais ampliam o uso, confundem anonimização superficial com proteção ou reaproveitam consentimento fora do contexto."
+      },
+      "references": [
+        {
+          "label": "Lei Geral de Proteção de Dados Pessoais (LGPD) — Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "description": "Texto legal oficial com princípios de finalidade, adequação, necessidade, transparência, segurança, consentimento e direitos do titular."
+        },
+        {
+          "label": "Guia orientativo sobre segurança da informação — ANPD",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+          "description": "Orientações oficiais e checklist para medidas de segurança da informação e proteção de dados por agentes de pequeno porte."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Inteligência artificial e revisão humana",
+      "outcome": "Usar IA de modo transparente e limitado, protegendo dados, verificando saídas, detectando vieses e preservando responsabilidade humana editorial.",
+      "lesson": "Uma ferramenta de inteligência artificial pode resumir, sugerir títulos, comparar versões ou ajudar a encontrar perguntas, mas não é uma fonte por si só. Sua saída pode inventar referências, misturar contextos, reproduzir vieses e apresentar segurança verbal sem evidência. O primeiro cuidado é definir a tarefa e o limite: ideação, organização e revisão formal são diferentes de decidir fatos sensíveis, atribuir intenção a alguém ou publicar uma afirmação sem conferência. Registre qual ferramenta foi usada, para quê, em que data e quais partes da saída foram aproveitadas.\n\n\n\nProteja informações que não precisam ser enviadas. Não cole dados pessoais, depoimentos identificáveis, documentos confidenciais ou material protegido apenas para obter uma resposta mais conveniente. Mesmo quando uma plataforma oferece controles, a decisão de compartilhar deve considerar finalidade, necessidade, segurança e expectativas. Depois da geração, volte às fontes primárias: confira citações, números, nomes, datas, traduções e omissões. Leia o texto como editor responsável, não como aprovador automático. Uma revisão humana real precisa poder rejeitar a sugestão e explicar a decisão.\n\n\n\nA UNESCO destaca direitos humanos, transparência, responsabilidade, privacidade, não discriminação e supervisão humana como princípios para uso ético de IA. Isso não transforma uma recomendação internacional em manual jurídico ou garantia de ferramenta. No conteúdo institucional, informe o uso de IA quando isso for relevante para transparência e confiança, especialmente em imagens sintéticas, tradução, voz ou texto substancialmente gerado. Verifique acessibilidade e impacto sobre grupos pouco representados. Aplique um protocolo curto: classifique risco, minimize dados, gere apenas o necessário, confronte com fontes, faça leitura humana, registre alterações e defina quem responde pela publicação. Se a evidência não puder ser verificada, a resposta correta é não publicar aquela parte.",
+      "activity": "Em 30 minutos, use uma ferramenta de IA apenas com um tema não sensível para solicitar um resumo ou estrutura. Compare a saída com duas fontes confiáveis, marque erros, omissões, vieses e trechos sem apoio, reescreva o resultado e registre prompt, uso, revisão e decisão. Produto observável: ficha de auditoria humana com versão antes/depois.",
+      "book_prompt": "No registro 6 do seu Book, documente uma tarefa de IA de baixo risco, finalidade, ferramenta, data, dados enviados, saída aproveitada e fontes usadas na conferência. Registre pelo menos um erro, omissão ou incerteza, descreva a revisão humana, decida o que pode ser publicado e indique próximo passo e critério para interromper o uso.",
+      "quiz": {
+        "question": "Qual fluxo preserva melhor a responsabilidade humana ao usar IA em conteúdo?",
+        "options": [
+          "Pedir um texto, aceitar a fluidez da resposta e publicar sem informar a ferramenta.",
+          "Definir tarefa e limites, minimizar dados, conferir fontes, revisar e registrar decisões.",
+          "Enviar dados pessoais para obter um resultado mais contextualizado e preciso.",
+          "Usar a IA como fonte final quando a resposta trouxer citações com aparência acadêmica."
+        ],
+        "answer_index": 1,
+        "explanation": "O fluxo mantém finalidade, proteção de dados, verificação, supervisão e rastreabilidade editorial. As demais confundem fluência com verdade, ampliam exposição de dados ou tratam citações geradas como evidência automaticamente válida."
+      },
+      "references": [
+        {
+          "label": "Recommendation on the Ethics of Artificial Intelligence — UNESCO",
+          "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+          "description": "Página oficial com valores e princípios de direitos humanos, transparência, responsabilidade, supervisão humana, privacidade e não discriminação em IA."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Política de curadoria: memória, coerência e sustentabilidade institucional",
+      "outcome": "Consolidar critérios de curadoria em uma política curta, aplicável e revisável, com papéis editoriais, trilha de decisões e resposta a correções.",
+      "lesson": "Uma política de curadoria transforma boas intenções em memória institucional. Ela não precisa ser um documento burocrático extenso; precisa tornar decisões repetíveis, explicáveis e revisáveis. Comece pelo propósito: que tipo de conteúdo a instituição preserva, para quem e com quais compromissos? Em seguida, defina critérios de inclusão, exclusão, atualização, atribuição, acessibilidade, privacidade, uso de IA e tratamento de correções. Diferencie conteúdo informativo, testemunho, opinião, material histórico e comunicação de decisão. Cada categoria pode exigir revisão e linguagem diferentes.\n\n\n\nUma política útil atribui responsabilidades sem virar manual de gestão operacional. Indique quem propõe, quem verifica, quem autoriza publicação sensível e quem recebe pedidos de correção ou retirada. Crie uma ficha mínima: pergunta, fontes, data de checagem, direitos, dados pessoais, uso de IA, revisão humana, versão e decisão. A trilha não serve para punir pessoas; serve para que a instituição consiga reconstruir por que publicou algo e corrigir sem apagar a história do processo. Inclua exceções e um canal de escalonamento para riscos, sem prometer resposta universal.\n\n\n\nSustentabilidade institucional aqui significa continuidade de critérios, preservação de contexto e capacidade de aprender, não crescimento de audiência ou eficiência de equipe. Revise a política em período definido e quando houver mudança legal, tecnológica ou de finalidade. Meça qualidade por sinais coerentes com o propósito: correções registradas, fontes recuperáveis, créditos preservados, pedidos tratados e lacunas assumidas. Não use métricas de alcance para substituir responsabilidade. Uma política madura permite recusar conteúdo sensacionalista, proteger pessoas e reconhecer incerteza mesmo quando isso reduz impacto imediato. Na atividade, transforme os seis registros anteriores em uma página de princípios e um fluxo de decisão que outra pessoa consiga aplicar e contestar com argumentos.",
+      "activity": "Em 35 minutos, redija uma política de curadoria de uma página com propósito, escopo, seis critérios, ficha mínima de registro, papéis de revisão, procedimento de correção, regra para dados pessoais, regra para direitos autorais, regra para IA e data de revisão. Produto observável: política versionada com dois exemplos de aplicação e uma exceção explícita.",
+      "book_prompt": "No registro 7 do seu Book, sintetize os seis registros anteriores em uma política de curadoria: declare propósito, público, critérios, evidências exigidas, direitos, privacidade, uso de IA, revisão humana, correções e revisão periódica. Explique a decisão de cada regra, indique lacunas e riscos, e defina o próximo passo para testar a política em um conteúdo real.",
+      "quiz": {
+        "question": "O que torna uma política de curadoria institucional realmente aplicável?",
+        "options": [
+          "Uma lista de valores inspiradores sem responsáveis, registros ou procedimento de revisão.",
+          "Uma regra de publicar tudo que gerar interesse para preservar liberdade editorial.",
+          "Critérios explícitos, trilha de decisão, proteção, revisão humana e resposta a correções.",
+          "Um documento fixo que dispensa análise de contexto quando a fonte é conhecida."
+        ],
+        "answer_index": 2,
+        "explanation": "Critérios, registros, revisão e correção tornam a política praticável e auditável sem eliminar análise contextual. As demais são vagas, priorizam interesse sobre responsabilidade ou tratam uma política como regra imutável e suficiente por si só."
+      },
+      "references": []
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: dossiê de curadoria ética e política institucional",
+    "challenge": "Integre os sete registros do Book para avaliar uma proposta real de conteúdo institucional. Delimite a pergunta e as lacunas; selecione e compare fontes; cheque uma afirmação; resolva direitos autorais; avalie privacidade e consentimento; documente eventual uso de IA e revisão humana; e transforme as decisões em uma política de curadoria breve, revisável e coerente com propósito, legado e sustentabilidade institucional. Não trate a entrega como parecer jurídico, financeiro ou diagnóstico.",
+    "deliverable": "Entregue um dossiê de 3 a 5 páginas, ou equivalente digital, com resposta principal de no mínimo 150 caracteres e justificativa separada de no mínimo 80 caracteres. Integre os sete registros: pergunta e lacunas; matriz de fontes; ficha de checagem e contexto; auditoria de direitos autorais; mapa de privacidade e consentimento; protocolo de IA e revisão humana; política de curadoria. Inclua ao menos uma decisão de publicar, editar, restringir ou retirar, evidências que a sustentem, incertezas, próximo passo, versão e data de revisão. Identifique claramente quais afirmações são fatos, inferências ou hipóteses e indique o que faria você mudar de decisão.",
+    "rubric": [
+      "Evidência e contexto: delimita a pergunta, usa fontes adequadas, registra checagem e diferencia fato, inferência, hipótese e lacuna, sem extrapolar o que os materiais permitem afirmar.",
+      "Direitos e cuidado: toma decisões concretas sobre autoria, licenças, privacidade, consentimento, minimização e segurança, reconhecendo limites e evitando exposição desnecessária.",
+      "Governança e revisão: documenta uso de IA e revisão humana, propõe política aplicável com rastreabilidade, correção e data de revisão, e explicita critérios que poderiam alterar a decisão."
+    ]
+  }
+}

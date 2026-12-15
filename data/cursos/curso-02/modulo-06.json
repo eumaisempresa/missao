@@ -1,0 +1,28 @@
+{
+  "number": 6,
+  "title": "Organizar achados sem expor pessoas",
+  "outcome": "Síntese anonimizada e auditável, com rastreabilidade mínima, divergências, lacunas e proteção contra reidentificação.",
+  "lesson": "Organizar achados é transformar falas em conhecimento para decisão sem transformar pessoas em exemplos públicos. Separe registro bruto, notas e síntese. O bruto tem acesso restrito; a síntese remove nomes, contatos, imagens e combinações raras. “Única cuidadora de trigêmeos no bairro” pode identificar tanto quanto nome. Prefira padrões em conjunto, como “quatro participantes relataram conflito entre horário e cuidado”, sem fabricar consenso.\n\nUse matriz de evidência não identificável, interpretação provisória, divergência ou lacuna e implicação. Diferencie “foi observado” de “pode sugerir”. Preserve rastreabilidade por códigos protegidos apenas quando necessária para corrigir ou retirar; não publique a chave. Ausência e recusa são limites do conjunto, não prova de inexistência. Uma síntese deve mostrar como chegou à hipótese sem abrir histórias pessoais.\n\nNão use frase dramática para dar força, não misture finalidades e não atribua fala a todo grupo. Devolva resultados e revise linguagem com representantes voluntários, sem pedir que alguém autorize conclusões por todos. Se alguém reconhecer a própria fala, avalie correção ou retirada. Proteger não significa apagar conflito; significa comunicar conflito sem entregar identidade.\n\nUma boa síntese preserva também a temporalidade: informe quando as falas foram produzidas e qual mudança de contexto pode alterar o padrão. Não transforme frequência em importância automática. Antes de circular o documento, faça uma leitura de risco: quem poderia ser reconhecido, qual dano ocorreria e qual detalhe pode ser removido sem perder a decisão?",
+  "activity": "Em 35 minutos, transforme seis notas anonimizadas em matriz de achados. Retire identificadores diretos e indiretos, agrupe convergências, preserve divergência e marque lacunas. Produto: síntese de uma página, rastreabilidade protegida e teste de reidentificação.",
+  "book_prompt": "No registro 6, organize seis achados em evidência, interpretação, divergência, lacuna e implicação. Explique identificadores removidos, riscos restantes e acessos; indique decisão, validação, devolutiva e critério para corrigir ou retirar achado.",
+  "quiz": {
+    "question": "Qual síntese organiza evidências sem expor participantes?",
+    "options": [
+      "Publicar frases literais com idade e bairro para dar autenticidade. incluindo detalhes identificáveis no material público.",
+      "Escolher só convergências e omitir recusas para clareza. e descartar relatos divergentes como ruído.",
+      "Agrupar padrões, marcar incertezas, retirar identificadores e restringir acesso à fonte.",
+      "Manter todos os detalhes para leitores conferirem histórias. sem avaliar o risco de identificação indireta."
+    ],
+    "answer_index": 2,
+    "explanation": "Agrupar padrões e manter incertezas preserva valor decisório sem entregar detalhes identificáveis. As demais aumentam exposição, escondem lacunas ou confundem transparência com publicação irrestrita."
+  },
+  "references": [
+    {
+      "label": "ANPD — Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+      "description": "Material oficial com orientações, checklist e registro de operações para proteção proporcional de dados."
+    }
+  ],
+  "course_id": "curso-02",
+  "course_title": "Escuta, Públicos e Necessidades Reais"
+}
