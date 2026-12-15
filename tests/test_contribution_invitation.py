@@ -25,15 +25,34 @@ class ContributionInvitationTests(unittest.TestCase):
         self.assertIn("preparedInvitation.classList.add('hidden')", self.app)
 
     def test_contribution_and_sharing_have_equal_visual_weight(self):
-        self.assertIn("actionButton('Contribuição voluntária', 'button button-primary'", self.app)
+        self.assertIn("link('Contribuição voluntária', 'https://www.asaas.com/000/c/sn1pse2obv3fpi7w', 'button button-primary')", self.app)
         self.assertIn("actionButton('Compartilhar esta trilha', 'button button-primary'", self.app)
         self.assertIn('.contribution-actions .button{width:100%', self.css)
 
-    def test_asaas_placeholder_has_no_fake_destination_or_payment_gate(self):
-        self.assertIn('Link Asaas reservado para quando Bruno o fornecer.', self.app)
-        self.assertNotIn('https://asaas.com', self.app)
+    def test_asaas_destination_is_exact_and_has_no_payment_gate(self):
+        self.assertIn('https://www.asaas.com/000/c/sn1pse2obv3fpi7w', self.app)
         self.assertNotIn('pixKey', self.app)
         self.assertNotIn('donationRequired', self.app)
+
+
+    def test_certificate_uses_the_real_seven_module_outcomes(self):
+        import json
+        manifest = json.loads((ROOT / 'data/cursos.json').read_text(encoding='utf-8'))[0]
+        modules = [json.loads((ROOT / 'data' / path).read_text(encoding='utf-8')) for path in manifest['module_files']]
+        self.assertEqual(len(modules), 7)
+        self.assertTrue(all(module['outcome'].strip() for module in modules))
+        self.assertIn('course.modules.map((module)', self.app)
+        self.assertIn("el('p', '', module.outcome)", self.app)
+
+    def test_certificate_copy_signature_and_apps_script_reservation(self):
+        self.assertIn('Certificado de Formação em Propósito e Missão', self.app)
+        self.assertIn("assets/bruno-vieira-signature.png", self.app)
+        self.assertIn('Bruno Vieira', self.app)
+        self.assertIn('Administrador · CRA-ES 28692 · registro em 22/09/2020', self.app)
+        self.assertIn('Código de verificação: reservado para geração pelo Apps Script', self.app)
+        self.assertIn('Página de validação: reservada para o Apps Script', self.app)
+        self.assertIn('trilha de formação', self.app)
+        self.assertNotIn('verificationCode()', self.app)
 
 if __name__ == '__main__':
     unittest.main()

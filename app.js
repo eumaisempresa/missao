@@ -55,15 +55,13 @@
   }
 
   function contributionInvitation() {
-    const section = el('section', 'contribution-panel no-print');
+    const section = el('section', 'contribution-panel');
     section.setAttribute('aria-label', 'Contribuição voluntária e compartilhamento');
     section.appendChild(el('p', 'contribution-message', CONTRIBUTION_MESSAGE));
     const actions = el('div', 'contribution-actions');
-    const contribute = actionButton('Contribuição voluntária', 'button button-primary', () => {});
-    contribute.disabled = true;
-    const note = el('p', 'contribution-link-note', 'Link Asaas reservado para quando Bruno o fornecer.');
-    note.id = 'contribution-link-note';
-    contribute.setAttribute('aria-describedby', note.id);
+    const contribute = link('Contribuição voluntária', 'https://www.asaas.com/000/c/sn1pse2obv3fpi7w', 'button button-primary');
+    contribute.target = '_blank';
+    contribute.rel = 'noopener noreferrer';
     const status = el('p', 'status-line');
     status.setAttribute('role', 'status');
     const share = actionButton('Compartilhar esta trilha', 'button button-primary', async () => {
@@ -88,7 +86,7 @@
       }
     });
     actions.append(contribute, share);
-    section.append(actions, note, status);
+    section.append(actions, status);
     return section;
   }
 
@@ -611,9 +609,18 @@
     const wrap = el('div', 'certificate-wrap');
     const progress = courseProgress(course);
     const heading = el('div', 'no-print');
-    heading.append(el('p', 'eyebrow', 'EU+ MISSÃO · RECONHECIMENTO'), el('h1', '', 'Registro de conclusão'), el('p', '', `Para preparar o registro de ${course.title}, aprove os sete testes, escreva ao menos ${MIN_BOOK_CHARS} caracteres em cada atividade do Book e conclua a mini-prova com entrega de ${MIN_ASSESSMENT_CHARS} caracteres, justificativa de ${EUPlusProgress.ASSESSMENT_JUSTIFICATION_MIN_CHARS} caracteres e os três critérios marcados.`));
+    heading.append(
+      el('p', 'eyebrow', 'EU+ MISSÃO · RECONHECIMENTO'),
+      el('h1', '', 'Certificado de Formação em Propósito e Missão'),
+      el('p', '', `Para preparar o registro de ${course.title}, aprove os sete testes, escreva ao menos ${MIN_BOOK_CHARS} caracteres em cada atividade do Book e conclua a mini-prova com entrega de ${MIN_ASSESSMENT_CHARS} caracteres, justificativa de ${EUPlusProgress.ASSESSMENT_JUSTIFICATION_MIN_CHARS} caracteres e os três critérios marcados.`),
+    );
     const req = el('section', 'panel');
-    req.append(el('h2', '', 'Requisitos'), el('p', '', `${progress.modules} de 7 testes de módulo aprovados.`), el('p', '', `${progress.books} de 7 registros do Book com pelo menos ${MIN_BOOK_CHARS} caracteres.`), el('p', '', `Mini-prova escrita: ${progress.assessment ? 'concluída' : `pendente (entrega de ${MIN_ASSESSMENT_CHARS} caracteres, justificativa de ${EUPlusProgress.ASSESSMENT_JUSTIFICATION_MIN_CHARS} caracteres e três critérios marcados)`}.`));
+    req.append(
+      el('h2', '', 'Requisitos'),
+      el('p', '', `${progress.modules} de 7 testes de módulo aprovados.`),
+      el('p', '', `${progress.books} de 7 registros do Book com pelo menos ${MIN_BOOK_CHARS} caracteres.`),
+      el('p', '', `Mini-prova escrita: ${progress.assessment ? 'concluída' : `pendente (entrega de ${MIN_ASSESSMENT_CHARS} caracteres, justificativa de ${EUPlusProgress.ASSESSMENT_JUSTIFICATION_MIN_CHARS} caracteres e três critérios marcados)`}.`),
+    );
     const status = el('p', progress.complete ? 'feedback' : 'feedback error', progress.complete ? 'Requisitos concluídos neste navegador. Informe o nome para preparar o registro de conclusão.' : 'Continue pelo curso: complete os testes, os registros escritos do Book e a mini-prova.');
     req.appendChild(status);
     wrap.append(heading, req);
@@ -627,80 +634,96 @@
       input.autocomplete = 'name';
       input.value = state.certificates[course.course_id]?.name || '';
       const certStatus = el('p', 'status-line');
+      const certificateDocument = el('div', 'certificate-document');
       const paper = el('section', 'certificate-paper print-document hidden');
-      paper.setAttribute('aria-label', `Certificado EU+ Missão: ${course.title}`);
+      paper.setAttribute('aria-label', 'Certificado de Formação em Propósito e Missão');
+      const learning = el('section', 'certificate-learning print-document hidden');
+      learning.setAttribute('aria-label', 'Registro de aprendizagem dos sete módulos');
       const print = actionButton('Imprimir ou salvar em PDF', 'button button-secondary', () => window.print());
       print.classList.add('hidden');
-      function verificationCode() {
-        const bytes = new Uint8Array(6);
-        if (globalThis.crypto?.getRandomValues) globalThis.crypto.getRandomValues(bytes);
-        else bytes.forEach((_, index) => { bytes[index] = Math.floor(Math.random() * 256); });
-        const suffix = Array.from(bytes, (byte) => byte.toString(16).padStart(2, '0')).join('').toUpperCase();
-        return `EU-MIS-${suffix}`;
-      }
       function updatePaper(certificate) {
         const completionDate = new Date(certificate.completedAt || new Date().toISOString());
-        const workload = Number(course.estimated_workload_hours) || 9;
-        const signatures = el('div', 'certificate-signatures');
-        const signature = el('div', 'certificate-signature');
-        signature.append(el('span', 'signature-caption', 'Assinatura institucional'), el('strong', '', 'EU+ Empresa'), el('span', '', 'Bruno Vieira · Administrador'), el('span', '', 'CRA: número a preencher'));
-        signatures.appendChild(signature);
+        const watermark = el('div', 'certificate-watermark');
+        watermark.setAttribute('aria-hidden', 'true');
+        const wordmark = el('span', 'watermark-eu', 'EU');
+        wordmark.appendChild(el('sup', 'watermark-plus', '+'));
+        watermark.appendChild(wordmark);
+        const signature = globalThis.document.createElement('div');
+        signature.className = 'certificate-signature';
+        const signatureImage = document.createElement('img');
+        signatureImage.src = 'assets/bruno-vieira-signature.png';
+        signatureImage.alt = 'Assinatura de Bruno Vieira';
+        signatureImage.className = 'signature-image';
+        signature.append(signatureImage, el('div', 'certificate-signature-line'), el('strong', '', 'Bruno Vieira'), el('span', '', 'Administrador · CRA-ES 28692 · registro em 22/09/2020'));
+        const verification = el('div', 'certificate-verification');
+        verification.append(el('div', '', 'Código de verificação: reservado para geração pelo Apps Script'), el('div', '', 'Página de validação: reservada para o Apps Script'));
         paper.replaceChildren(
-          el('div', 'certificate-mark', 'EU+'),
-          el('p', 'certificate-title', 'Registro de conclusão de aprendizagem'),
-          el('h1', '', 'EU+ Missão'),
-          el('p', 'certificate-track', 'Trilha: EU+ Missão'),
-          el('p', '', 'Registramos que'),
+          watermark,
+          el('p', 'certificate-title', 'Registro de conclusão · trilha de formação'),
+          el('p', 'certificate-brand', 'EU+'),
+          el('h1', '', 'Certificado de Formação em Propósito e Missão'),
+          el('p', 'certificate-note', 'Este certificado registra a conclusão, por'),
           el('p', 'certificate-name', certificate.name),
-          el('p', '', 'concluiu o curso'),
+          el('p', 'certificate-note', 'das atividades formativas do curso'),
           el('p', 'certificate-course', course.title),
-          el('p', 'certificate-workload', `Carga horária estimada: ${workload} horas`),
+          el('p', 'certificate-track', `Trilha de formação EU+ Missão · ${course.title}`),
+          el('p', 'certificate-workload', `Carga horária estimada: ${Number(course.estimated_workload_hours) || 9} horas · 7 módulos`),
           el('p', 'certificate-date', `Data de conclusão registrada: ${completionDate.toLocaleDateString('pt-BR')}`),
-          el('p', 'certificate-code', `Código de verificação local: ${certificate.verificationCode}`),
-          signatures,
-          el('p', 'certificate-footnote', 'Registro local de conclusão das atividades de aprendizagem. Não é diploma, credencial ou certificação oficial. O código é gerado nesta página e não possui validação externa.')
+          signature,
+          verification,
+          el('p', 'certificate-legal', 'Certificado emitido nos termos do art. 42 da Lei nº 9.394/1996 (LDB).'),
+          el('p', 'certificate-footnote', 'Registro de conclusão das atividades de aprendizagem; não equivale a diploma ou credencial acadêmica oficial, não implica credenciamento pelo MEC e não habilita ao exercício profissional.'),
         );
+        learning.replaceChildren(
+          el('p', 'certificate-title', 'Complemento integrante do certificado'),
+          el('h2', '', 'Registro de aprendizagem dos sete módulos'),
+          el('p', 'certificate-course', `Curso: ${course.title}`),
+          ...course.modules.map((module) => {
+            const row = el('article', 'certificate-learning-row');
+            row.append(el('strong', '', `${String(module.number).padStart(2, '0')} · ${module.title}`), el('p', '', module.outcome));
+            return row;
+          }),
+        );
+        learning.appendChild(preparedInvitation);
       }
       const show = actionButton('Preparar certificado', 'button button-primary', () => {
         const name = input.value.trim();
         if (name.length < 3) { certStatus.textContent = 'Informe um nome com pelo menos 3 caracteres.'; input.focus(); return; }
         recordCompletionDates();
         const current = state.certificates[course.course_id] || {};
-        const certificate = {
-          ...current,
-          name,
-          completedAt: current.completedAt || new Date().toISOString(),
-          verificationCode: current.verificationCode || verificationCode(),
-          prepared: true,
-          preparedAt: new Date().toISOString(),
-        };
+        const certificate = { ...current, name, completedAt: current.completedAt || new Date().toISOString(), prepared: true, preparedAt: new Date().toISOString() };
         state.certificates[course.course_id] = certificate;
         persist('Registro de conclusão preparado neste navegador.');
         updatePaper(certificate);
         paper.classList.remove('hidden');
+        learning.classList.remove('hidden');
         preparedInvitation.classList.remove('hidden');
         print.classList.remove('hidden');
         certStatus.textContent = 'Certificado preparado. Agora você pode imprimir ou salvar em PDF.';
       });
       input.addEventListener('input', () => {
         const current = state.certificates[course.course_id] || {};
-        state.certificates[course.course_id] = { ...current, name: input.value, verificationCode: '', prepared: false };
+        state.certificates[course.course_id] = { ...current, name: input.value, prepared: false };
         paper.classList.add('hidden');
+        learning.classList.add('hidden');
         preparedInvitation.classList.add('hidden');
         print.classList.add('hidden');
         certStatus.textContent = 'O nome foi alterado. Prepare novamente o certificado atualizado.';
         persist();
       });
-      form.append(label, input, el('p', 'field-help', `O nome fica neste navegador. A carga horária é estimada em ${Number(course.estimated_workload_hours) || 9} horas, considerando sete sessões com aula, atividade, Book e quiz, mais o fechamento aplicado.`), el('div', 'actions-row no-print'));
-      form.querySelector('.actions-row').append(show, print);
-      form.appendChild(certStatus);
+      const actions = el('div', 'actions-row no-print');
+      actions.append(show, print);
+      form.append(label, input, el('p', 'field-help', 'O nome fica neste navegador. O registro usa os dados reais dos sete módulos do curso e não cria código ou URL de validação.'), actions, certStatus);
       const preparedInvitation = contributionInvitation();
       preparedInvitation.classList.add('hidden');
-      wrap.append(form, paper, preparedInvitation);
+      preparedInvitation.classList.remove('no-print');
+      certificateDocument.append(paper, learning);
+      wrap.append(form, certificateDocument);
       const savedCertificate = state.certificates[course.course_id];
-      if (savedCertificate?.prepared && savedCertificate.name && savedCertificate.verificationCode) {
+      if (savedCertificate?.prepared && savedCertificate.name) {
         updatePaper(savedCertificate);
         paper.classList.remove('hidden');
+        learning.classList.remove('hidden');
         preparedInvitation.classList.remove('hidden');
         print.classList.remove('hidden');
         certStatus.textContent = 'Certificado preparado. Você pode imprimir ou salvar em PDF.';
