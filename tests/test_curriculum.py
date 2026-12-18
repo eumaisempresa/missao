@@ -119,6 +119,22 @@ class MissaoCurriculumTests(unittest.TestCase):
         self.assertNotIn("Sem cadastro", index)
         self.assertIn("window.addEventListener('hashchange', () =>", app)
 
+    def test_public_catalog_precedes_access_and_matches_course_manifest(self):
+        index = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertLess(index.index('id="public-course-summary"'), index.index('id="euplus-sync-root"'))
+        self.assertIn('content="EU+ Missão: 10 cursos, 70 módulos e 90 horas estimadas', index)
+        summary = index[index.index('id="public-course-summary"'):index.index('</section>', index.index('id="public-course-summary"'))]
+        catalog = re.search(r'<ol class="public-course-list"[^>]*>(.*?)</ol>', index, re.S).group(1)
+        for course in self.manifest:
+            with self.subTest(course=course["course_id"]):
+                self.assertIn(f'<strong class="public-course-title">{course["title"]}</strong>', catalog)
+                self.assertIn(f'<span class="public-course-hours">{course["estimated_workload_hours"]} h</span>', catalog)
+        self.assertIn('<strong>10</strong> cursos', index)
+        self.assertIn('<strong>70</strong> módulos', index)
+        self.assertIn('<strong>90 h</strong> estimadas', index)
+        self.assertIn('ativado em até 10 minutos', summary)
+        self.assertIn('passe vale por 60 dias', summary)
+
     def test_footer_links_ecosystem_and_all_published_tracks(self):
         index = (ROOT / "index.html").read_text(encoding="utf-8")
         expected = [
