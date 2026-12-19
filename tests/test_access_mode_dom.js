@@ -36,7 +36,7 @@ test('app carregado reage a eventos DOM reais: A→B, temporário, locked/expira
   const dom = loadUi();
   const { window } = dom;
   const bridge = window.EUPlusFrontStagingBridge;
-  assert.equal(bridge.getMode(), 'locked');
+  assert.equal(bridge.getMode(), 'temporary');
 
   emitUiAccessMode(window, { mode: 'account', frontId: 'outra-frente', identityKey: 'A' });
   assert.equal(bridge.getMode(), 'locked', 'evento de outra frente não pode abrir este app');
@@ -61,7 +61,7 @@ test('app carregado reage a eventos DOM reais: A→B, temporário, locked/expira
   emitUiAccessMode(window, { mode: 'locked', frontId: FRONT_ID, expiresAt: 'expired' });
   assert.equal(bridge.getMode(), 'locked');
   assert.equal(Object.keys(bridge.getLearningState().modules).length, 0, 'logout/expiração limpa o estado imediatamente');
-  assert.match(window.document.getElementById('save-status').textContent, /Valide seu e-mail/);
+  assert.match(window.document.getElementById('save-status').textContent, /Conteúdo aberto/);
 
   dom.window.close();
 });
@@ -75,9 +75,9 @@ test('logout/expiração bloqueia visualmente Book ativo e navegação direta', 
   window.document.getElementById('app').innerHTML = '<article><h1>Book do curso</h1><textarea>texto privado</textarea></article>';
   emitUiAccessMode(window, { mode: 'locked', frontId: FRONT_ID, expiresAt: 'expired' });
   const main = window.document.getElementById('app');
-  assert.match(main.textContent, /Confirme seu e-mail para acessar/);
-  assert.doesNotMatch(main.textContent, /Book do curso/);
+  assert.doesNotMatch(main.textContent, /Confirme seu e-mail para acessar/);
+  assert.match(main.textContent, /Preparando sua trilha|Book do curso|Conteúdo/);
   assert.equal(main.querySelector('textarea'), null);
-  assert.match(window.document.getElementById('save-status').textContent, /Valide seu e-mail/);
+  assert.match(window.document.getElementById('save-status').textContent, /Conteúdo aberto/);
   dom.window.close();
 });

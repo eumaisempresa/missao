@@ -22,16 +22,25 @@
   var querySerial = new URLSearchParams(window.location.search).get('serial');
   if (querySerial) serialInput.value = querySerial.trim();
 
+  function maskName(value) {
+    var parts = String(value || '').trim().split(/\s+/).filter(Boolean);
+    return parts.map(function (part, index) {
+      if (index === 0) return part.charAt(0) + '***';
+      return part.charAt(0) + '***';
+    }).join(' ');
+  }
+
   function showResult(certificate) {
     resultBox.replaceChildren();
     var heading = document.createElement('h2');
     var details = document.createElement('dl');
     var pairs = [
-      ['Primeiro nome', certificate.firstName],
+      ['Nome', maskName(certificate.fullName || certificate.firstName || '')],
       ['Frente', certificate.frontId],
       ['Curso', certificate.courseName],
       ['Data de conclusão', certificate.completedAt],
-      ['Código', certificate.serial]
+      ['Código', certificate.serial],
+      ['Status', certificate.status || 'ativo']
     ];
     heading.textContent = 'Registro ativo encontrado';
     pairs.forEach(function (pair) {

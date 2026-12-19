@@ -110,12 +110,12 @@ class MissaoCurriculumTests(unittest.TestCase):
         self.assertIn("Administrador · CRA-ES 28692 · registro em 22/09/2020", app)
         self.assertIn("não equivale a diploma ou credencial acadêmica oficial", app)
         self.assertIn("assets/bruno-vieira-signature.png", app)
-        self.assertIn("Código de verificação: reservado para geração pelo Apps Script", app)
+        self.assertIn("indisponível até a ativação do serviço de validação", app)
         self.assertIn("BOOK_MIN_CHARS = 80", progress)
         self.assertIn("ASSESSMENT_MIN_CHARS = 150", progress)
         self.assertIn("ASSESSMENT_JUSTIFICATION_MIN_CHARS = 80", progress)
         self.assertIn("if (saved.passed) return;", app)
-        self.assertIn("O cadastro opcional salva o andamento; o certificado continua disponível sem cadastro.", index)
+        self.assertIn("Todo o conteúdo abre diretamente, sem código de e-mail ou passe temporário.", index)
         self.assertNotIn("Sem cadastro", index)
         self.assertIn("window.addEventListener('hashchange', () =>", app)
 
@@ -132,8 +132,8 @@ class MissaoCurriculumTests(unittest.TestCase):
         self.assertIn('<strong>10</strong> cursos', index)
         self.assertIn('<strong>70</strong> módulos', index)
         self.assertIn('<strong>90 h</strong> estimadas', index)
-        self.assertIn('ativado em até 10 minutos', summary)
-        self.assertIn('passe vale por 60 dias', summary)
+        self.assertIn('sem código de e-mail ou passe temporário', summary)
+        self.assertNotIn('passe vale por 60 dias', summary)
 
     def test_footer_links_ecosystem_and_all_published_tracks(self):
         index = (ROOT / "index.html").read_text(encoding="utf-8")

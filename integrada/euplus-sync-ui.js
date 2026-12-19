@@ -1,4 +1,4 @@
-/* EU+ Access UI — código temporário obrigatório; cadastro e salvamento opcionais. */
+/* EU+ Access UI — conteúdo aberto; cadastro e salvamento só com backend comprovado. */
 (function (root, factory) {
   var api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
@@ -150,9 +150,9 @@
     var doc = root.ownerDocument, panel = doc.createElement('section');
     panel.className = 'euplus-sync-panel euplus-access-panel'; panel.setAttribute('aria-labelledby', 'euplus-sync-title');
     panel.innerHTML = '<div class="euplus-sync-head"><div><p class="euplus-eyebrow">EU+ · acesso à trilha</p><h2 id="euplus-sync-title"></h2></div><span class="euplus-account-badge" data-badge hidden></span></div>' +
-      '<p class="euplus-lead">Formação aberta, sem cobrança. O certificado não exige pagamento. Para acessar, confirme seu e-mail com um código de uso único.</p>' +
-      '<p class="euplus-help">O código expira em 10 minutos e é de uso único. Se não chegar, confira o spam/lixo eletrônico e solicite outro após 60 segundos; o novo substitui o anterior.</p>' +
-      '<p class="euplus-notice">O passe vale 60 dias a partir da primeira validação. Se perder a sessão enquanto estiver ativo, solicite e valide novo código para recuperar o acesso sem alterar o vencimento; depois de vencido, validar outro código inicia novo passe. Sem cadastro, Books, respostas, textos e progresso ficam somente nesta sessão; não enviamos novidades.</p>' +
+      '<p class="euplus-lead">Formação aberta, sem cobrança. O certificado depende de serviço de validação ativo. O conteúdo abre sem código de e-mail.</p>' +
+      '<p class="euplus-help">O cadastro e a sincronização só podem ser oferecidos quando o backend estiver ativo e testado.</p>' +
+      '<p class="euplus-notice">Sem cadastro, Books, respostas, textos e progresso permanecem apenas no dispositivo; não enviamos novidades.</p>' +
       '<p class="euplus-notice euplus-register-benefit"><strong>Cadastro opcional:</strong> salve seu progresso, Books, respostas e textos na conta para retomar depois. Você também pode escolher, separadamente, receber novidades e novos materiais por e-mail.</p>' +
       '<div data-access-flow><form data-send><label>E-mail para receber o código<input name="email" type="email" autocomplete="email" maxlength="254" required></label><button type="submit" class="euplus-primary">Solicitar código</button></form>' +
       '<div class="euplus-form-actions" data-entry-choices><button type="button" class="euplus-secondary" data-action="use-existing-code">Já tenho um código</button><button type="button" class="euplus-secondary" data-action="existing-account">Já tenho cadastro? Entrar</button></div>' +
@@ -163,6 +163,14 @@
       '<div data-account hidden><strong data-account-label></strong><label class="euplus-consent-check"><input type="checkbox" data-news><span>Autorizo receber novidades por e-mail (opcional).</span></label><button type="button" class="euplus-secondary" data-action="save-news">Salvar preferência</button><button type="button" class="euplus-secondary" data-action="logout">Sair da conta</button></div>' +
       '<div class="euplus-conflict" hidden><strong>Há versões diferentes do andamento.</strong><p>Nenhuma foi sobrescrita; escolha qual manter.</p><button type="button" class="euplus-secondary" data-action="keep-local">Manter este dispositivo</button><button type="button" class="euplus-secondary" data-action="keep-remote">Usar a conta</button></div><div class="euplus-status" data-status role="status" aria-live="polite"></div>';
     root.appendChild(panel);
+    if (!client || client.isEnabled !== true) {
+      panel.innerHTML = '<div class="euplus-sync-head"><div><p class="euplus-eyebrow">EU+ · acesso aberto</p><h2 id="euplus-sync-title">Cadastro opcional</h2></div></div>' +
+        '<p class="euplus-lead">O conteúdo está aberto: não é necessário código de e-mail, passe ou cadastro para estudar.</p>' +
+        '<p class="euplus-notice">Nesta cópia, a integração de backend está indisponível e não foi validada. Por isso, não prometemos salvar progresso/trabalhos em conta e não coletamos cadastro por este painel.</p>' +
+        '<p class="euplus-notice">Atualizações por e-mail são opt-in separado e permanecem desativadas.</p>' +
+        '<div class="euplus-status" data-status role="status">Backend de conta e validação não ativado.</div>';
+      return { coordinator: coordinator, panel: panel, access: store, destroy: function () { if (destroyed) return; destroyed = true; coordinator.close(); panel.remove(); } };
+    }
     panel.querySelector('#euplus-sync-title').textContent = text(o.title || 'Acesso e andamento opcional', 120);
     var sendForm = panel.querySelector('[data-send]'), verifyForm = panel.querySelector('[data-verify]'), registerForm = panel.querySelector('[data-register]'), optionsBox = panel.querySelector('[data-options]'), temporaryReentry = panel.querySelector('[data-temporary-reentry]'), flow = panel.querySelector('[data-access-flow]'), accountBox = panel.querySelector('[data-account]'), status = panel.querySelector('[data-status]'), conflictBox = panel.querySelector('.euplus-conflict'), emailInput = sendForm.elements.email, accessToken = '', verifiedEmail = '', temporaryMode = false, registerOriginTemporary = false;
     var entryChoices = panel.querySelector('[data-entry-choices]'), verifyEmailInput = verifyForm.elements.email, resumeIntent = false;
@@ -248,8 +256,8 @@
       verifyEmailInput.value = text(initialEmail || emailInput.value, 254).toLowerCase();
       verifyForm.elements.code.value = '';
       panel.querySelector('[data-verify-intro]').textContent = resumeIntent
-        ? 'Entre com o e-mail do seu cadastro e o código de uso único que você já recebeu.'
-        : 'Digite o e-mail usado para solicitar o código e o código de 6 dígitos que você já recebeu.';
+        ? 'Entre com o e-mail do seu cadastro e o código que você recebeu.'
+        : 'Digite o e-mail usado no cadastro e o código de 6 dígitos que você recebeu.';
       panel.querySelector('[data-verify-submit]').textContent = resumeIntent
         ? 'Validar código e retomar meu cadastro'
         : 'Validar e liberar acesso';
