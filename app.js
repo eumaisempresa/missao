@@ -210,7 +210,8 @@
 
   function setMain(content) {
     app.replaceChildren(content);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (location.hash && location.hash !== '#trilha') app.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    else window.scrollTo({ top: 0, behavior: 'smooth' });
     app.focus({ preventScroll: true });
   }
 
@@ -510,6 +511,7 @@
   function renderBook(course) {
     const page = document.createElement('div');
     const heading = el('section', 'page-heading');
+    heading.classList.add('no-print');
     heading.append(el('p', 'eyebrow', `EU+ MISSÃO · BOOK DO CURSO`), el('h1', '', course.title), el('p', '', 'Este caderno reúne suas respostas dos sete módulos. As respostas ficam neste dispositivo durante o acesso; com conta e consentimento, podem ser salvas na conta. Você também pode imprimir ou salvar em PDF.'));
     const actions = el('div', 'heading-actions no-print');
     actions.append(actionButton('Imprimir / salvar em PDF', 'button button-primary', () => window.print()), link('Voltar ao curso', `#curso/${course.course_id}`));
