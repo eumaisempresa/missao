@@ -25,14 +25,17 @@ class ContributionInvitationTests(unittest.TestCase):
         self.assertIn("preparedInvitation.classList.add('hidden')", self.app)
 
     def test_contribution_and_sharing_have_equal_visual_weight(self):
-        self.assertIn("actionButton('Contribuição voluntária', 'button button-primary'", self.app)
+        self.assertIn("link('Contribuição voluntária', 'https://www.asaas.com/000/c/sn1pse2obv3fpi7w', 'button button-primary')", self.app)
         self.assertIn("actionButton('Compartilhar esta trilha', 'button button-primary'", self.app)
+        self.assertNotIn('contribute.disabled = true', self.app)
         self.assertIn('.contribution-actions .button{width:100%', self.css)
 
-    def test_contribution_has_no_unprovided_payment_destination_and_no_payment_gate(self):
+    def test_contribution_uses_approved_destination_and_has_no_payment_gate(self):
         self.assertNotIn('pixKey', self.app)
         self.assertNotIn('donationRequired', self.app)
-        self.assertNotIn('https://www.asaas.com/', self.app)
+        self.assertEqual(1, self.app.count('https://www.asaas.com/000/c/sn1pse2obv3fpi7w'))
+        self.assertNotIn('Link de contribuição voluntária ainda não informado', self.app)
+        self.assertIn('A contribuição é opcional e não condiciona acesso, andamento ou certificado.', self.app)
 
 
     def test_certificate_uses_the_real_seven_module_outcomes(self):
