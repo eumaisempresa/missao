@@ -13,7 +13,7 @@
   let accountIdentity = null;
   let state = emptyState();
 
-  const TEMPORARY_PROGRESS_WARNING = 'No modo temporário, recarregar ou fechar esta página pode fazer você perder o andamento; mantenha esta aba aberta e baixe uma cópia quando disponível.';
+  const TEMPORARY_PROGRESS_WARNING = 'Conteúdo aberto. Nesta versão, o andamento, as respostas e os Books ficam somente na memória desta página: não são gravados em localStorage, não sincronizam com servidor e podem desaparecer ao recarregar ou fechar. Também não acompanham troca de navegador, perfil, dispositivo ou navegação privada. Use “Baixar cópia” quando disponível ou imprima/salve em PDF antes de sair.';
 
   const CONTRIBUTION_MESSAGE = 'Você recebeu aqui conteúdo de qualidade, do tipo que normalmente custaria alto. Nós disponibilizamos para você crescer, com o EU+ ao seu lado, sem colocar preço no valor do seu desenvolvimento. Se a gratidão pelo que aprendeu te move, faça uma contribuição voluntária pelo link. E compartilhe e divulgue nossas trilhas de formação, para que outras pessoas também recebam.';
 
