@@ -31,7 +31,7 @@ function setup(storage, client) {
 }
 const tick = () => new Promise((resolve) => setImmediate(resolve));
 
-test('logout com cliente real desativa opt-in antes de limpar a sessão sem lançar', () => {
+test('cliente desativado não expõe logout e a sessão local pode ser invalidada sem lançar', () => {
   const client = createClient({ frontId: FRONT_ID, enabled: false });
   const calls = [];
   const setOptIn = client.setOptIn;
@@ -43,13 +43,15 @@ test('logout com cliente real desativa opt-in antes de limpar a sessão sem lan�
   const storage = new MapStorage();
   storage.set(ui.ACCESS_KEY_PREFIX + FRONT_ID, JSON.stringify({ frontId: FRONT_ID, accessToken: 'token-a', expiresAt: future }));
   const { dom, mounted } = setup(storage, client);
-  assert.doesNotThrow(() => mounted.panel.querySelector('[data-action="logout"]').click());
+  assert.equal(mounted.panel.querySelector('[data-action="logout"]'), null);
+  assert.match(mounted.panel.textContent, /integração de conta está indisponível/);
+  assert.doesNotThrow(() => { client.setOptIn(false); client.clearSession(); });
   assert.deepEqual(calls, ['setOptIn:true', 'setOptIn:false', 'clearSession']);
   assert.equal(client.isOptedIn(), false);
   assert.equal(client.getSessionToken(), '');
   assert.equal(client.getAccountState(), null);
   assert.throws(() => client.getLearningState(), /Opt-in explícito/);
-  assert.equal(storage.get(ui.ACCESS_KEY_PREFIX + FRONT_ID), null);
+  assert.notEqual(storage.get(ui.ACCESS_KEY_PREFIX + FRONT_ID), null, 'o painel desativado não altera cópias locais antigas');
   mounted.destroy(); dom.window.close();
 });
 

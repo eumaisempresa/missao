@@ -13,7 +13,7 @@
   let accountIdentity = null;
   let state = emptyState();
 
-  const TEMPORARY_PROGRESS_WARNING = 'Conteúdo aberto. Nesta versão, o andamento, as respostas e os Books ficam somente na memória desta página: não são gravados em localStorage, não sincronizam com servidor e podem desaparecer ao recarregar ou fechar. Também não acompanham troca de navegador, perfil, dispositivo ou navegação privada. Use “Baixar cópia” quando disponível ou imprima/salve em PDF antes de sair.';
+  const TEMPORARY_PROGRESS_WARNING = 'Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.';
 
   const CONTRIBUTION_MESSAGE = 'Você recebeu aqui conteúdo de qualidade, do tipo que normalmente custaria alto. Nós disponibilizamos para você crescer, com o EU+ ao seu lado, sem colocar preço no valor do seu desenvolvimento. Se a gratidão pelo que aprendeu te move, faça uma contribuição voluntária pelo link. E compartilhe e divulgue nossas trilhas de formação, para que outras pessoas também recebam.';
 
@@ -28,7 +28,7 @@
       // A chave histórica local não é associada a uma identidade verificada: não ler nem gravar nela.
       saveStatus.textContent = message || 'Andamento atualizado neste navegador; aguardando confirmação da conta.';
     } else {
-      saveStatus.textContent = accessMode === 'account' ? 'Andamento associado à conta somente após confirmação da sincronização.' : `Conteúdo aberto. ${TEMPORARY_PROGRESS_WARNING} Não há salvamento em conta confirmado.`;
+      saveStatus.textContent = accessMode === 'account' ? 'Andamento associado à conta somente após confirmação da sincronização.' : `Conteúdo aberto. ${TEMPORARY_PROGRESS_WARNING}`;
     }
     dispatchLearningChange('persist');
   }
@@ -882,7 +882,7 @@
   function updateAccountControls() {
     exportButton.hidden = accessMode !== 'account';
     clearButton.hidden = accessMode !== 'account';
-    saveStatus.textContent = accessMode === 'account' ? 'Andamento associado à conta após confirmação do serviço.' : `Conteúdo aberto. ${TEMPORARY_PROGRESS_WARNING} Não há salvamento em conta confirmado.`;
+    saveStatus.textContent = accessMode === 'account' ? 'Andamento associado à conta após confirmação do serviço.' : `Conteúdo aberto. ${TEMPORARY_PROGRESS_WARNING}`;
   }
   exportButton.addEventListener('click', () => {
     const blob = new Blob([JSON.stringify({ exportedAt: new Date().toISOString(), app: 'EU+ Missão', state: getLearningState() }, null, 2)], { type: 'application/json;charset=utf-8' });
@@ -913,7 +913,7 @@
     document.querySelectorAll('.print-value-source').forEach((field) => field.classList.remove('print-value-source'));
   });
   window.addEventListener('hashchange', () => {
-    if (saveStatus.textContent.includes('Teste aprovado')) saveStatus.textContent = accessMode === 'account' ? 'Seu andamento está associado à sua conta.' : `Conteúdo aberto. ${TEMPORARY_PROGRESS_WARNING} Não há salvamento em conta confirmado.`;
+    if (saveStatus.textContent.includes('Teste aprovado')) saveStatus.textContent = accessMode === 'account' ? 'Seu andamento está associado à sua conta.' : `Conteúdo aberto. ${TEMPORARY_PROGRESS_WARNING}`;
     render();
   });
   let curriculumLoading = false;
@@ -989,7 +989,7 @@
     // a previously visible Book (or any other learning screen) in the main area.
     render();
     if (accessMode === 'account' && detail.isNewAccount === true) saveStatus.textContent = 'Andamento local pronto; confirmação do salvamento em conta pendente.';
-    if (accessMode === 'temporary') saveStatus.textContent = `Conteúdo aberto. ${TEMPORARY_PROGRESS_WARNING} Não há salvamento em conta confirmado.`;
+    if (accessMode === 'temporary') saveStatus.textContent = `Conteúdo aberto. ${TEMPORARY_PROGRESS_WARNING}`;
     loadCurriculum();
   });
   updateAccountControls();

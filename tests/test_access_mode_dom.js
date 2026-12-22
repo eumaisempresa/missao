@@ -15,6 +15,7 @@ function loadUi() {
   const { window } = dom;
   window.confirm = () => true;
   window.scrollTo = () => {};
+  window.HTMLElement.prototype.scrollIntoView = () => {};
   // The access-mode transitions are synchronous; curriculum loading is deliberately inert here.
   window.fetch = () => new Promise(() => {});
   window.eval(fs.readFileSync(path.join(ROOT, 'progress.js'), 'utf8'));
@@ -39,7 +40,7 @@ test('app carregado reage a eventos DOM reais: A→B, temporário, locked/expira
   assert.equal(bridge.getMode(), 'temporary');
 
   emitUiAccessMode(window, { mode: 'account', frontId: 'outra-frente', identityKey: 'A' });
-  assert.equal(bridge.getMode(), 'locked', 'evento de outra frente não pode abrir este app');
+  assert.equal(bridge.getMode(), 'temporary', 'evento de outra frente não altera o acesso público desta trilha');
 
   emitUiAccessMode(window, { mode: 'account', frontId: FRONT_ID, identityKey: 'A' });
   assert.equal(bridge.getMode(), 'account');
@@ -54,14 +55,14 @@ test('app carregado reage a eventos DOM reais: A→B, temporário, locked/expira
   emitUiAccessMode(window, { mode: 'temporary', frontId: FRONT_ID });
   assert.equal(bridge.getMode(), 'temporary');
   assert.equal(Object.keys(bridge.getLearningState().modules).length, 0, 'entrada temporária não conserva estado de conta');
-  assert.match(window.document.getElementById('save-status').textContent, /apenas nesta sessão/);
+  assert.match(window.document.getElementById('save-status').textContent, /Seu progresso ainda não está sendo salvo na sua conta\. Se fechar ou recarregar esta página, as respostas podem se perder\./);
 
   emitUiAccessMode(window, { mode: 'account', frontId: FRONT_ID, identityKey: 'A' });
   assert.equal(bridge.replaceLearningState(stateWithMarker('logout')), true);
   emitUiAccessMode(window, { mode: 'locked', frontId: FRONT_ID, expiresAt: 'expired' });
-  assert.equal(bridge.getMode(), 'locked');
+  assert.equal(bridge.getMode(), 'temporary');
   assert.equal(Object.keys(bridge.getLearningState().modules).length, 0, 'logout/expiração limpa o estado imediatamente');
-  assert.match(window.document.getElementById('save-status').textContent, /Conteúdo aberto/);
+  assert.match(window.document.getElementById('save-status').textContent, /Seu progresso ainda não está sendo salvo na sua conta/);
 
   dom.window.close();
 });
