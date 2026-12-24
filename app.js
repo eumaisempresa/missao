@@ -723,7 +723,7 @@
           el('p', 'certificate-note', 'das atividades formativas do curso'),
           el('p', 'certificate-course', course.title),
           el('p', 'certificate-track', `Trilha de formação EU+ Missão · ${course.title}`),
-          el('p', 'certificate-workload', `Carga horária estimada: ${Number(course.estimated_workload_hours) || 9} horas · 7 módulos`),
+          el('p', 'certificate-workload', 'Carga horária estimada: 6h50–9h · 7 módulos'),
           el('p', 'certificate-date', `Data de conclusão registrada: ${completionDate.toLocaleDateString('pt-BR')}`),
           signature,
           verification,

@@ -111,6 +111,7 @@ class MissaoCurriculumTests(unittest.TestCase):
         self.assertIn("não equivale a diploma ou credencial acadêmica oficial", app)
         self.assertIn("assets/bruno-vieira-signature.png", app)
         self.assertIn("indisponível até a ativação do serviço de validação", app)
+        self.assertIn("Carga horária estimada: 6h50–9h · 7 módulos", app)
         self.assertIn("BOOK_MIN_CHARS = 80", progress)
         self.assertIn("ASSESSMENT_MIN_CHARS = 150", progress)
         self.assertIn("ASSESSMENT_JUSTIFICATION_MIN_CHARS = 80", progress)
@@ -122,16 +123,17 @@ class MissaoCurriculumTests(unittest.TestCase):
     def test_public_catalog_precedes_access_and_matches_course_manifest(self):
         index = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertLess(index.index('id="public-course-summary"'), index.index('id="euplus-sync-root"'))
-        self.assertIn('content="EU+ Missão: 10 cursos, 70 módulos e 90 horas estimadas', index)
+        self.assertIn('content="EU+ Missão: 10 cursos, 70 módulos e dedicação estimada de 68h20–90h', index)
         summary = index[index.index('id="public-course-summary"'):index.index('</section>', index.index('id="public-course-summary"'))]
         catalog = re.search(r'<ol class="public-course-list"[^>]*>(.*?)</ol>', index, re.S).group(1)
         for course in self.manifest:
             with self.subTest(course=course["course_id"]):
                 self.assertIn(f'<strong class="public-course-title">{course["title"]}</strong>', catalog)
-                self.assertIn(f'<span class="public-course-hours">{course["estimated_workload_hours"]} h</span>', catalog)
+                self.assertIn('<span class="public-course-hours">6h50–9h</span>', catalog)
         self.assertIn('<strong>10</strong> cursos', index)
         self.assertIn('<strong>70</strong> módulos', index)
-        self.assertIn('<strong>90 h</strong> estimadas', index)
+        self.assertIn('<strong>68h20–90h</strong> estimadas', index)
+        self.assertIn('<strong>6h50–9h</strong> por curso', index)
         self.assertIn('sem código de e-mail ou passe temporário', summary)
         self.assertNotIn('passe vale por 60 dias', summary)
 

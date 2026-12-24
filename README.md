@@ -4,7 +4,7 @@ Uma trilha de aprendizagem aplicada sobre propósito, contribuição, conteúdo,
 
 ## O percurso
 
-A jornada passa por propósito, escuta, impacto, narrativa, curadoria, produção e distribuição de conteúdo, comunidade, governança, recursos institucionais e continuidade. Cada curso tem carga estimada de nove horas: sete sessões de aproximadamente 50–60 minutos e uma entrega final aplicada de 1–2 horas. A estimativa inclui leitura, reflexão, atividade, registro no Book e quiz; o tempo real varia.
+A jornada passa por propósito, escuta, impacto, narrativa, curadoria, produção e distribuição de conteúdo, comunidade, governança, recursos institucionais e continuidade. Cada curso tem dedicação estimada de 6h50–9h: sete sessões de aproximadamente 50–60 minutos (5h50–7h) e uma entrega final aplicada de 1–2 horas. A soma para os dez cursos é 68h20–90h. A estimativa inclui leitura, reflexão, atividade, registro no Book e quiz; o tempo real varia. O campo `estimated_workload_hours` mantém o teto de 9h por curso.
 
 O Book de cada curso pode ser preenchido e impresso. “Meu volume” reúne os dez Books em um documento imprimível. Para concluir cada curso é preciso aprovar os sete testes, escrever ao menos 80 caracteres em cada registro do Book e concluir a mini-prova com pelo menos 150 caracteres na entrega, 80 na justificativa e três critérios revisados. O certificado é um registro local de conclusão, não diploma ou credencial oficial.
 
