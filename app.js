@@ -686,9 +686,17 @@
       consent.type = 'checkbox';
       consent.checked = false;
       consent.id = `certificate-consent-${course.course_id}`;
-      const consentText = el('span', '', 'Li e concordo com a emissão e o registro permanente mínimo (nome completo impresso, curso, data, código e status), com consulta pública mascarando o nome.');
+      const consentText = el('span', '', 'Li e concordo separadamente com a emissão e o registro mínimo do certificado.');
       consentLabel.append(consent, consentText);
       consentLabel.hidden = !progress.complete;
+      const publicConsentLabel = el('label', 'euplus-consent-check');
+      const publicConsent = document.createElement('input');
+      publicConsent.type = 'checkbox';
+      publicConsent.checked = false;
+      publicConsent.id = `certificate-public-consent-${course.course_id}`;
+      const publicConsentText = el('span', '', 'Autorizo separadamente a consulta pública, revelando somente meu primeiro nome e a data.');
+      publicConsentLabel.append(publicConsent, publicConsentText);
+      publicConsentLabel.hidden = !progress.complete;
 
       const certificateDocument = el('div', 'certificate-document');
       const paper = el('section', 'certificate-paper print-document hidden');
@@ -752,6 +760,7 @@
         }
         certStatus.textContent = 'Solicitação enviada para validação.';
       });
+      show.disabled = true;
       input.addEventListener('input', () => {
         const current = state.certificates[course.course_id] || {};
         state.certificates[course.course_id] = { ...current, name: input.value, prepared: false };
@@ -764,7 +773,7 @@
       });
       const actions = el('div', 'actions-row no-print');
       actions.append(show, print);
-      form.append(label, input, consentLabel, el('p', 'field-help', 'Cadastro é opcional. O serviço de validação está indisponível; não afirmamos salvamento permanente nem emitimos registro falso.'), actions, certStatus);
+      form.append(label, input, consentLabel, publicConsentLabel, el('p', 'field-help', 'A emissão exige cadastro autenticado, consentimento de emissão e aprovação da prova final com nota mínima de 70%. O consentimento público é separado. O serviço V19 está indisponível nesta versão; nenhum certificado será emitido ou publicado.'), actions, certStatus);
       const preparedInvitation = contributionInvitation();
       preparedInvitation.classList.add('hidden');
       preparedInvitation.classList.remove('no-print');

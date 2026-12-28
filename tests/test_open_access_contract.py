@@ -16,19 +16,28 @@ class OpenAccessContractTests(unittest.TestCase):
         self.assertIn("if (parts[0] === 'certificado'", self.app)
         self.assertIn("sem código de e-mail ou passe temporário", self.index)
 
-    def test_certificate_requires_explicit_unchecked_consent_and_backend(self):
+    def test_certificate_requires_separate_unchecked_consents_and_backend(self):
         self.assertIn("consent.checked = false", self.app)
-        self.assertIn("Li e concordo com", self.app)
-        self.assertIn("Marque o consentimento explícito", self.app)
+        self.assertIn("publicConsent.checked = false", self.app)
+        self.assertIn("show.disabled = true", self.app)
+        self.assertIn("nota mínima de 70%", self.app)
         self.assertIn("const CERTIFICATE_BACKEND_AVAILABLE = false", self.app)
         self.assertIn("Nenhum registro foi criado", self.app)
         self.assertNotIn("prepared: true", self.app)
 
-    def test_privacy_source_is_single_canonical_link_and_public_name_is_masked(self):
+    def test_privacy_source_is_single_canonical_link_and_public_result_is_minimal(self):
         source = "https://ails.eumaisempresa.com.br/privacidade/"
         self.assertIn(source, self.index)
         self.assertIn(source, (ROOT / "validar-certificado.html").read_text(encoding="utf-8"))
-        self.assertIn("maskName", (ROOT / "validacao/validar-certificado.js").read_text(encoding="utf-8"))
+        validation = (ROOT / "validacao/validar-certificado.js").read_text(encoding="utf-8")
+        self.assertIn("safeFirstName", validation)
+        self.assertIn("realIsoDate", validation)
+        self.assertIn("['Primeiro nome'", validation)
+        self.assertIn("['Data de conclusão'", validation)
+        self.assertNotIn("certificate.frontId", validation)
+        self.assertNotIn("certificate.courseName", validation)
+        self.assertNotIn("certificate.serial", validation)
+        self.assertNotIn("certificate.status", validation)
 
 if __name__ == "__main__":
     unittest.main()
