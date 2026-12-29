@@ -1,0 +1,215 @@
+const assert = require('node:assert/strict');
+const test = require('node:test');
+const { JSDOM } = require('jsdom');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const APP = fs.readFileSync(path.join(__dirname, '..', 'app.js'), 'utf8');
+const COURSE = { course_id: 'curso-teste', title: 'Curso teste', summary: 'Resumo', objective: 'Objetivo', modules: Array.from({ length: 7 }, (_, i) => ({ number: i + 1, title: `M${i + 1}`, outcome: 'Resultado', lesson: 'Aula', activity: 'Atividade', book_prompt: 'Registro', quiz: { question: 'Q', options: ['A'], answer_index: 0 } })), final_assessment: { title: 'Avaliação', challenge: 'Desafio', deliverable: 'Entrega', rubric: ['Critério 1', 'Critério 2', 'Critério 3'] } };
+const tick = () => new Promise((resolve) => setImmediate(resolve));
+const ATTEMPT = 'b'.repeat(64);
+const DISPLAY_TOKEN = 'd'.repeat(64);
+const ISSUE = { issued: true, replayed: false, verificationCode: 'TESTE-EU-123', issuedAt: '2099-01-01T00:00:00Z', printedName: 'Pessoa Exemplo', displayRevocationToken: DISPLAY_TOKEN, operationalLink: 'https://private.example/operations' };
+
+function makeClient(overrides = {}) {
+  const calls = [];
+  const client = {
+    startFinalAssessment: async (...args) => { calls.push(['startFinalAssessment', ...args]); return overrides.start || { started: true, attemptToken: ATTEMPT, expiresAt: '2099-01-01T00:00:00Z', mode: 'legacy_written', minTextChars: 150, minJustificationChars: 80 }; },
+    submitFinalAssessment: async (...args) => { calls.push(['submitFinalAssessment', ...args]); return overrides.submit || { submitted: true, replayed: false, score: 85, passed: true, feedback: 'Aprovada.', status: { submitted: true, complete: true, passed: true, score: 85 } }; },
+    setCertificateConsent: async (...args) => { calls.push(['setCertificateConsent', ...args]); return overrides.consent || { saved: true, certificateConsent: args[0] === true, certificateIssueConsent: args[0] === true }; },
+    setCertificateDisplayConsent: async (...args) => { calls.push(['setCertificateDisplayConsent', ...args]); return overrides.display || { saved: true, certificateDisplayConsent: args[0], revocationTokens: args[0] ? [DISPLAY_TOKEN] : [] }; },
+    getCourseCertificationStatus: async (...args) => { calls.push(['getCourseCertificationStatus', ...args]); return overrides.status || { courseId: args[0], eligible: true, certificateConsent: true, finalAssessment: { submitted: true, complete: true, passed: true, score: 85 } }; },
+    issueCourseCertificate: async (...args) => { calls.push(['issueCourseCertificate', ...args]); return overrides.issue || ISSUE; },
+  };
+  return { client, calls };
+}
+
+async function setup({ gate = false, client } = {}) {
+  const dom = new JSDOM('<!doctype html><div id="app"></div><div id="save-status"></div><button id="export-backup"></button><button id="clear-data"></button>', { url: 'https://example.test/#prova/curso-teste', runScripts: 'outside-only' });
+  const win = dom.window;
+  win.HTMLElement.prototype.scrollIntoView = () => {};
+  win.scrollTo = () => {};
+  win.EUPlusProgress = {
+    MIN_BOOK_CHARS: 80, MIN_ASSESSMENT_CHARS: 150, ASSESSMENT_JUSTIFICATION_MIN_CHARS: 80, ASSESSMENT_PASS_PERCENT: 70,
+    hasMinimumText: (value, min) => String(value || '').trim().length >= min,
+    courseProgress: () => ({ modules: 0, total: 7, books: 0, assessment: false, complete: false }),
+    isValidOptionOrder: () => false, shuffleOptionOrder: () => [0],
+  };
+  win.EUPlusCertificateClient = client;
+  const manifest = Array.from({ length: 10 }, (_, index) => ({ ...COURSE, course_id: index === 0 ? COURSE.course_id : `curso-${index + 1}`, module_files: Array.from({ length: 7 }, (_, module) => `fixture-${index + 1}-${module + 1}.json`) }));
+  win.fetch = async (url) => ({ ok: true, json: async () => String(url).includes('cursos.json') ? manifest : COURSE.modules[Number(String(url).match(/-(\d+)\.json$/)?.[1] || 1) - 1] });
+  let source = APP;
+  if (gate) source = source.replace('const CERTIFICATE_BACKEND_AVAILABLE = false;', 'const CERTIFICATE_BACKEND_AVAILABLE = true;');
+  win.eval(source);
+  await tick(); await tick();
+  return { dom, win };
+}
+
+function fillAssessment(win) {
+  win.document.querySelector(`#assessment-curso-teste`).value = 'x'.repeat(160);
+  win.document.querySelector(`#assessment-justification-curso-teste`).value = 'y'.repeat(90);
+  win.document.querySelectorAll('.rubric input').forEach((input) => { input.checked = true; });
+}
+
+async function enterCertificate(win) {
+  win.location.hash = '#certificado/curso-teste';
+  win.dispatchEvent(new win.HashChangeEvent('hashchange'));
+  await tick(); await tick();
+}
+
+test('gate false mantém avaliação oficial sem RPC e autoavaliação não vira prova', async () => {
+  const { client, calls } = makeClient();
+  const { dom, win } = await setup({ client });
+  fillAssessment(win);
+  win.document.querySelector('.official-assessment button').click();
+  await tick();
+  assert.equal(calls.length, 0);
+  assert.match(win.document.querySelector('.official-assessment [role="status"]').textContent, /indisponível/);
+  dom.window.close();
+});
+
+test('start/submit aceitam formato legacy_written V23 e enviam rubricSelections booleano', async () => {
+  const { client, calls } = makeClient();
+  const { dom, win } = await setup({ gate: true, client });
+  fillAssessment(win);
+  const buttons = win.document.querySelectorAll('.official-assessment button');
+  buttons[0].click(); await tick();
+  assert.equal(calls[0][0], 'startFinalAssessment');
+  assert.equal(win.document.querySelector('.official-assessment').getAttribute('data-attempt-token'), null);
+  buttons[1].click(); await tick();
+  assert.equal(calls[1][0], 'submitFinalAssessment');
+  assert.equal(calls[1][2], ATTEMPT);
+  assert.deepEqual(Array.from(calls[1][3].rubricSelections), [true, true, true]);
+  assert.equal(calls[1][3].text.length, 160);
+  assert.equal(calls[1][3].justification.length, 90);
+  assert.equal(win.document.documentElement.outerHTML.includes(ATTEMPT), false);
+  assert.match(win.document.querySelector('.official-assessment [role="status"]').textContent, /aprovada pelo servidor/);
+  dom.window.close();
+});
+
+test('score oficial acima de 100 não é apresentado como aprovação', async () => {
+  const { client, calls } = makeClient({ submit: { submitted: true, replayed: false, score: 101, passed: true } });
+  const { dom, win } = await setup({ gate: true, client });
+  fillAssessment(win);
+  const buttons = win.document.querySelectorAll('.official-assessment button');
+  buttons[0].click(); await tick();
+  buttons[1].click(); await tick();
+  assert.equal(calls.some((call) => call[0] === 'submitFinalAssessment'), true);
+  assert.doesNotMatch(win.document.querySelector('.official-assessment [role="status"]').textContent, /aprovada pelo servidor/i);
+  dom.window.close();
+});
+
+test('start de modo não comprovado não libera envio', async () => {
+  const { client, calls } = makeClient({ start: { started: true, attemptToken: ATTEMPT, mode: 'official', minTextChars: 150, minJustificationChars: 80 } });
+  const { dom, win } = await setup({ gate: true, client });
+  const buttons = win.document.querySelectorAll('.official-assessment button');
+  buttons[0].click(); await tick(); await tick();
+  assert.equal(buttons[1].hidden, true);
+  assert.equal(calls.some((call) => call[0] === 'submitFinalAssessment'), false);
+  dom.window.close();
+});
+
+test('status incompatível e aprovação local não habilitam emissão; display continua opcional', async () => {
+  const { client, calls } = makeClient({ status: { courseId: 'outro', eligible: true, certificateConsent: true, finalAssessment: { submitted: true, complete: true, passed: true, score: 90 } } });
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  const consent = win.document.querySelector('#certificate-consent-curso-teste');
+  const display = win.document.querySelector('#certificate-public-consent-curso-teste');
+  win.document.querySelector('#certificate-name-curso-teste').value = 'Pessoa Exemplo';
+  consent.checked = true; consent.dispatchEvent(new win.Event('change', { bubbles: true })); await tick();
+  assert.equal(calls.some((call) => call[0] === 'setCertificateDisplayConsent'), false);
+  display.checked = true; display.dispatchEvent(new win.Event('change', { bubbles: true })); await tick();
+  assert.equal(calls.some((call) => call[0] === 'setCertificateDisplayConsent'), true);
+  win.document.querySelector('.certificate-wrap button.button-primary').click(); await tick(); await tick();
+  assert.equal(calls.some((call) => call[0] === 'getCourseCertificationStatus'), true);
+  assert.equal(calls.some((call) => call[0] === 'issueCourseCertificate'), false);
+  assert.equal(win.document.body.textContent.includes(DISPLAY_TOKEN), false);
+  dom.window.close();
+});
+
+test('sem submitted=true no status remoto não emite; sem consentimento público pode emitir', async () => {
+  const { client, calls } = makeClient({ status: { courseId: 'curso-teste', eligible: true, certificateConsent: true, finalAssessment: { complete: true, passed: true, score: 90 } } });
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  const consent = win.document.querySelector('#certificate-consent-curso-teste');
+  win.document.querySelector('#certificate-name-curso-teste').value = 'Pessoa Exemplo';
+  consent.checked = true; consent.dispatchEvent(new win.Event('change', { bubbles: true })); await tick();
+  win.document.querySelector('.certificate-wrap button.button-primary').click(); await tick(); await tick();
+  assert.equal(calls.some((call) => call[0] === 'issueCourseCertificate'), false);
+  assert.equal(calls.some((call) => call[0] === 'setCertificateDisplayConsent' && call[1] === true), false);
+  dom.window.close();
+});
+
+test('resposta V23 de emissão aceita replay/operationalLink mas não põe token ou link no documento', async () => {
+  const { client, calls } = makeClient();
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  const consent = win.document.querySelector('#certificate-consent-curso-teste');
+  win.document.querySelector('#certificate-name-curso-teste').value = 'Pessoa Exemplo';
+  consent.checked = true; consent.dispatchEvent(new win.Event('change', { bubbles: true })); await tick();
+  win.document.querySelector('.certificate-wrap button.button-primary').click(); await tick(); await tick(); await tick();
+  assert.equal(calls.some((call) => call[0] === 'issueCourseCertificate'), true);
+  assert.match(win.document.body.textContent, /TESTE-EU-123/);
+  assert.equal(win.document.documentElement.outerHTML.includes(DISPLAY_TOKEN), false);
+  assert.equal(win.document.documentElement.outerHTML.includes('private.example'), false);
+  dom.window.close();
+});
+
+test('emissão privada aceita resposta sem token de display com a escolha pública desmarcada', async () => {
+  const privateIssue = { issued: true, replayed: false, verificationCode: 'PRIVATE-EU-123', issuedAt: '2099-01-01T00:00:00Z', printedName: 'Pessoa Exemplo' };
+  const { client, calls } = makeClient({ issue: privateIssue });
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  win.document.querySelector('#certificate-name-curso-teste').value = 'Pessoa Exemplo';
+  const consent = win.document.querySelector('#certificate-consent-curso-teste');
+  const display = win.document.querySelector('#certificate-public-consent-curso-teste');
+  consent.checked = true; consent.dispatchEvent(new win.Event('change', { bubbles: true })); await tick();
+  win.document.querySelector('.certificate-wrap button.button-primary').click(); await tick(); await tick(); await tick();
+  assert.equal(display.checked, false);
+  assert.equal(calls.some((call) => call[0] === 'setCertificateDisplayConsent' && call[1] === true), false);
+  assert.match(win.document.body.textContent, /PRIVATE-EU-123/);
+  dom.window.close();
+});
+
+test('status acima de 100 e emissão com token/data inválidos ficam bloqueados', async () => {
+  const invalidStatus = { courseId: 'curso-teste', eligible: true, certificateConsent: true, finalAssessment: { submitted: true, complete: true, passed: true, score: 101 } };
+  const { client, calls } = makeClient({ status: invalidStatus });
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  win.document.querySelector('#certificate-name-curso-teste').value = 'Pessoa Exemplo';
+  const consent = win.document.querySelector('#certificate-consent-curso-teste');
+  consent.checked = true; consent.dispatchEvent(new win.Event('change', { bubbles: true })); await tick();
+  win.document.querySelector('.certificate-wrap button.button-primary').click(); await tick(); await tick();
+  assert.equal(calls.some((call) => call[0] === 'issueCourseCertificate'), false);
+  dom.window.close();
+
+  for (const issue of [
+    { ...ISSUE, verificationCode: 'BAD-TOKEN', displayRevocationToken: 'bad-token' },
+    { ...ISSUE, verificationCode: 'BAD-DATE', issuedAt: 'data-inválida' }
+  ]) {
+    const fixture = makeClient({ issue });
+    const invalidDom = await setup({ gate: true, client: fixture.client });
+    await enterCertificate(invalidDom.win);
+    invalidDom.win.document.querySelector('#certificate-name-curso-teste').value = 'Pessoa Exemplo';
+    const issueConsent = invalidDom.win.document.querySelector('#certificate-consent-curso-teste');
+    issueConsent.checked = true; issueConsent.dispatchEvent(new invalidDom.win.Event('change', { bubbles: true })); await tick();
+    invalidDom.win.document.querySelector('.certificate-wrap button.button-primary').click(); await tick(); await tick();
+    assert.equal(invalidDom.win.document.querySelector('.certificate-paper').textContent, '');
+    invalidDom.dom.window.close();
+  }
+});
+
+test('revogar aceite remoto remove documento privado e bloqueia impressão, sem mudar display', async () => {
+  const { client, calls } = makeClient();
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  const consent = win.document.querySelector('#certificate-consent-curso-teste');
+  win.document.querySelector('#certificate-name-curso-teste').value = 'Pessoa Exemplo';
+  consent.checked = true; consent.dispatchEvent(new win.Event('change', { bubbles: true })); await tick();
+  win.document.querySelector('.certificate-wrap button.button-primary').click(); await tick(); await tick(); await tick();
+  consent.checked = false; consent.dispatchEvent(new win.Event('change', { bubbles: true })); await tick();
+  assert.equal(calls.some((call) => call[0] === 'setCertificateConsent' && call[1] === false), true);
+  assert.equal(win.document.querySelector('.certificate-paper').textContent, '');
+  assert.equal(win.document.querySelector('.certificate-paper').classList.contains('hidden'), true);
+  dom.window.close();
+});

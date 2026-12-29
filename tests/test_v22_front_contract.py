@@ -72,6 +72,17 @@ class V22FrontContractTests(unittest.TestCase):
         self.assertNotIn("saveCourseProgress", block)
         self.assertNotIn("whitelistProgress", block)
 
+    def test_missao_certificate_ui_persists_terms_separately_from_public_display(self):
+        app = (ROOT / "app.js").read_text(encoding="utf-8")
+        self.assertIn("Li os termos de emissão e autorizo explicitamente", app)
+        self.assertIn("await client.setCertificateConsent(true)", app)
+        self.assertIn("await client.setCertificateDisplayConsent(publicConsent.checked)", app)
+        self.assertIn("await client.getCourseCertificationStatus(course.course_id)", app)
+        self.assertIn("certification.courseId !== course.course_id", app)
+        self.assertIn("certification.certificateConsent === true", app)
+        self.assertIn("const CERTIFICATE_BACKEND_AVAILABLE = false", app)
+        self.assertIn("publicConsent.checked = false", app)
+
 
 if __name__ == "__main__":
     unittest.main()

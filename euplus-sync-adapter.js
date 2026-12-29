@@ -28,7 +28,7 @@
       startFinalAssessment: function (courseId) { return forward('startFinalAssessment', [courseId]); },
       submitFinalAssessment: function (courseId, attemptToken, fields) { return forward('submitFinalAssessment', [courseId, attemptToken, fields]); },
       getCourseCertificationStatus: function (courseId) { return forward('getCourseCertificationStatus', [courseId]); },
-      issueCourseCertificate: function (courseId, printedName) { return forward('issueCourseCertificate', [courseId, printedName, true]); }
+      issueCourseCertificate: function (courseId, printedName, certificateConsent) { return forward('issueCourseCertificate', [courseId, printedName, certificateConsent === true]); }
     };
   }
 

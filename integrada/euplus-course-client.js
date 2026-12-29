@@ -135,8 +135,12 @@
       if (!Array.isArray(value) || value.some((item) => !Number.isSafeInteger(item) || item < 0)) throw new Error('answerOptionIndexes inválido.');
       return value.slice();
     }
-    if (key === 'answers' || key === 'criteria' || key === 'rubricSelections') {
+    if (key === 'answers' || key === 'criteria') {
       if (!Array.isArray(value)) throw new Error(key + ' inválido.');
+      return value.slice();
+    }
+    if (key === 'rubricSelections') {
+      if (!Array.isArray(value) || value.length !== 3 || value.some((selected) => typeof selected !== 'boolean')) throw new Error('rubricSelections inválido.');
       return value.slice();
     }
     if (key === 'rubricScores') {
