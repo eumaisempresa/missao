@@ -16,7 +16,7 @@
   const ACTIONS = new Set([
     'mfRequestRegistrationCode', 'mfRegisterAccount', 'mfRequestEmailCode', 'mfConfirmEmailCode', 'mfLoad',
     'mfSaveStudentProfile', 'mfGetStudentProfile', 'mfGetContactMaterialsConsent', 'mfSetContactMaterialsConsent', 'mfSaveCourseProgress',
-    'mfGetCourseProgress', 'mfSetConsentPreferences', 'mfConsentLearning', 'mfGetLearningState', 'mfSaveLearningState',
+    'mfGetCourseProgress', 'mfSetConsentPreferences', 'mfGetLearningState', 'mfSaveLearningState',
     'mfSetCertificateConsent', 'mfSetCertificateDisplayConsent', 'mfRevokeCertificateDisplayConsent', 'mfRevokeCertificateDisplayByToken',
     'mfGetFinalAssessment', 'mfStartModuleQuiz', 'mfStartFinalAssessment', 'mfSubmitModuleQuiz', 'mfSubmitFinalAssessment',
     'mfSaveLeadershipProfile', 'mfGetCourseCertificationStatus', 'mfSaveCertificateEvidence', 'mfIssueCourseCertificate', 'mfValidateCourseCertificate', 'mfDeleteMultiFrontData'
@@ -25,7 +25,7 @@
     requestRegistrationCode: 'mfRequestRegistrationCode', registerAccount: 'mfRegisterAccount',
     requestEmailCode: 'mfRequestEmailCode', confirmEmailCode: 'mfConfirmEmailCode', issueCourseCertificate: 'mfIssueCourseCertificate'
   });
-  const SYNC_ACTIONS = new Set(['mfSetConsentPreferences', 'mfConsentLearning', 'mfGetLearningState', 'mfSaveLearningState', 'mfSaveCourseProgress', 'mfGetCourseProgress', 'mfSaveLeadershipProfile']);
+  const SYNC_ACTIONS = new Set(['mfSetConsentPreferences', 'mfGetLearningState', 'mfSaveLearningState', 'mfSaveCourseProgress', 'mfGetCourseProgress', 'mfSaveLeadershipProfile']);
 
   function object(value) { return value && typeof value === 'object' && !Array.isArray(value) ? value : {}; }
   function cleanString(value, max) { return typeof value === 'string' ? value.trim().slice(0, max) : ''; }
