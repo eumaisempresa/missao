@@ -25,6 +25,14 @@ class OpenAccessContractTests(unittest.TestCase):
         self.assertIn("Nenhum registro foi criado", self.app)
         self.assertNotIn("prepared: true", self.app)
 
+    def test_certificate_is_not_gated_by_local_course_activities(self):
+        self.assertIn("Cadastro autenticado: necessário.", self.app)
+        self.assertIn("Termos explícitos de emissão: necessários", self.app)
+        self.assertIn("Avaliação final no servidor: nota mínima de 70%.", self.app)
+        self.assertIn("Books, testes de módulo, outras atividades e a mini-prova local são progresso opcional", self.app)
+        self.assertIn("print.disabled = true", self.app)
+        self.assertNotIn("recordCompletionDates();", self.app)
+
     def test_privacy_source_is_single_canonical_link_and_public_result_is_minimal(self):
         source = "https://ails.eumaisempresa.com.br/privacidade/"
         self.assertIn(source, self.index)

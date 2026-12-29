@@ -9,6 +9,7 @@
   const FRONTS = new Set(['empreender', 'negocio', 'gestor', 'vida', 'missao']);
   // Exact HTTPS origins accepted by the deployed Google Apps Script bridge.
   const DEFAULT_BRIDGE_ORIGIN = 'https://script.google.com';
+  const CERTIFICATE_ENABLED = typeof globalThis !== 'undefined' && globalThis.EUPlusMF_CERTIFICATE_ENABLED === true;
   const PROFILE_KEYS = ['firstName', 'currentRole', 'desiredRole', 'email', 'whatsapp'];
   const PROGRESS_KEYS = ['modules', 'books', 'miniProva'];
   const DELETE_CONFIRMATION = 'APAGAR MULTIFRENTE';
@@ -253,13 +254,15 @@
       return call('mfSaveCourseProgress', Object.assign(base, { progress: whitelistProgress(progress), consent: true }));
     }
     function getCourseProgress(courseId) { return call('mfGetCourseProgress', coursePayload(courseId)); }
-    function issueCourseCertificate(courseId, derivedMarkers) {
-      const clean = whitelistProgress(derivedMarkers);
-      if (!derivedMarkers || derivedMarkers.complete !== true) return Promise.reject(new Error('Certificado só pode ser emitido após conclusão derivada localmente; não aceite um indicador livre.'));
-      const expected = Object.keys(clean.modulos).length > 0 && Object.keys(clean.books).length === Object.keys(clean.modulos).length && clean.avaliacoes['mini-prova'] && clean.avaliacoes['mini-prova'].concluida === true;
-      if (!expected) return Promise.reject(new Error('Certificado só pode ser emitido após conclusão real de módulos, Books e mini-prova.'));
-      if (settings.frontId === 'gestor' && courseId === 'curso-06' && clean.gestorProfileComplete !== true) return Promise.reject(new Error('Certificado Gestor curso-06 exige o perfil especial concluído.'));
-      return saveCourseProgress(courseId, clean).then(() => call('mfIssueCourseCertificate', Object.assign(coursePayload(courseId), { consent: true, idempotencyKey: 'certificate-' + settings.frontId + '-' + cleanString(courseId, 120) })));
+    function issueCourseCertificate(courseId, printedName, certificateConsent) {
+      if (!CERTIFICATE_ENABLED) return Promise.reject(new Error('Emissão de certificado indisponível nesta versão.'));
+      if (certificateConsent !== true) return Promise.reject(new Error('Consentimento explícito do certificado necessário.'));
+      if (!cleanString(printedName, 120)) return Promise.reject(new Error('Informe o nome para o certificado.'));
+      if (!validCourse(courseId)) return Promise.reject(new Error('courseId obrigatório.'));
+      if (!sessionToken || !accountState || accountState.emailVerified !== true) return Promise.reject(new Error('Cadastro autenticado e confirmado necessário.'));
+      // A avaliação final e a nota mínima de 70% são verificadas exclusivamente no servidor.
+      // Não enviar nem salvar Books, quizzes, mini-prova ou qualquer pontuação local.
+      return call('mfIssueCourseCertificate', Object.assign(coursePayload(courseId), { printedName: cleanString(printedName, 120), consent: true }));
     }
     function validateCourseCertificate(serial) { return call('mfValidateCourseCertificate', { serial: cleanString(serial, 120) }); }
     function deleteMultiFrontData(confirmation) {

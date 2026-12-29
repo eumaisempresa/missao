@@ -13,6 +13,7 @@
   const PROFILE_KEYS = ['firstName', 'currentRole', 'desiredRole', 'email', 'whatsapp'];
   const PROGRESS_KEYS = ['modules', 'books', 'miniProva'];
   const DELETE_CONFIRMATION = 'APAGAR MULTIFRENTE';
+  const CERTIFICATE_ENABLED = typeof globalThis !== 'undefined' && globalThis.EUPlusMF_CERTIFICATE_ENABLED === true;
   const ACTIONS = new Set([
     'mfRequestRegistrationCode', 'mfRegisterAccount', 'mfRequestEmailCode', 'mfConfirmEmailCode', 'mfLoad',
     'mfSaveStudentProfile', 'mfGetStudentProfile', 'mfGetContactMaterialsConsent', 'mfSetContactMaterialsConsent', 'mfSaveCourseProgress',
@@ -453,12 +454,15 @@
       return call('mfSaveLearningState', { sessionToken, frontId: settings.frontId, expectedRevision: expectedRevision == null ? 0 : expectedRevision, state });
     }
     function issueCourseCertificate(courseId, printedName, certificateConsent, progress) {
+      if (!CERTIFICATE_ENABLED) return Promise.reject(new Error('Emissão de certificado indisponível nesta versão.'));
       const fullName = cleanString(printedName, 120);
       if (certificateConsent !== true) return Promise.reject(new Error('Consentimento explícito do certificado necessário.'));
       if (fullName.split(/\s+/).filter(Boolean).length < 2) return Promise.reject(new Error('Informe o nome completo para o certificado.'));
       if (!validCourse(courseId)) return Promise.reject(new Error('courseId obrigatório.'));
       if (!sessionToken) return Promise.reject(new Error('Sessão autenticada necessária.'));
+      if (!accountState || accountState.emailVerified !== true) return Promise.reject(new Error('Cadastro autenticado e confirmado necessário.'));
       // A escolha precisa ter sido registrada explicitamente antes; o backend verifica o consentimento atual.
+      // A avaliação final e a nota mínima são verificadas no servidor; progresso local nunca é enviado nem salvo aqui.
       return transport.request(API_ROUTE_BY_METHOD.issueCourseCertificate, Object.assign(authenticatedCoursePayload(courseId), { printedName: fullName }));
     }
     function validateCourseCertificate(serial) { return transport.request('mfValidateCourseCertificate', { serial: cleanString(serial, 120) }); }

@@ -22,7 +22,6 @@
   }
 
   function persist(message) {
-    if (typeof recordCompletionDates === 'function') recordCompletionDates();
     if (accessMode === 'account') {
       // Progresso de conta só é persistido pelo servidor após consentimento e confirmação.
       // A chave histórica local não é associada a uma identidade verificada: não ler nem gravar nela.
@@ -158,16 +157,6 @@
 
   function courseProgress(course) {
     return EUPlusProgress.courseProgress(course, state);
-  }
-
-  function recordCompletionDates() {
-    if (!courses.length) return;
-    const certificates = ensureObject(state, 'certificates');
-    courses.forEach((course) => {
-      if (courseProgress(course).complete && !certificates[course.course_id]?.completedAt) {
-        certificates[course.course_id] = { ...certificates[course.course_id], completedAt: new Date().toISOString() };
-      }
-    });
   }
 
   function hasLearnerProgress() {
@@ -627,7 +616,7 @@
       const assessment = ensureObject(state, 'assessments');
       assessment[course.course_id] = { ...assessment[course.course_id], text, justification, completed: true };
       persist('Mini-prova concluída e salva neste navegador.');
-      status.textContent = 'Mini-prova concluída com evidência escrita. Para liberar o certificado, aprove os sete testes e registre pelo menos 80 caracteres em cada atividade do Book.';
+      status.textContent = 'Mini-prova concluída e salva como progresso local. Ela não é, por si só, requisito de emissão: o certificado depende de cadastro, termos explícitos e avaliação final no servidor com nota mínima de 70%.';
       renderAssessment(course);
     });
     panel.append(status, finish);
@@ -659,19 +648,20 @@
     heading.append(
       el('p', 'eyebrow', 'EU+ MISSÃO · RECONHECIMENTO'),
       el('h1', '', 'Certificado de Formação em Propósito e Missão'),
-      el('p', '', `Para preparar o registro de ${course.title}, aprove os sete testes, escreva ao menos ${MIN_BOOK_CHARS} caracteres em cada atividade do Book e conclua a mini-prova com entrega de ${MIN_ASSESSMENT_CHARS} caracteres, justificativa de ${EUPlusProgress.ASSESSMENT_JUSTIFICATION_MIN_CHARS} caracteres e os três critérios marcados.`),
+      el('p', '', `A emissão de ${course.title} depende somente de cadastro autenticado, concordância explícita com os termos de emissão e avaliação final no servidor com nota mínima de 70%. O serviço de certificado está indisponível nesta versão.`),
     );
     const req = el('section', 'panel');
     req.append(
-      el('h2', '', 'Requisitos'),
-      el('p', '', `${progress.modules} de 7 testes de módulo aprovados.`),
-      el('p', '', `${progress.books} de 7 registros do Book com pelo menos ${MIN_BOOK_CHARS} caracteres.`),
-      el('p', '', `Mini-prova escrita: ${progress.assessment ? 'concluída' : `pendente (entrega de ${MIN_ASSESSMENT_CHARS} caracteres, justificativa de ${EUPlusProgress.ASSESSMENT_JUSTIFICATION_MIN_CHARS} caracteres e três critérios marcados)`}.`),
+      el('h2', '', 'Condições de emissão'),
+      el('p', '', 'Cadastro autenticado: necessário.'),
+      el('p', '', 'Termos explícitos de emissão: necessários e separados do opt-in de progresso.'),
+      el('p', '', 'Avaliação final no servidor: nota mínima de 70%.'),
+      el('p', '', 'Books, testes de módulo, outras atividades e a mini-prova local são progresso opcional e não condicionam o certificado.'),
     );
-    const status = el('p', progress.complete ? 'feedback' : 'feedback error', progress.complete ? 'Requisitos concluídos nesta trilha. Informe o nome para preparar o registro de conclusão.' : 'Continue pelo curso: complete os testes, os registros escritos do Book e a mini-prova.');
+    const status = el('p', 'feedback error', 'O serviço de certificado está indisponível. Solicitar, emitir, imprimir ou salvar o certificado está desabilitado; nenhum registro foi criado.');
     req.appendChild(status);
     wrap.append(heading, req);
-    if (progress.complete) {
+    {
       const form = el('section', 'panel no-print');
       const label = el('label', 'field-label', 'Nome para o certificado');
       label.htmlFor = `certificate-name-${course.course_id}`;
@@ -761,19 +751,17 @@
         certStatus.textContent = 'Solicitação enviada para validação.';
       });
       show.disabled = true;
+      print.disabled = true;
       input.addEventListener('input', () => {
-        const current = state.certificates[course.course_id] || {};
-        state.certificates[course.course_id] = { ...current, name: input.value, prepared: false };
         paper.classList.add('hidden');
         learning.classList.add('hidden');
         preparedInvitation.classList.add('hidden');
         print.classList.add('hidden');
-        certStatus.textContent = 'O nome foi alterado. Prepare novamente o certificado atualizado.';
-        persist();
+        certStatus.textContent = 'O serviço está indisponível; o nome não será salvo nem usado para emitir certificado.';
       });
       const actions = el('div', 'actions-row no-print');
       actions.append(show, print);
-      form.append(label, input, consentLabel, publicConsentLabel, el('p', 'field-help', 'A emissão exige cadastro autenticado, consentimento de emissão e aprovação da prova final com nota mínima de 70%. O consentimento público é separado. O serviço V19 está indisponível nesta versão; nenhum certificado será emitido ou publicado.'), actions, certStatus);
+      form.append(label, input, consentLabel, publicConsentLabel, el('p', 'field-help', 'A emissão exige cadastro autenticado, termos explícitos de emissão e aprovação da avaliação final no servidor com nota mínima de 70%. O opt-in de progresso e a autorização de exibição pública são separados. Books, testes e atividades locais não são requisitos. O serviço está indisponível; nenhuma solicitação, emissão, impressão ou gravação será feita.'), actions, certStatus);
       const preparedInvitation = contributionInvitation();
       preparedInvitation.classList.add('hidden');
       preparedInvitation.classList.remove('no-print');

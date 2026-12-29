@@ -82,3 +82,13 @@ test('logout/expiração bloqueia visualmente Book ativo e navegação direta', 
   assert.match(window.document.getElementById('save-status').textContent, /Conteúdo aberto/);
   dom.window.close();
 });
+
+test('contrato DOM de certificado permanece bloqueado quando o backend está desligado', () => {
+  const appSource = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
+  assert.match(appSource, /const CERTIFICATE_BACKEND_AVAILABLE = false/);
+  assert.match(appSource, /show\.disabled = true/);
+  assert.match(appSource, /print\.disabled = true/);
+  assert.match(appSource, /nenhum registro foi criado/);
+  assert.match(appSource, /Books, testes de módulo, outras atividades e a mini-prova local são progresso opcional/);
+  assert.doesNotMatch(appSource, /recordCompletionDates\(\)/);
+});

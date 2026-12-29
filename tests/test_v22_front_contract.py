@@ -62,6 +62,16 @@ class V22FrontContractTests(unittest.TestCase):
         self.assertNotIn("expectedRevision: expectedRevision == null ? 0 : expectedRevision, state, consent", block)
         self.assertIn("serialized.length > 18000", block)
 
+    def test_certificate_issue_is_explicitly_gated_and_server_assessed(self):
+        self.assertIn("globalThis.EUPlusMF_CERTIFICATE_ENABLED === true", CLIENT)
+        start = CLIENT.index("function issueCourseCertificate(")
+        block = CLIENT[start:CLIENT.index("function validateCourseCertificate", start)]
+        self.assertIn("if (!CERTIFICATE_ENABLED)", block)
+        self.assertIn("certificateConsent !== true", block)
+        self.assertIn("accountState.emailVerified !== true", block)
+        self.assertNotIn("saveCourseProgress", block)
+        self.assertNotIn("whitelistProgress", block)
+
 
 if __name__ == "__main__":
     unittest.main()

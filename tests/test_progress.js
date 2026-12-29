@@ -30,7 +30,7 @@ function fullState() {
   };
 }
 
-test('certificado só é liberado após sete testes, sete Books e mini-prova escrita completa', () => {
+test('progresso local completo reúne atividades, sem definir elegibilidade do certificado', () => {
   const result = courseProgress(course, fullState());
   assert.deepEqual(result, { modules: 7, books: 7, total: 7, assessment: true, complete: true });
 });
