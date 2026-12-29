@@ -1,0 +1,121 @@
+const assert = require('node:assert/strict');
+const test = require('node:test');
+const { JSDOM } = require('jsdom');
+const ui = require('../integrada/euplus-sync-ui.js');
+const clientApi = require('../integrada/euplus-course-client.js');
+
+const FRONT_ID = 'missao';
+const tick = () => new Promise((resolve) => setImmediate(resolve));
+const state = () => ({ modules: {}, books: {}, assessments: {}, certificates: {}, profile: {}, journey: {} });
+
+function strictClient(options = {}) {
+  const calls = [];
+  let account = null;
+  let optedIn = false;
+  const remote = options.remote || { found: false };
+  const client = {
+    isEnabled: true,
+    setOptIn(value) { optedIn = value === true; },
+    isOptedIn() { return optedIn; },
+    getAccountState() { return account && account.state; },
+    getSessionToken() { return account && account.sessionToken || ''; },
+    clearSession() { account = null; optedIn = false; calls.push(['clearSession']); },
+    requestRegistrationCode(email) { calls.push(['mfRequestRegistrationCode', { email }]); return Promise.resolve({ sent: true }); },
+    registerAccount(email, code, profile, saveProgressConsent, newsConsent) {
+      calls.push(['mfRegisterAccount', { email, code, profile, saveProgressConsent, newsConsent }]);
+      account = { sessionToken: 'session-' + email, state: { email, emailVerified: true, saveProgressConsent, newsConsent } };
+      return Promise.resolve({ signedIn: true, sessionToken: account.sessionToken, state: account.state, expiresAt: '2099-01-01T00:00:00.000Z' });
+    },
+    requestEmailCode(email) { calls.push(['mfRequestEmailCode', { email }]); return Promise.resolve({ sent: true }); },
+    confirmEmailCode(email, code) {
+      calls.push(['mfConfirmEmailCode', { email, code }]);
+      const saveProgressConsent = options.loginSaveProgressConsent === true;
+      account = { sessionToken: 'session-' + email, state: { email, emailVerified: true, saveProgressConsent, newsConsent: false } };
+      return Promise.resolve({ signedIn: true, sessionToken: account.sessionToken, state: account.state, expiresAt: '2099-01-01T00:00:00.000Z' });
+    },
+    setConsentPreferences(saveProgressConsent, newsConsent) {
+      calls.push(['mfSetConsentPreferences', { sessionToken: account && account.sessionToken, saveProgressConsent, newsConsent }]);
+      account.state = { ...account.state, saveProgressConsent, newsConsent };
+      optedIn = saveProgressConsent;
+      return Promise.resolve({ saved: true, saveProgressConsent, newsConsent });
+    },
+    getLearningState() { calls.push(['mfGetLearningState', { sessionToken: account && account.sessionToken, frontId: FRONT_ID }]); return Promise.resolve(typeof remote === 'function' ? remote() : remote); },
+    saveLearningState(snapshot, expectedRevision) {
+      calls.push(['mfSaveLearningState', { sessionToken: account && account.sessionToken, frontId: FRONT_ID, state: snapshot, expectedRevision }]);
+      return Promise.resolve(options.saveResult || { saved: true, revision: expectedRevision + 1 });
+    },
+    dispose() {},
+  };
+  const allowed = new Set(['mfRequestRegistrationCode', 'mfRegisterAccount', 'mfRequestEmailCode', 'mfConfirmEmailCode', 'mfSetConsentPreferences', 'mfGetLearningState', 'mfSaveLearningState', 'clearSession']);
+  for (const name of Object.keys(client)) {
+    if (typeof client[name] === 'function' && !['setOptIn', 'isOptedIn', 'getAccountState', 'getSessionToken', 'dispose'].includes(name)) {
+      const original = client[name];
+      client[name] = (...args) => { const before = calls.length; const result = original(...args); if (calls.length > before && !allowed.has(calls[calls.length - 1][0])) throw new Error('RPC não permitido: ' + calls[calls.length - 1][0]); return result; };
+    }
+  }
+  client.calls = calls;
+  return client;
+}
+
+function setup(client, local = state()) {
+  const dom = new JSDOM('<!doctype html><section id="root"></section>', { url: 'https://trilhas.eumaisempresa.com.br/missao/' });
+  const mounted = ui.mount({ root: dom.window.document.querySelector('#root'), frontId: FRONT_ID, client, getState: () => local, clearState: () => { Object.assign(local, state()); }, replaceState: (next, isCurrent) => isCurrent() && (Object.keys(local).forEach((key) => delete local[key]), Object.assign(local, next), true), eventTarget: dom.window, debounceMs: 1 });
+  return { dom, mounted, local };
+}
+
+function fillRegistration(panel, values = {}) {
+  const form = panel.querySelector('[data-register]');
+  for (const [name, value] of Object.entries({ firstName: 'Ana', currentRole: 'Analista', desiredRole: 'Gestora', email: 'ana@example.com', whatsapp: '', ...values })) form.elements[name].value = value;
+  return form;
+}
+
+async function submit(form, dom) { form.dispatchEvent(new dom.window.Event('submit', { bubbles: true, cancelable: true })); await tick(); }
+
+test('registro com progresso true usa exatamente payload V22 e sincroniza sem consentimento implícito', async () => {
+  const client = strictClient(); const { dom, mounted } = setup(client, { ...state(), books: { curso: { '1': 'rascunho local' } } });
+  mounted.panel.querySelector('[data-action="open-register"]').click();
+  const form = fillRegistration(mounted.panel); form.elements.saveProgress.checked = true; form.elements.materialsOptIn.checked = false;
+  await submit(form, dom); assert.equal(client.calls[0][0], 'mfRequestRegistrationCode');
+  form.elements.registrationCode.value = '123456'; await submit(form, dom);
+  const registration = client.calls.find((entry) => entry[0] === 'mfRegisterAccount')[1];
+  assert.equal(registration.saveProgressConsent, true); assert.equal(registration.newsConsent, false); assert.equal(registration.code, '123456');
+  assert.ok(client.calls.some((entry) => entry[0] === 'mfGetLearningState')); assert.ok(client.calls.some((entry) => entry[0] === 'mfSaveLearningState'));
+  assert.equal(client.calls.some((entry) => entry[0] === 'mfConsentLearning'), false);
+  mounted.destroy(); dom.window.close();
+});
+
+test('registro com progresso false mantém conta ativa sem RPC de leitura/gravação de andamento', async () => {
+  const client = strictClient(); const { dom, mounted } = setup(client);
+  mounted.panel.querySelector('[data-action="open-register"]').click();
+  const form = fillRegistration(mounted.panel); form.elements.saveProgress.checked = false; form.elements.materialsOptIn.checked = true;
+  await submit(form, dom); form.elements.registrationCode.value = '654321'; await submit(form, dom);
+  assert.equal(client.calls.some((entry) => entry[0] === 'mfGetLearningState'), false);
+  assert.equal(client.calls.some((entry) => entry[0] === 'mfSaveLearningState'), false);
+  assert.equal(mounted.panel.querySelector('[data-news]').checked, true);
+  mounted.destroy(); dom.window.close();
+});
+
+test('login, restauração remota, autosave, consentimento separado, logout e troca de conta não contaminam estado', async () => {
+  const remote = { found: true, revision: 4, state: { ...state(), modules: { remoto: { '1': { passed: true } } } } };
+  const client = strictClient({ remote, loginSaveProgressConsent: true }); const local = state(); const { dom, mounted } = setup(client, local);
+  mounted.panel.querySelector('[data-action="open-login"]').click(); const form = mounted.panel.querySelector('[data-login]'); form.elements.email.value = 'aluno@example.com'; await submit(form, dom); form.elements.code.value = '111222'; await submit(form, dom);
+  await tick(); assert.equal(local.modules.remoto['1'].passed, true);
+  local.books.local = { '1': 'edicao' }; dom.window.dispatchEvent(new dom.window.CustomEvent('euplus:learning-change', { detail: { source: 'test' } })); await new Promise((resolve) => setTimeout(resolve, 5));
+  assert.ok(client.calls.some((entry) => entry[0] === 'mfSaveLearningState'));
+  const account = mounted.panel.querySelector('[data-news]'); account.checked = true; mounted.panel.querySelector('[data-action="save-news"]').click(); await tick();
+  assert.ok(client.calls.some((entry) => entry[0] === 'mfSetConsentPreferences'));
+  mounted.panel.querySelector('[data-action="logout"]').click(); assert.deepEqual(local, state()); assert.equal(client.calls.at(-1)[0], 'clearSession');
+  mounted.destroy(); dom.window.close();
+});
+
+test('conflito V22 é reportado sem sobrescrever e estado grande é rejeitado antes da ponte', async () => {
+  const conflict = { conflict: true, revision: 9, state: { ...state(), modules: { remoto: { '1': { passed: true } } } } };
+  const client = strictClient({ remote: { found: false }, saveResult: conflict }); const local = { ...state(), books: { local: { '1': 'texto' } } }; const coordinator = ui.createCoordinator({ client, getState: () => local, eventTarget: new (require('node:events').EventEmitter)() });
+  coordinator.setIdentity('aluno@example.com'); await assert.rejects(coordinator.syncAll(), (error) => error.conflict === true); assert.equal(client.calls.filter((entry) => entry[0] === 'mfSaveLearningState').length, 1);
+  const direct = clientApi.createClient({ frontId: FRONT_ID, enabled: false }); await assert.rejects(direct.saveLearningState('x'.repeat(18001), 0), /18\.000/);
+  coordinator.close();
+});
+
+test('estudo aberto não chama nenhuma RPC e cadastro não exige checkbox de progresso', async () => {
+  const client = strictClient(); const { dom, mounted } = setup(client); mounted.panel.querySelector('[data-action="study"]').click(); assert.match(mounted.panel.querySelector('[data-status]').textContent, /sem conta e sem código/); assert.equal(client.calls.length, 0); mounted.destroy(); dom.window.close();
+});

@@ -365,8 +365,10 @@
     function registerAccount(email, code, profile, saveProgressConsent, newsConsent) {
       const generation = sessionGeneration, clean = whitelistProfile(profile), normalizedEmail = cleanString(email, 254).toLowerCase();
       if (saveProgressConsent !== true && saveProgressConsent !== false) return Promise.reject(new Error('Escolha separadamente se deseja salvar o andamento.'));
+      const normalizedCode = cleanString(code, 12).replace(/\s/g, '');
+      if (!/^\d{6}$/.test(normalizedCode)) return Promise.reject(new Error('Informe o código de cadastro de 6 dígitos.'));
       if (!normalizedEmail || normalizedEmail !== clean.email || !clean.firstName || !clean.currentRole || !clean.desiredRole) return Promise.reject(new Error('Informe nome, cargos e o e-mail validado.'));
-      return transport.request(API_ROUTE_BY_METHOD.registerAccount, { email: normalizedEmail, code: cleanString(code, 12).replace(/\s/g, ''), profile: clean, saveProgressConsent, newsConsent: newsConsent === true }).then((result) => rememberAccount(result, generation));
+      return transport.request(API_ROUTE_BY_METHOD.registerAccount, { email: normalizedEmail, code: normalizedCode, profile: clean, saveProgressConsent, newsConsent: newsConsent === true }).then((result) => rememberAccount(result, generation));
     }
     function requestEmailCode(email) { const clean = cleanString(email, 254).toLowerCase(); if (!clean) return Promise.reject(new Error('Informe seu e-mail.')); return transport.request(API_ROUTE_BY_METHOD.requestEmailCode, { email: clean }); }
     function confirmEmailCode(email, code) { const clean = cleanString(email, 254).toLowerCase(), c = cleanString(code, 12).replace(/\s/g, ''); if (!clean || !/^\d{6}$/.test(c)) return Promise.reject(new Error('Informe o e-mail e o código de 6 dígitos.')); const generation = sessionGeneration; return transport.request(API_ROUTE_BY_METHOD.confirmEmailCode, { email: clean, code: c }).then((result) => rememberAccount(result, generation)); }

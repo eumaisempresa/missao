@@ -185,7 +185,7 @@
     }
     function activateAccount(result, isNew, saveRequested) {
       var r = obj(result), resultState = obj(r.state), clientState = client && typeof client.getAccountState === 'function' ? obj(client.getAccountState()) : {}, state = Object.assign({}, clientState, resultState), canSync = state.saveProgressConsent === true || r.saveProgressConsent === true;
-      var identity = text(r.accountId || r.accountEmail || r.email || (client && typeof client.getSessionToken === 'function' ? client.getSessionToken() : ''), 4096);
+      var identity = text(r.accountId || r.accountEmail || r.email || resultState.email || (client && typeof client.getSessionToken === 'function' ? client.getSessionToken() : ''), 4096);
       if (!identity) { say('Conta ativa sem identidade verificável.', true); return; }
       if (accountIdentity && accountIdentity !== identity) clearLocalState();
       accountIdentity = identity;
@@ -195,7 +195,7 @@
       panel.querySelector('[data-account-label]').textContent = canSync ? 'Conta ativa. O andamento será salvo quando sincronizado.' : 'Conta ativa. O andamento permanece somente neste navegador porque o salvamento não foi autorizado.';
       say(canSync ? (isNew ? 'Cadastro criado; sincronizando…' : 'Login concluído; verificando andamento…') : 'Conta ativa sem sincronização de andamento.');
       var e = epoch;
-      if (client && typeof client.getContactMaterialsConsent === 'function') Promise.resolve(client.getContactMaterialsConsent()).then(function (x) { if (current(e)) panel.querySelector('[data-news]').checked = obj(x).consented === true; }).catch(function () {});
+      panel.querySelector('[data-news]').checked = state.newsConsent === true;
       if (canSync) coordinator.syncAll().then(function (x) { if (current(e) && x && x.saved) say(isNew ? 'Cadastro criado e andamento sincronizado.' : 'Login concluído e andamento sincronizado.'); }).catch(function (x) { if (current(e)) { if (isExpiredAccessError(x)) clearSession('A sessão da conta expirou ou é inválida. Você pode entrar novamente.'); else say('Conta ativa; sincronização não confirmada: ' + errorText(x), true); } });
     }
     panel.querySelector('[data-action="study"]').addEventListener('click', function () { say('Você pode estudar sem conta e sem código.'); });
@@ -223,7 +223,7 @@
       say('Validando o código de login…');
       Promise.resolve(client.confirmEmailCode(email, code)).then(function (r) { if (current(e)) activateAccount(r, false, false); }).catch(function (x) { if (current(e)) say('Código de login não validado: ' + errorText(x), true); });
     });
-    panel.querySelector('[data-action="save-news"]').addEventListener('click', function () { var e = epoch, consent = panel.querySelector('[data-news]').checked; if (!client || typeof client.setContactMaterialsConsent !== 'function') return say('Preferência não configurada nesta cópia.', true); say('Salvando sua preferência…'); Promise.resolve(client.setContactMaterialsConsent(consent)).then(function () { if (current(e)) say(consent ? 'Autorização registrada.' : 'Autorização removida.'); }).catch(function (x) { if (current(e)) say('Preferência não salva: ' + errorText(x), true); }); });
+    panel.querySelector('[data-action="save-news"]').addEventListener('click', function () { var e = epoch, consent = panel.querySelector('[data-news]').checked, accountState = client && typeof client.getAccountState === 'function' ? obj(client.getAccountState()) : {}; if (!client || typeof client.setConsentPreferences !== 'function') return say('Preferência não configurada nesta cópia.', true); if (typeof accountState.saveProgressConsent !== 'boolean') return say('A preferência de salvamento não está disponível.', true); say('Salvando sua preferência…'); Promise.resolve(client.setConsentPreferences(accountState.saveProgressConsent, consent)).then(function () { if (current(e)) say(consent ? 'Autorização registrada.' : 'Autorização removida.'); }).catch(function (x) { if (current(e)) say('Preferência não salva: ' + errorText(x), true); }); });
     panel.querySelector('[data-action="logout"]').addEventListener('click', function () { clearSession('Você saiu da conta. Você pode continuar estudando ou entrar novamente.'); });
     o.onSaved = function (r) { if (r && r.saved === true) say(r.restored === true ? 'Andamento recuperado da conta.' : 'Andamento salvo na conta.'); };
     return { coordinator: coordinator, panel: panel, access: null, destroy: function () { if (destroyed) return; destroyed = true; epoch += 1; coordinator.close(); panel.remove(); } };
