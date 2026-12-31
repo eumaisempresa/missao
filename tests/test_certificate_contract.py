@@ -60,7 +60,7 @@ class CertificateContractTests(unittest.TestCase):
         self.assertIn("mfSubmitFinalAssessment", CLIENT)
         self.assertIn("startFinalAssessment(course.course_id)", APP)
         self.assertIn("submitFinalAssessment(course.course_id, officialAttemptToken", APP)
-        self.assertIn("officialAssessmentStart(started, course)", APP)
+        self.assertIn("officialAssessmentStart(started, { final_assessment: officialContentData })", APP)
         self.assertIn("response.mode === 'legacy_written'", APP)
         self.assertIn("officialAssessmentSubmission(result)", APP)
         self.assertIn("submitted === true", APP)

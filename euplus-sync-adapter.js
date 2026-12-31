@@ -74,10 +74,19 @@
         });
       };
     });
+    // Avaliação oficial é uma capacidade separada da emissão: mantém o gate de
+    // certificado desligado, mas pode operar somente com sessão autenticada.
+    root.EUPlusAssessmentClient = Object.freeze({
+      hasSession: function () { return Boolean(client && typeof client.getSessionToken === 'function' && client.getSessionToken()); },
+      getFinalAssessment: function (courseId) { return forward('getFinalAssessment', [courseId]); },
+      startFinalAssessment: function (courseId) { return forward('startFinalAssessment', [courseId]); },
+      submitFinalAssessment: function (courseId, attemptToken, fields) { return forward('submitFinalAssessment', [courseId, attemptToken, fields]); }
+    });
     if (certificateEnabled) root.EUPlusCertificateClient = createCertificateFacade(client);
     var dispose = client.dispose;
     client.dispose = function () {
       removeCertificateFacade();
+      try { delete root.EUPlusAssessmentClient; } catch (_) { root.EUPlusAssessmentClient = undefined; }
       return typeof dispose === 'function' ? dispose.apply(client, arguments) : undefined;
     };
     var mounted = root.EUPlusSyncUI.mount({

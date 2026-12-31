@@ -98,6 +98,19 @@
       ? window.EUPlusCertificateClient : null;
   }
 
+  function assessmentClient() {
+    const client = window.EUPlusAssessmentClient || window.EUPlusCertificateClient;
+    return client && typeof client.getFinalAssessment === 'function'
+      && typeof client.startFinalAssessment === 'function'
+      && typeof client.submitFinalAssessment === 'function' ? client : null;
+  }
+
+  function officialAssessmentContent(result) {
+    return result && typeof result === 'object' && !Array.isArray(result)
+      && result.available === true && result.mode === 'legacy_written'
+      && Array.isArray(result.rubric) ? result : null;
+  }
+
   function hasOfficialFinalAssessmentProof(certification) {
     const assessment = certification && certification.finalAssessment;
     return Boolean(certification && typeof certification === 'object' && !Array.isArray(certification)
@@ -157,7 +170,8 @@
 
   function officialAssessmentSubmission(result) {
     return Boolean(result && typeof result === 'object' && !Array.isArray(result)
-      && result.submitted === true && result.passed === true
+      && result.submitted === true
+      && typeof result.passed === 'boolean'
       && typeof result.score === 'number' && Number.isFinite(result.score) && result.score >= 70 && result.score <= 100);
   }
 
@@ -717,59 +731,74 @@
     });
     panel.appendChild(rubric);
     const official = el('section', 'callout official-assessment');
-    official.append(el('h3', '', 'Avaliação final oficial'), el('p', '', 'A autoavaliação local acima ajuda no aprendizado, mas nunca comprova uma avaliação oficial. Quando o serviço estiver ativado, a avaliação oficial será iniciada e submetida ao servidor usando esta mesma entrega e rubrica, após o servidor confirmar a tentativa e o modo de prova.'));
-    const officialStatus = el('p', 'status-line');
+    official.append(el('h3', '', 'Avaliação final oficial'), el('p', '', 'Esta é a prova oficial do servidor. A autoavaliação local acima é apenas estudo e não decide aprovação, certificado ou pontuação. É necessário cadastro autenticado; Books, quizzes e progresso não são usados como aprovação.'));
+    const officialStatus = el('p', 'status-line', 'Aguardando sessão autenticada para carregar o conteúdo oficial.');
     officialStatus.setAttribute('role', 'status');
+    const officialContent = el('div', 'official-assessment-content');
     const startOfficial = actionButton('Iniciar avaliação oficial', 'button button-secondary', async () => {
-      const client = certificateClient();
-      if (!CERTIFICATE_BACKEND_AVAILABLE || !client || typeof client.startFinalAssessment !== 'function') {
-        officialStatus.textContent = 'A avaliação oficial está indisponível nesta versão; nenhum RPC foi chamado.';
+      const client = assessmentClient();
+      if (!client || (typeof client.hasSession === 'function' && !client.hasSession())) {
+        officialStatus.textContent = 'Faça login ou cadastro e tente novamente; a prova oficial exige sessão autenticada.';
         return;
       }
+      if (!officialContentData) { officialStatus.textContent = 'Carregue o conteúdo oficial antes de iniciar a tentativa.'; return; }
       startOfficial.disabled = true;
-      officialStatus.textContent = 'Solicitando configuração da avaliação oficial…';
+      officialStatus.textContent = 'Iniciando uma tentativa oficial no servidor…';
       try {
         const started = await client.startFinalAssessment(course.course_id);
-        if (!officialAssessmentStart(started, course)) throw new Error('O servidor não confirmou o modo ou a configuração oficial deste curso.');
+        if (!officialAssessmentStart(started, { final_assessment: officialContentData })) throw new Error('O servidor não confirmou started=true, legacy_written ou a configuração oficial.');
         officialAttemptToken = started.attemptToken.trim();
         startOfficial.hidden = true;
         submitOfficial.hidden = false;
-        officialStatus.textContent = 'Avaliação oficial iniciada. Revise a entrega e envie-a ao servidor.';
+        officialStatus.textContent = 'Tentativa oficial iniciada. Ela expira em 15 minutos; preencha os campos e submeta uma única vez.';
       } catch (error) {
         officialAttemptToken = null;
-        officialStatus.textContent = `Avaliação oficial não iniciada: ${error && error.message ? error.message : 'resposta inválida do servidor'}`;
-      } finally {
-        startOfficial.disabled = false;
-      }
+        officialStatus.textContent = `A tentativa oficial não foi iniciada: ${error && error.message ? error.message : 'resposta inválida do servidor'}`;
+      } finally { startOfficial.disabled = false; }
     });
     const submitOfficial = actionButton('Submeter avaliação oficial', 'button button-primary', async () => {
-      const client = certificateClient();
+      const client = assessmentClient();
       const text = panel.querySelector(`#assessment-${course.course_id}`).value.trim();
       const justification = panel.querySelector(`#assessment-justification-${course.course_id}`).value.trim();
-      const rubricSelections = Array.from(rubric.querySelectorAll('input[type="checkbox"]')).map((input) => input.checked);
-      if (!officialAttemptToken || !client || typeof client.submitFinalAssessment !== 'function') {
-        officialStatus.textContent = 'Inicie uma avaliação oficial confirmada pelo servidor antes de submeter.';
-        return;
-      }
-      if (!EUPlusProgress.hasMinimumText(text, MIN_ASSESSMENT_CHARS) || !EUPlusProgress.hasMinimumText(justification, EUPlusProgress.ASSESSMENT_JUSTIFICATION_MIN_CHARS) || rubricSelections.filter(Boolean).length < minimumRubricSelections(rubricSelections.length)) {
-        officialStatus.textContent = `A submissão oficial exige entrega com ${MIN_ASSESSMENT_CHARS} caracteres, justificativa com ${EUPlusProgress.ASSESSMENT_JUSTIFICATION_MIN_CHARS} caracteres e pelo menos ${minimumRubricSelections(rubricSelections.length)} critério(s) selecionado(s). A aprovação é decidida somente pelo servidor.`;
-        return;
+      const rubricSelections = Array.from(officialContent.querySelectorAll('input[data-official-rubric]')).map((input) => input.checked);
+      if (!officialAttemptToken || !client) { officialStatus.textContent = 'Inicie uma tentativa oficial confirmada pelo servidor antes de submeter.'; return; }
+      if (!EUPlusProgress.hasMinimumText(text, Number(officialContentData.minTextChars) || MIN_ASSESSMENT_CHARS) || !EUPlusProgress.hasMinimumText(justification, Number(officialContentData.minJustificationChars) || EUPlusProgress.ASSESSMENT_JUSTIFICATION_MIN_CHARS) || rubricSelections.length !== 3) {
+        officialStatus.textContent = 'A submissão oficial exige entrega e justificativa nos mínimos oficiais e exatamente os critérios retornados pelo servidor.'; return;
       }
       submitOfficial.disabled = true;
-      officialStatus.textContent = 'Submetendo avaliação oficial ao servidor…';
+      officialStatus.textContent = 'Submetendo a tentativa oficial ao servidor…';
       try {
         const result = await client.submitFinalAssessment(course.course_id, officialAttemptToken, { text, justification, rubricSelections });
-        if (!officialAssessmentSubmission(result)) throw new Error('O servidor não confirmou submitted=true, passed=true e nota mínima de 70%.');
+        if (!officialAssessmentSubmission(result)) throw new Error('O servidor não confirmou submitted=true com uma pontuação oficial válida.');
         officialAttemptToken = null;
-        officialStatus.textContent = `Avaliação oficial aprovada pelo servidor com nota ${Number(result.score)}. A emissão ainda exige consentimento de certificado e consulta de status.`;
+        submitOfficial.disabled = true;
+        officialStatus.textContent = `Avaliação oficial submetida pelo servidor: nota ${Number(result.score)}. ${result.passed ? 'Aprovada.' : 'Não aprovada.'}`;
       } catch (error) {
-        officialStatus.textContent = `Avaliação oficial não aprovada: ${error && error.message ? error.message : 'resposta inválida do servidor'}`;
-      } finally {
+        officialStatus.textContent = `A avaliação oficial não foi submetida: ${error && error.message ? error.message : 'resposta inválida do servidor'}`;
         submitOfficial.disabled = false;
       }
     });
     submitOfficial.hidden = true;
-    official.append(officialStatus, startOfficial, submitOfficial);
+    let officialContentData = null;
+    const loadOfficial = actionButton('Carregar conteúdo oficial', 'button button-secondary', async () => {
+      const client = assessmentClient();
+      if (!client || (typeof client.hasSession === 'function' && !client.hasSession())) { officialStatus.textContent = 'Faça login ou cadastro para carregar a prova oficial.'; return; }
+      loadOfficial.disabled = true; officialStatus.textContent = 'Consultando conteúdo oficial…';
+      try {
+        const result = officialAssessmentContent(await client.getFinalAssessment(course.course_id));
+        if (!result) throw new Error('Resposta oficial ambígua ou modo de prova não suportado.');
+        officialContentData = result;
+        officialContent.replaceChildren(el('p', 'field-help', result.challenge || course.final_assessment.challenge), el('p', 'field-help', `Entregável oficial: ${result.deliverable || course.final_assessment.deliverable}`));
+        const list = el('div', 'rubric');
+        result.rubric.forEach((criterion, index) => { const label = el('label', ''); const input = document.createElement('input'); input.type = 'checkbox'; input.dataset.officialRubric = String(index); label.append(input, el('span', '', typeof criterion === 'string' ? criterion : JSON.stringify(criterion))); list.appendChild(label); });
+        officialContent.appendChild(list);
+        startOfficial.disabled = false;
+        officialStatus.textContent = 'Conteúdo oficial carregado. A pontuação será calculada somente pelo servidor.';
+        loadOfficial.hidden = true;
+      } catch (error) { officialStatus.textContent = `Não foi possível carregar a prova oficial: ${error && error.message ? error.message : 'resposta inválida do servidor'}`; loadOfficial.disabled = false; }
+    });
+    startOfficial.disabled = true;
+    official.append(officialStatus, officialContent, loadOfficial, startOfficial, submitOfficial);
     panel.appendChild(official);
     const assessmentComplete = courseProgress(course).assessment;
     status.textContent = assessmentComplete

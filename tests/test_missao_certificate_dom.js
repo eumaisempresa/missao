@@ -14,6 +14,8 @@ const ISSUE = { issued: true, replayed: false, verificationCode: 'TESTE-EU-123',
 function makeClient(overrides = {}) {
   const calls = [];
   const client = {
+    hasSession: () => overrides.hasSession !== false,
+    getFinalAssessment: async (...args) => { calls.push(['getFinalAssessment', ...args]); return overrides.content || { available: true, mode: 'legacy_written', challenge: 'Desafio oficial', deliverable: 'Entrega oficial', rubric: ['Critério 1', 'Critério 2', 'Critério 3'], minTextChars: 150, minJustificationChars: 80 }; },
     startFinalAssessment: async (...args) => { calls.push(['startFinalAssessment', ...args]); return overrides.start || { started: true, attemptToken: ATTEMPT, expiresAt: '2099-01-01T00:00:00Z', mode: 'legacy_written', minTextChars: 150, minJustificationChars: 80 }; },
     submitFinalAssessment: async (...args) => { calls.push(['submitFinalAssessment', ...args]); return overrides.submit || { submitted: true, replayed: false, score: 85, passed: true, feedback: 'Aprovada.', status: { submitted: true, complete: true, passed: true, score: 85 } }; },
     setCertificateConsent: async (...args) => { calls.push(['setCertificateConsent', ...args]); return overrides.consent || { saved: true, certificateConsent: args[0] === true, certificateIssueConsent: args[0] === true }; },
@@ -57,14 +59,14 @@ async function enterCertificate(win) {
   await tick(); await tick();
 }
 
-test('gate false mantém avaliação oficial sem RPC e autoavaliação não vira prova', async () => {
+test('avaliação oficial exige sessão e conteúdo do servidor, sem usar autoavaliação como prova', async () => {
   const { client, calls } = makeClient();
   const { dom, win } = await setup({ client });
   fillAssessment(win);
   win.document.querySelector('.official-assessment button').click();
   await tick();
-  assert.equal(calls.length, 0);
-  assert.match(win.document.querySelector('.official-assessment [role="status"]').textContent, /indisponível/);
+  assert.equal(calls[0][0], 'getFinalAssessment');
+  assert.match(win.document.querySelector('.official-assessment [role="status"]').textContent, /Conteúdo oficial carregado/);
   dom.window.close();
 });
 
@@ -74,16 +76,19 @@ test('start/submit aceitam formato legacy_written V23 e enviam rubricSelections 
   fillAssessment(win);
   const buttons = win.document.querySelectorAll('.official-assessment button');
   buttons[0].click(); await tick();
-  assert.equal(calls[0][0], 'startFinalAssessment');
-  assert.equal(win.document.querySelector('.official-assessment').getAttribute('data-attempt-token'), null);
+  assert.equal(calls[0][0], 'getFinalAssessment');
+  win.document.querySelectorAll('.official-assessment input[data-official-rubric]').forEach((input) => { input.checked = true; });
   buttons[1].click(); await tick();
-  assert.equal(calls[1][0], 'submitFinalAssessment');
-  assert.equal(calls[1][2], ATTEMPT);
-  assert.deepEqual(Array.from(calls[1][3].rubricSelections), [true, true, true]);
-  assert.equal(calls[1][3].text.length, 160);
-  assert.equal(calls[1][3].justification.length, 90);
+  assert.equal(calls[1][0], 'startFinalAssessment');
+  assert.equal(win.document.querySelector('.official-assessment').getAttribute('data-attempt-token'), null);
+  buttons[2].click(); await tick();
+  assert.equal(calls[2][0], 'submitFinalAssessment');
+  assert.equal(calls[2][2], ATTEMPT);
+  assert.deepEqual(Array.from(calls[2][3].rubricSelections), [true, true, true]);
+  assert.equal(calls[2][3].text.length, 160);
+  assert.equal(calls[2][3].justification.length, 90);
   assert.equal(win.document.documentElement.outerHTML.includes(ATTEMPT), false);
-  assert.match(win.document.querySelector('.official-assessment [role="status"]').textContent, /aprovada pelo servidor/);
+  assert.match(win.document.querySelector('.official-assessment [role="status"]').textContent, /submetida pelo servidor.*Aprovada/);
   dom.window.close();
 });
 
@@ -94,6 +99,7 @@ test('score oficial acima de 100 não é apresentado como aprovação', async ()
   const buttons = win.document.querySelectorAll('.official-assessment button');
   buttons[0].click(); await tick();
   buttons[1].click(); await tick();
+  buttons[2].click(); await tick();
   assert.equal(calls.some((call) => call[0] === 'submitFinalAssessment'), true);
   assert.doesNotMatch(win.document.querySelector('.official-assessment [role="status"]').textContent, /aprovada pelo servidor/i);
   dom.window.close();
@@ -103,8 +109,9 @@ test('start de modo não comprovado não libera envio', async () => {
   const { client, calls } = makeClient({ start: { started: true, attemptToken: ATTEMPT, mode: 'official', minTextChars: 150, minJustificationChars: 80 } });
   const { dom, win } = await setup({ gate: true, client });
   const buttons = win.document.querySelectorAll('.official-assessment button');
-  buttons[0].click(); await tick(); await tick();
-  assert.equal(buttons[1].hidden, true);
+  buttons[0].click(); await tick();
+  buttons[1].click(); await tick(); await tick();
+  assert.equal(buttons[2].hidden, true);
   assert.equal(calls.some((call) => call[0] === 'submitFinalAssessment'), false);
   dom.window.close();
 });
