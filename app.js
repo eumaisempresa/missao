@@ -736,6 +736,7 @@
     const officialStatus = el('p', 'status-line', 'Aguardando sessão autenticada para carregar o conteúdo oficial.');
     officialStatus.setAttribute('role', 'status');
     const officialContent = el('div', 'official-assessment-content');
+    let officialContributionInvitation = null;
     const startOfficial = actionButton('Iniciar avaliação oficial', 'button button-secondary', async () => {
       const client = assessmentClient();
       if (!client || (typeof client.hasSession === 'function' && !client.hasSession())) {
@@ -783,6 +784,10 @@
         officialAttemptToken = null;
         submitOfficial.disabled = true;
         officialStatus.textContent = `Avaliação oficial submetida pelo servidor: nota ${Number(result.score)}. ${result.passed ? 'Aprovada.' : 'Não aprovada.'}`;
+        if (result.passed === true && !officialContributionInvitation) {
+          officialContributionInvitation = contributionInvitation();
+          official.appendChild(officialContributionInvitation);
+        }
       } catch (error) {
         officialStatus.textContent = `A avaliação oficial não foi submetida: ${error && error.message ? error.message : 'resposta inválida do servidor'}`;
         updateOfficialSubmitState();

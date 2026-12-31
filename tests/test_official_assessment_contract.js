@@ -31,3 +31,10 @@ test('DOM da prova oficial não usa estado local como aprovação e trata expira
   assert.match(app, /rubricSelections/);
   assert.doesNotMatch(app, /assessment\.completed\s*=\s*true[\s\S]{0,500}submitFinalAssessment/);
 });
+
+test('aprovação oficial confirmada monta a mensagem exata e os dois CTAs', () => {
+  assert.match(app, /if \(result\.passed === true && !officialContributionInvitation\)/);
+  assert.match(app, /official\.appendChild\(officialContributionInvitation\)/);
+  assert.match(app, /actionButton\('Compartilhar esta trilha', 'button button-primary'/);
+  assert.match(app, /link\('Contribuição voluntária',[\s\S]*'button button-primary'/);
+});
