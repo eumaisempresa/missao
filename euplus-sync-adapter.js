@@ -12,6 +12,11 @@
     }
   }
 
+  function forwardAssessment(client, method, args) {
+    if (!client || typeof client[method] !== 'function') return Promise.reject(new Error('Operação de certificado não disponível.'));
+    return client[method].apply(client, args);
+  }
+
   function createCertificateFacade(client) {
     function forward(method, args) {
       if (!client || typeof client[method] !== 'function') return Promise.reject(new Error('Operação de certificado não disponível.'));
@@ -78,9 +83,9 @@
     // certificado desligado, mas pode operar somente com sessão autenticada.
     root.EUPlusAssessmentClient = Object.freeze({
       hasSession: function () { return Boolean(client && typeof client.getSessionToken === 'function' && client.getSessionToken()); },
-      getFinalAssessment: function (courseId) { return forward('getFinalAssessment', [courseId]); },
-      startFinalAssessment: function (courseId) { return forward('startFinalAssessment', [courseId]); },
-      submitFinalAssessment: function (courseId, attemptToken, fields) { return forward('submitFinalAssessment', [courseId, attemptToken, fields]); }
+      getFinalAssessment: function (courseId) { return forwardAssessment(client, 'getFinalAssessment', [courseId]); },
+      startFinalAssessment: function (courseId) { return forwardAssessment(client, 'startFinalAssessment', [courseId]); },
+      submitFinalAssessment: function (courseId, attemptToken, fields) { return forwardAssessment(client, 'submitFinalAssessment', [courseId, attemptToken, fields]); }
     });
     if (certificateEnabled) root.EUPlusCertificateClient = createCertificateFacade(client);
     var dispose = client.dispose;
