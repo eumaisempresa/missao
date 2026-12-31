@@ -213,3 +213,50 @@ test('revogar aceite remoto remove documento privado e bloqueia impressão, sem 
   assert.equal(win.document.querySelector('.certificate-paper').classList.contains('hidden'), true);
   dom.window.close();
 });
+
+
+test('serviço desligado oculta controles de certificado e mantém acesso aberto', async () => {
+  const { client } = makeClient();
+  const { dom, win } = await setup({ client });
+  await enterCertificate(win);
+  const form = win.document.querySelector('.certificate-wrap .panel.no-print');
+  assert.equal(form.hidden, true);
+  assert.equal(win.document.querySelector('#certificate-name-curso-teste'), null);
+  assert.match(win.document.querySelector('.certificate-wrap').textContent, /serviço de certificado está indisponível/i);
+  dom.window.close();
+});
+
+test('Book informa que é opcional e cards de curso têm interação de teclado', async () => {
+  const { client } = makeClient();
+  const { dom, win } = await setup({ client });
+  win.location.hash = '#book/curso-teste';
+  win.dispatchEvent(new win.HashChangeEvent('hashchange'));
+  await tick(); await tick();
+  assert.match(win.document.querySelector('.page-heading').textContent, /opcional/i);
+  win.location.hash = '#trilha';
+  win.dispatchEvent(new win.HashChangeEvent('hashchange'));
+  await tick();
+  const card = win.document.querySelector('.course-card[role="link"]');
+  assert.ok(card);
+  assert.equal(card.tabIndex, 0);
+  card.dispatchEvent(new win.KeyboardEvent('keydown', { key: 'Enter', bubbles: true }));
+  assert.equal(win.location.hash, '#curso/curso-teste');
+  dom.window.close();
+});
+
+test('nome de uma só palavra é rejeitado quando o serviço está ativo', async () => {
+  const { client, calls } = makeClient();
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  const consent = win.document.querySelector('#certificate-consent-curso-teste');
+  const input = win.document.querySelector('#certificate-name-curso-teste');
+  input.value = 'Bruno';
+  consent.checked = true;
+  consent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  await tick();
+  win.document.querySelector('.certificate-wrap button.button-primary').click();
+  await tick();
+  assert.equal(calls.some((call) => call[0] === 'issueCourseCertificate'), false);
+  assert.match(win.document.querySelector('.certificate-wrap').textContent, /nome completo/i);
+  dom.window.close();
+});

@@ -90,6 +90,9 @@
     button.addEventListener('click', callback);
     return button;
   }
+  function hasFullName(value) {
+    return String(value || '').trim().split(/\s+/).filter(Boolean).length >= 2;
+  }
   function certificateClient() {
     return window.EUPlusCertificateClient && typeof window.EUPlusCertificateClient.getCourseCertificationStatus === 'function'
       ? window.EUPlusCertificateClient : null;
@@ -300,7 +303,7 @@
     const finishedCourses = courses.filter((course) => courseProgress(course).complete).length;
     const stat = el('aside', 'hero-stat');
     stat.setAttribute('aria-label', 'Resumo da jornada');
-    stat.append(el('strong', '', '10'), el('span', '', 'cursos para desenvolver propósito, conteúdo responsável e continuidade institucional'), el('small', '', `${finishedCourses} de 10 cursos com requisitos do certificado concluídos · ${totalPassed} de ${totalModules} testes aprovados`));
+    stat.append(el('strong', '', '10'), el('span', '', 'cursos para desenvolver propósito, conteúdo responsável e continuidade institucional'), el('small', '', `${finishedCourses} de 10 cursos com atividades locais concluídas · ${totalPassed} de ${totalModules} testes respondidos corretamente`));
     inner.append(heroCopy, stat);
     hero.appendChild(inner);
     page.appendChild(hero);
@@ -320,13 +323,27 @@
     courses.forEach((course, index) => {
       const progress = courseProgress(course);
       const card = el('article', 'course-card');
+      card.setAttribute('role', 'link');
+      card.tabIndex = 0;
+      const courseHref = `#curso/${course.course_id}`;
+      const openCourse = (event) => {
+        if (event.target.closest('a, button')) return;
+        window.location.hash = courseHref;
+      };
+      card.addEventListener('click', openCourse);
+      card.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          window.location.hash = courseHref;
+        }
+      });
       const top = el('div', 'course-card-top');
       top.append(el('span', 'course-number', `CURSO ${String(index + 1).padStart(2, '0')} · ${course.modules.length} MÓDULOS`), el('span', 'pill', progress.complete ? 'Concluído' : `${progress.modules}/${progress.total} testes`));
       card.append(top, el('h3', '', course.title), el('p', '', course.summary));
       const mini = el('div', 'progress-mini');
       const activityStatus = progress.complete ? 'Atividades concluídas. O certificado ainda não está disponível para emissão.' : `${progress.books}/7 atividades do Book · mini-prova ${progress.assessment ? 'concluída' : 'pendente'}`;
       mini.append(progressBar(Math.round(progress.modules / progress.total * 100), `Progresso em ${course.title}`), el('p', 'progress-label', activityStatus));
-      card.append(mini, link(progress.complete ? 'Revisar curso' : 'Abrir curso →', `#curso/${course.course_id}`, 'button button-secondary'));
+      card.append(mini, link(progress.complete ? 'Revisar curso' : 'Abrir curso →', courseHref, 'button button-secondary'));
       grid.appendChild(card);
     });
     content.appendChild(grid);
@@ -453,7 +470,7 @@
     const legend = el('legend', '', module.quiz.question);
     fieldset.appendChild(legend);
     const saved = moduleState(course.course_id, module.number);
-    const pendingNotice = el('p', 'status-line pending-test-notice', 'Teste do módulo pendente. Você pode avançar sem concluí-lo; os testes dos módulos são exigidos apenas para elegibilidade ao certificado.');
+    const pendingNotice = el('p', 'status-line pending-test-notice', 'Teste do módulo pendente. Você pode avançar sem concluí-lo; este teste é uma atividade opcional de aprendizagem e não é requisito para certificado.');
     pendingNotice.setAttribute('role', 'note');
     pendingNotice.hidden = saved.passed === true;
     const hasPriorAnswer = saved.selected !== undefined && saved.selected !== null;
@@ -574,7 +591,7 @@
     const page = document.createElement('div');
     const heading = el('section', 'page-heading');
     heading.classList.add('no-print');
-    heading.append(el('p', 'eyebrow', `EU+ MISSÃO · BOOK DO CURSO`), el('h1', '', course.title), el('p', '', `Este caderno reúne suas respostas dos sete módulos. As respostas ficam neste dispositivo durante o modo temporário. ${TEMPORARY_PROGRESS_WARNING} A conta só poderá salvar o progresso depois que a integração estiver ativa e testada, com seu consentimento. Você também pode imprimir ou salvar em PDF.`));
+    heading.append(el('p', 'eyebrow', `EU+ MISSÃO · BOOK DO CURSO`), el('span', 'optional-badge', 'Opcional · registro de aprendizagem'), el('h1', '', course.title), el('p', '', `Este caderno reúne suas respostas dos sete módulos. O Book é opcional: você pode ler o conteúdo e avançar sem preenchê-lo. As respostas ficam neste dispositivo durante o modo temporário. ${TEMPORARY_PROGRESS_WARNING} A conta só poderá salvar o progresso depois que a integração estiver ativa e testada, com seu consentimento. Você também pode imprimir ou salvar em PDF.`));
     const actions = el('div', 'heading-actions no-print');
     actions.append(actionButton('Imprimir / salvar em PDF', 'button button-primary', () => window.print()), link('Voltar ao curso', `#curso/${course.course_id}`));
     heading.appendChild(actions);
@@ -815,11 +832,12 @@
     wrap.append(heading, req);
     {
       const form = el('section', 'panel no-print');
-      const label = el('label', 'field-label', 'Nome para o certificado');
+      const label = el('label', 'field-label', 'Nome completo para o certificado');
       label.htmlFor = `certificate-name-${course.course_id}`;
       const input = el('input', 'text-input');
       input.id = label.htmlFor;
       input.type = 'text';
+      input.required = true;
       input.autocomplete = 'name';
       input.value = state.certificates[course.course_id]?.name || '';
       const certStatus = el('p', 'status-line');
@@ -911,7 +929,7 @@
       }
       const show = actionButton('Solicitar certificado', 'button button-primary', async () => {
         const name = input.value.trim();
-        if (name.length < 3) { certStatus.textContent = 'Informe seu nome completo.'; input.focus(); return; }
+        if (!hasFullName(name)) { certStatus.textContent = 'Informe seu nome completo (nome e sobrenome).'; input.focus(); return; }
         if (!consent.checked) { certStatus.textContent = 'Marque o consentimento explícito antes de solicitar o certificado.'; consent.focus(); return; }
         const client = certificateClient();
         if (!CERTIFICATE_BACKEND_AVAILABLE || !client) {
@@ -1001,6 +1019,9 @@
       preparedInvitation.classList.add('hidden');
       preparedInvitation.classList.remove('no-print');
       certificateDocument.append(paper, learning);
+      if (!CERTIFICATE_BACKEND_AVAILABLE) {
+        form.hidden = true;
+      }
       wrap.append(form, certificateDocument);
       const savedCertificate = null;
       if (savedCertificate?.prepared && savedCertificate.name) {
