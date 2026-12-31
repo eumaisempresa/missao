@@ -31,6 +31,7 @@ async function setup() {
   let sessionToken = '';
   const backendClient = {
     getSessionToken: () => sessionToken,
+    revokeCertificateDisplayByToken: async (token) => { calls.push(['revoke', token]); return { revoked: true }; },
     getFinalAssessment: async (...args) => { calls.push(['get', ...args]); return { available: true, mode: 'legacy_written', challenge: 'Desafio oficial', deliverable: 'Entrega oficial', rubric: ['C1', 'C2', 'C3'], minTextChars: 150, minJustificationChars: 80 }; },
     startFinalAssessment: async (...args) => { calls.push(['start', ...args]); return { started: true, attemptToken: ATTEMPT, mode: 'legacy_written', expiresAt: '2099-01-01T00:00:00Z', minTextChars: 150, minJustificationChars: 80 }; },
     submitFinalAssessment: async (...args) => { calls.push(['submit', ...args]); return { submitted: true, replayed: false, score: 85, passed: true }; },
@@ -95,5 +96,8 @@ test('adapter real mantém certificado desligado e executa get/start/submit aute
   assert.deepEqual(Array.from(calls[2][3].rubricSelections), [true, true, true]);
   assert.match(official.querySelector('[role="status"]').textContent, /submetida pelo servidor.*Aprovada/);
   assert.equal(win.document.documentElement.outerHTML.includes(ATTEMPT), false, 'attemptToken não é exposto no DOM');
+  assert.equal(typeof win.EUPlusCertificateRevocationClient.revokeCertificateDisplayByToken, 'function', 'revogação privada permanece disponível com emissão desligada');
+  await win.EUPlusCertificateRevocationClient.revokeCertificateDisplayByToken('d'.repeat(64));
+  assert.deepEqual(calls[3], ['revoke', 'd'.repeat(64)]);
   dom.window.close();
 });

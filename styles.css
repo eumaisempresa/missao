@@ -30,6 +30,10 @@
 .reference-list{display:grid;gap:.65rem;margin:.5rem 0 0;padding-left:1.15rem}
 .reference-link{color:#735621;font-weight:700;text-underline-offset:3px}
 .reference-list .field-help{margin:.15rem 0 0}
+.private-credential-panel{margin-top:1.2rem;border-left:4px solid var(--gold)}
+.private-credential-reveal{display:grid;gap:.7rem;margin:.8rem 0}
+.private-credential-item{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;padding:.7rem;border:1px solid var(--line);border-radius:9px;background:#fbfaf5}
+.private-credential-value{flex:1 1 24rem;overflow-wrap:anywhere;color:var(--ink);font-size:.82rem;letter-spacing:.04em}
 .char-count{margin:.3rem 0 0;color:#8a3b29;font-size:.8rem;font-weight:700}
 .char-count.is-valid{color:#416b4a}
 .continue-hint{flex-basis:100%;margin-top:-.45rem;color:#dbe5e8;font-size:.82rem}

@@ -12,6 +12,9 @@
   let accessMode = 'temporary';
   let accountIdentity = null;
   let state = emptyState();
+  // Credenciais de revogação são entregues somente em memória. Nunca entram no
+  // progresso, exportação, URL, telemetria ou mensagens de diagnóstico.
+  let privateRevocationCredentials = [];
 
   const TEMPORARY_PROGRESS_WARNING = 'Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.';
 
@@ -89,6 +92,100 @@
     button.type = 'button';
     button.addEventListener('click', callback);
     return button;
+  }
+  function validRevocationCredential(value) {
+    return typeof value === 'string' && /^[a-f0-9]{64}$/i.test(value.trim());
+  }
+  function issuedRevocationCredential(result) {
+    if (!result || typeof result !== 'object') return '';
+    const certificate = result.certificate && typeof result.certificate === 'object' ? result.certificate : {};
+    const issued = result.issued && typeof result.issued === 'object' ? result.issued : {};
+    const token = [result.displayRevocationToken, result.revocationToken, result.revocationCredential,
+      issued.displayRevocationToken, issued.revocationToken, issued.revocationCredential,
+      certificate.displayRevocationToken, certificate.revocationToken, certificate.revocationCredential]
+      .find(validRevocationCredential);
+    return token ? token.trim().toLowerCase() : '';
+  }
+  function rememberRevocationCredential(result) {
+    const tokens = [];
+    const token = issuedRevocationCredential(result);
+    if (token) tokens.push(token);
+    if (Array.isArray(result?.revocationTokens)) result.revocationTokens.forEach((value) => {
+      if (validRevocationCredential(value)) tokens.push(value.trim().toLowerCase());
+    });
+    tokens.forEach((value) => { if (!privateRevocationCredentials.includes(value)) privateRevocationCredentials.push(value); });
+    return tokens.length > 0;
+  }
+  function receiveCertificateIssueResult(result, courseId, issuedForIdentity) {
+    if (issuedForIdentity && accessMode === 'account' && issuedForIdentity !== accountIdentity) return false;
+    if (!result || result.issued !== true) return false;
+    const remembered = rememberRevocationCredential(result);
+    if (remembered && location.hash.startsWith('#certificado/')) refreshPrivateCredentialPanel();
+    return remembered;
+  }
+  function refreshPrivateCredentialPanel() {
+    const current = document.querySelector('.private-credential-panel');
+    if (current) current.replaceWith(privateCredentialPanel());
+  }
+  function copyPrivateCredential(token, status) {
+    if (!validRevocationCredential(token)) return;
+    if (window.navigator.clipboard?.writeText) {
+      window.navigator.clipboard.writeText(token).then(() => { status.textContent = 'Credencial copiada. Guarde-a em local privado.'; })
+        .catch(() => { status.textContent = 'Não foi possível copiar automaticamente; use o botão de baixar.'; });
+      return;
+    }
+    window.prompt('Copie a credencial privada e guarde-a em local privado:', token);
+    status.textContent = 'Credencial pronta para copiar. Não a publique.';
+  }
+  function downloadPrivateCredential(token, status) {
+    if (!validRevocationCredential(token)) return;
+    const url = URL.createObjectURL(new Blob([`${token}\n`], { type: 'text/plain;charset=utf-8' }));
+    const anchor = document.createElement('a');
+    anchor.href = url;
+    anchor.download = 'euplus-credencial-revogacao.txt';
+    anchor.click();
+    URL.revokeObjectURL(url);
+    status.textContent = 'Credencial baixada. Guarde o arquivo em local privado e não o compartilhe.';
+  }
+  function privateCredentialPanel() {
+    const section = el('section', 'panel private-credential-panel no-print');
+    section.setAttribute('aria-labelledby', 'private-credential-title');
+    const title = el('h2', '', 'Revogar exibição pública de certificados');
+    title.id = 'private-credential-title';
+    section.append(title, el('p', '', 'A credencial abaixo é privada e não é salva no andamento desta trilha. Usá-la revoga a exibição pública dos certificados associados, sem apagar o certificado nem seu registro. Ela pode ser usada sem sessão após a limpeza do vínculo.'), el('p', 'field-help', 'Guarde a credencial em local privado. Não a publique nem a inclua em cópias de progresso.'));
+    const status = el('p', 'status-line');
+    status.setAttribute('role', 'status');
+    const reveal = el('div', 'private-credential-reveal');
+    privateRevocationCredentials.forEach((token, index) => {
+      const item = el('div', 'private-credential-item');
+      const code = el('code', 'private-credential-value', token);
+      code.setAttribute('aria-label', `Credencial privada de revogação ${index + 1}`);
+      item.append(code, actionButton('Copiar credencial', 'button button-secondary', () => copyPrivateCredential(token, status)), actionButton('Baixar credencial', 'button button-secondary', () => downloadPrivateCredential(token, status)));
+      reveal.appendChild(item);
+    });
+    if (!privateRevocationCredentials.length) reveal.append(el('p', 'field-help', 'Nenhuma credencial está sendo exibida nesta tela. Ela só aparece após uma emissão que a devolva explicitamente.'));
+    const label = el('label', 'field-label', 'Credencial privada para usar depois');
+    label.htmlFor = 'revocation-credential-input';
+    const input = el('input', 'text-input');
+    input.id = label.htmlFor;
+    input.type = 'password';
+    input.autocomplete = 'off';
+    input.maxLength = 64;
+    input.spellcheck = false;
+    const revoke = actionButton('Revogar exibição pública', 'button button-secondary', () => {
+      const token = input.value.trim();
+      if (!validRevocationCredential(token)) { status.textContent = 'Informe uma credencial privada válida de 64 caracteres hexadecimais.'; input.focus(); return; }
+      const handler = window.EUPlusCertificateRevocationClient;
+      const revokeByToken = handler && (typeof handler.revokeCertificateDisplayByToken === 'function' ? handler.revokeCertificateDisplayByToken : handler.revokeByToken);
+      if (typeof revokeByToken !== 'function') { status.textContent = 'A integração de revogação não está disponível; a credencial não foi enviada.'; return; }
+      revoke.disabled = true;
+      Promise.resolve(revokeByToken.call(handler, token)).then((result) => {
+        status.textContent = result && result.revoked === true ? 'Exibição pública revogada.' : 'A credencial não foi aceita; nada foi alterado.';
+      }).catch(() => { status.textContent = 'Não foi possível revogar agora; a credencial não foi registrada nesta página.'; })
+        .finally(() => { revoke.disabled = false; input.value = ''; });
+    });
+    section.append(reveal, label, input, revoke, status);
+    return section;
   }
   function hasFullName(value) {
     return String(value || '').trim().split(/\s+/).filter(Boolean).length >= 2;
@@ -924,7 +1021,7 @@
     );
     const status = el('p', 'feedback error', 'O serviço de certificado está indisponível. Solicitar, emitir, imprimir ou salvar o certificado está desabilitado; nenhum registro foi criado.');
     req.appendChild(status);
-    wrap.append(heading, req);
+    wrap.append(heading, req, privateCredentialPanel());
     {
       const form = el('section', 'panel no-print');
       const label = el('label', 'field-label', 'Nome completo para o certificado');
@@ -1044,6 +1141,8 @@
           }
           const certificate = await client.issueCourseCertificate(course.course_id, name, true);
           if (!isSuccessfulCertificateResponse(certificate)) throw new Error('Resposta de emissão inválida ou não emitida.');
+          rememberRevocationCredential(certificate);
+          refreshPrivateCredentialPanel();
           issuedCertificate = certificate;
           updatePaper(certificate);
           paper.classList.remove('hidden');
@@ -1294,6 +1393,9 @@
     replaceLearningState: replaceLearningState,
     getMode: function () { return accessMode; },
     normalizeLegacy: normalizeLegacyState
+  };
+  window.EUPlusCertificateDelivery = {
+    receiveIssueResult: receiveCertificateIssueResult
   };
   function loadCurriculum() {
     if (curriculumLoading) return;

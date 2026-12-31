@@ -206,7 +206,7 @@ test('sem submitted=true no status remoto não emite; sem consentimento público
   dom.window.close();
 });
 
-test('resposta V23 de emissão aceita replay/operationalLink mas não põe token ou link no documento', async () => {
+test('resposta V23 entrega credencial privada fora do documento e não expõe link operacional', async () => {
   const { client, calls } = makeClient();
   const { dom, win } = await setup({ gate: true, client });
   await enterCertificate(win);
@@ -216,7 +216,8 @@ test('resposta V23 de emissão aceita replay/operationalLink mas não põe token
   win.document.querySelector('.certificate-wrap button.button-primary').click(); await tick(); await tick(); await tick();
   assert.equal(calls.some((call) => call[0] === 'issueCourseCertificate'), true);
   assert.match(win.document.body.textContent, /TESTE-EU-123/);
-  assert.equal(win.document.documentElement.outerHTML.includes(DISPLAY_TOKEN), false);
+  assert.equal(win.document.querySelector('.private-credential-panel').textContent.includes(DISPLAY_TOKEN), true);
+  assert.equal(win.document.querySelector('.certificate-paper').textContent.includes(DISPLAY_TOKEN), false);
   assert.equal(win.document.documentElement.outerHTML.includes('private.example'), false);
   dom.window.close();
 });
@@ -285,7 +286,7 @@ test('serviço desligado oculta controles de certificado e mantém acesso aberto
   const { client } = makeClient();
   const { dom, win } = await setup({ client });
   await enterCertificate(win);
-  const form = win.document.querySelector('.certificate-wrap .panel.no-print');
+  const form = win.document.querySelector('.certificate-wrap form, .certificate-wrap > .panel.no-print:not(.private-credential-panel)');
   assert.equal(form.hidden, true);
   assert.equal(win.document.querySelector('#certificate-name-curso-teste'), null);
   assert.match(win.document.querySelector('.certificate-wrap').textContent, /serviço de certificado está indisponível/i);
@@ -324,5 +325,22 @@ test('nome de uma só palavra é rejeitado quando o serviço está ativo', async
   await tick();
   assert.equal(calls.some((call) => call[0] === 'issueCourseCertificate'), false);
   assert.match(win.document.querySelector('.certificate-wrap').textContent, /nome completo/i);
+  dom.window.close();
+});
+
+test('credencial entregue fica no painel privado, pode revogar sem sessão e não entra no progresso', async () => {
+  const { client } = makeClient({ hasSession: false });
+  const { dom, win } = await setup({ client });
+  const calls = [];
+  win.EUPlusCertificateRevocationClient = { revokeCertificateDisplayByToken: async (token) => { calls.push(token); return { revoked: true }; } };
+  await enterCertificate(win);
+  const input = win.document.querySelector('#revocation-credential-input');
+  input.value = DISPLAY_TOKEN;
+  win.document.querySelector('.private-credential-panel button').click();
+  await tick();
+  assert.deepEqual(calls, [DISPLAY_TOKEN]);
+  assert.match(win.document.querySelector('.private-credential-panel [role="status"]').textContent, /revogada/i);
+  assert.equal(input.value, '');
+  assert.equal(JSON.stringify(win.EUPlusFrontStagingBridge.getLearningState()).includes(DISPLAY_TOKEN), false);
   dom.window.close();
 });

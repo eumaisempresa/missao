@@ -4,7 +4,7 @@ import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 INDEX = ROOT / "index.html"
-VERSION = "20261231-official-result-consents-1"
+VERSION = "20261231-revocation-1"
 ASSETS = (
     "app.js",
     "integrada/euplus-course-client.js",
@@ -24,7 +24,7 @@ class AssetVersionContractTest(unittest.TestCase):
             if asset == "integrada/euplus-sync-ui.js":
                 self.assertIn(f'{asset}?v={VERSION}', self.html)
             else:
-                self.assertIn(f'{asset}?v=20261231-sync-assessment-2', self.html)
+                self.assertIn(f'{asset}?v={VERSION}', self.html)
 
     def test_old_readonly_cache_key_is_not_referenced(self):
         self.assertNotIn("20261231-readonly-availability", self.html)

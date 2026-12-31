@@ -59,7 +59,9 @@
     });
     var client = root.EUPlusCourseClient.createClient({ enabled: enabled, bridgeUrl: root.EUPlusMF_BRIDGE_URL, bridgeOrigin: root.EUPlusMF_BRIDGE_ORIGIN, frontId: frontId, consent: false });
     if (root.location && root.location.origin === root.EUPlusMF_SITE_ORIGIN && typeof client.getFinalAvailabilityReadOnly === 'function') root.EUPlusFinalAvailabilityClient = Object.freeze({ getFinalAvailabilityReadOnly: function (courseId) { return client.getFinalAvailabilityReadOnly(courseId); } });
-    if (certificateEnabled && typeof client.revokeCertificateDisplayByToken === 'function') {
+    // Revogação por credencial privada é independente da emissão: permanece
+    // disponível sem sessão e com o gate de emissão desligado.
+    if (typeof client.revokeCertificateDisplayByToken === 'function') {
       root.EUPlusCertificateRevocationClient = {
         revokeCertificateDisplayByToken: function (token) { return client.revokeCertificateDisplayByToken(token); }
       };
