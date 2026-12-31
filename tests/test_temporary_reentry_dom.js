@@ -30,8 +30,8 @@ test('estudo aberto não chama RPC e cadastro opt-in false não sincroniza', asy
   assert.equal(calls.get + calls.save, 0);
   panel.querySelector('[data-action="open-register"]').click();
   const form = panel.querySelector('[data-register]'); fill(form); form.elements.saveProgress.checked = false; form.elements.materialsOptIn.checked = true;
-  form.dispatchEvent(new dom.window.Event('submit', { bubbles: true, cancelable: true })); await tick();
-  form.elements.registrationCode.value = '123456'; form.dispatchEvent(new dom.window.Event('submit', { bubbles: true, cancelable: true })); await tick(); await tick();
+  panel.querySelector('[data-action="request-registration-code"]').click(); await tick();
+  form.elements.registrationCode.value = '123456'; panel.querySelector('[data-action="create-account"]').click(); await tick(); await tick();
   assert.equal(calls.register, 1); assert.equal(calls.payload.save, false); assert.equal(calls.payload.news, true); assert.equal(calls.get + calls.save, 0);
   mounted.destroy(); dom.window.close();
 });

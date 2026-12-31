@@ -70,13 +70,15 @@ function fillRegistration(panel, values = {}) {
 }
 
 async function submit(form, dom) { form.dispatchEvent(new dom.window.Event('submit', { bubbles: true, cancelable: true })); await tick(); }
+async function requestCode(panel) { panel.querySelector('[data-action="request-registration-code"]').click(); await tick(); }
+async function createAccount(panel) { panel.querySelector('[data-action="create-account"]').click(); await tick(); }
 
 test('registro com progresso true usa exatamente payload V22 e sincroniza sem consentimento implícito', async () => {
   const client = strictClient(); const { dom, mounted } = setup(client, { ...state(), books: { curso: { '1': 'rascunho local' } } });
   mounted.panel.querySelector('[data-action="open-register"]').click();
   const form = fillRegistration(mounted.panel); form.elements.saveProgress.checked = true; form.elements.materialsOptIn.checked = false;
-  await submit(form, dom); assert.equal(client.calls[0][0], 'mfRequestRegistrationCode');
-  form.elements.registrationCode.value = '123456'; await submit(form, dom);
+  await requestCode(mounted.panel); assert.equal(client.calls[0][0], 'mfRequestRegistrationCode');
+  form.elements.registrationCode.value = '123456'; await createAccount(mounted.panel);
   const registration = client.calls.find((entry) => entry[0] === 'mfRegisterAccount')[1];
   assert.equal(registration.saveProgressConsent, true); assert.equal(registration.newsConsent, false); assert.equal(registration.code, '123456');
   assert.ok(client.calls.some((entry) => entry[0] === 'mfGetLearningState')); assert.ok(client.calls.some((entry) => entry[0] === 'mfSaveLearningState'));
@@ -88,7 +90,7 @@ test('registro com progresso false mantém conta ativa sem RPC de leitura/grava�
   const client = strictClient(); const { dom, mounted } = setup(client);
   mounted.panel.querySelector('[data-action="open-register"]').click();
   const form = fillRegistration(mounted.panel); form.elements.saveProgress.checked = false; form.elements.materialsOptIn.checked = true;
-  await submit(form, dom); form.elements.registrationCode.value = '654321'; await submit(form, dom);
+  await requestCode(mounted.panel); form.elements.registrationCode.value = '654321'; await createAccount(mounted.panel);
   assert.equal(client.calls.some((entry) => entry[0] === 'mfGetLearningState'), false);
   assert.equal(client.calls.some((entry) => entry[0] === 'mfSaveLearningState'), false);
   assert.equal(mounted.panel.querySelector('[data-news]').checked, true);
@@ -118,4 +120,27 @@ test('conflito V22 é reportado sem sobrescrever e estado grande é rejeitado an
 
 test('estudo aberto não chama nenhuma RPC e cadastro não exige checkbox de progresso', async () => {
   const client = strictClient(); const { dom, mounted } = setup(client); mounted.panel.querySelector('[data-action="study"]').click(); assert.match(mounted.panel.querySelector('[data-status]').textContent, /sem conta e sem código/); assert.equal(client.calls.length, 0); mounted.destroy(); dom.window.close();
+});
+
+test('cadastro separa etapas, não afirma envio, mostra erro e ignora duplo clique', async () => {
+  let requestCalls = 0;
+  let rejectRequest;
+  const requestPromise = new Promise((resolve, reject) => { rejectRequest = reject; });
+  const client = strictClient();
+  client.requestRegistrationCode = () => { requestCalls += 1; return requestPromise; };
+  const { dom, mounted } = setup(client);
+  const panel = mounted.panel;
+  panel.querySelector('[data-action="open-register"]').click();
+  const form = fillRegistration(panel);
+  const request = panel.querySelector('[data-action="request-registration-code"]');
+  const create = panel.querySelector('[data-action="create-account"]');
+  assert.equal(request.hidden, false); assert.equal(create.hidden, false); assert.equal(create.disabled, true);
+  request.click(); request.click();
+  assert.equal(requestCalls, 1); assert.equal(request.disabled, true); assert.equal(create.disabled, true);
+  rejectRequest(new Error('backend uniforme'));
+  await tick();
+  assert.match(panel.querySelector('[data-status]').textContent, /Não foi possível processar a solicitação/);
+  assert.doesNotMatch(panel.querySelector('[data-status]').textContent, /enviado/i);
+  assert.equal(request.disabled, false); assert.equal(create.disabled, true);
+  mounted.destroy(); dom.window.close();
 });

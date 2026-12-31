@@ -86,10 +86,10 @@ test('cadastro público exige código e mantém separadas as escolhas de consent
   for (const [name, value] of [['firstName', 'Ana'], ['currentRole', 'Analista'], ['desiredRole', 'Gestora'], ['email', 'ana@example.com']]) form.elements[name].value = value;
   form.elements.saveProgress.checked = true;
   form.elements.materialsOptIn.checked = false;
-  form.dispatchEvent(new dom.window.Event('submit', { bubbles: true, cancelable: true })); await tick();
+  mounted.panel.querySelector('[data-action="request-registration-code"]').click(); await tick();
   assert.deepEqual(calls[0], ['request', 'ana@example.com']);
   form.elements.registrationCode.value = '123456';
-  form.dispatchEvent(new dom.window.Event('submit', { bubbles: true, cancelable: true })); await tick();
+  mounted.panel.querySelector('[data-action="create-account"]').click(); await tick();
   assert.equal(calls[1][4], true); assert.equal(calls[1][5], false);
   mounted.destroy(); dom.window.close();
 });
