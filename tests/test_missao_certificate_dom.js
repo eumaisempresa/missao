@@ -344,3 +344,40 @@ test('credencial entregue fica no painel privado, pode revogar sem sessão e nã
   assert.equal(JSON.stringify(win.EUPlusFrontStagingBridge.getLearningState()).includes(DISPLAY_TOKEN), false);
   dom.window.close();
 });
+
+test('resposta tardia de emissão não atravessa logout/troca de identidade', async () => {
+  let resolveIssue;
+  const delayedIssue = new Promise((resolve) => { resolveIssue = resolve; });
+  const { client, calls } = makeClient({ issue: delayedIssue });
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  win.dispatchEvent(new win.CustomEvent('euplus:access-mode-changed', {
+    detail: { mode: 'account', frontId: 'missao', identityKey: 'A' }
+  }));
+  win.document.querySelector('#certificate-name-curso-teste').value = 'Pessoa Exemplo';
+  const consent = win.document.querySelector('#certificate-consent-curso-teste');
+  consent.checked = true;
+  consent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  await tick();
+  win.document.querySelector('.certificate-wrap button.button-primary').click();
+  await tick(); await tick();
+  assert.equal(calls.some((call) => call[0] === 'issueCourseCertificate'), true);
+
+  win.dispatchEvent(new win.CustomEvent('euplus:access-mode-changed', {
+    detail: { mode: 'account', frontId: 'missao', identityKey: 'B' }
+  }));
+  resolveIssue(ISSUE);
+  await tick(); await tick();
+  assert.equal(win.document.body.textContent.includes(DISPLAY_TOKEN), false);
+  assert.equal(win.document.querySelector('.certificate-paper').textContent, '');
+  assert.equal(win.document.querySelector('.private-credential-reveal').textContent.includes(DISPLAY_TOKEN), false);
+
+  const input = win.document.querySelector('#revocation-credential-input');
+  const revoked = [];
+  win.EUPlusCertificateRevocationClient = { revokeCertificateDisplayByToken: async (token) => { revoked.push(token); return { revoked: true }; } };
+  input.value = DISPLAY_TOKEN;
+  win.document.querySelector('.private-credential-panel button').click();
+  await tick();
+  assert.deepEqual(revoked, [DISPLAY_TOKEN], 'credencial guardada continua utilizável manualmente após a troca');
+  dom.window.close();
+});

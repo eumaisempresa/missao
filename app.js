@@ -11,6 +11,8 @@
   const CERTIFICATE_BACKEND_AVAILABLE = false;
   let accessMode = 'temporary';
   let accountIdentity = null;
+  // Invalida operações de conta pendentes após logout ou troca de identidade.
+  let identityEpoch = 0;
   let state = emptyState();
   // Credenciais de revogação são entregues somente em memória. Nunca entram no
   // progresso, exportação, URL, telemetria ou mensagens de diagnóstico.
@@ -116,8 +118,16 @@
     tokens.forEach((value) => { if (!privateRevocationCredentials.includes(value)) privateRevocationCredentials.push(value); });
     return tokens.length > 0;
   }
-  function receiveCertificateIssueResult(result, courseId, issuedForIdentity) {
-    if (issuedForIdentity && accessMode === 'account' && issuedForIdentity !== accountIdentity) return false;
+  function currentIdentityContext() {
+    return { epoch: identityEpoch, mode: accessMode, identity: accountIdentity };
+  }
+  function isCurrentIdentityContext(context) {
+    return Boolean(context && context.epoch === identityEpoch
+      && context.mode === accessMode && context.identity === accountIdentity);
+  }
+  function receiveCertificateIssueResult(result, courseId, issuedForIdentity, issuedAtEpoch) {
+    if (issuedAtEpoch !== undefined && issuedAtEpoch !== identityEpoch) return false;
+    if (issuedForIdentity && (accessMode !== 'account' || issuedForIdentity !== accountIdentity)) return false;
     if (!result || result.issued !== true) return false;
     const remembered = rememberRevocationCredential(result);
     if (remembered && location.hash.startsWith('#certificado/')) refreshPrivateCredentialPanel();
@@ -1130,16 +1140,21 @@
         }
         show.disabled = true;
         certStatus.textContent = 'Registrando o aceite dos termos e consultando a avaliação final oficial…';
+        const issueContext = currentIdentityContext();
+        const stillCurrent = () => isCurrentIdentityContext(issueContext);
         try {
           const consentResult = await client.setCertificateConsent(true);
+          if (!stillCurrent()) return;
           if (!isPersistedCertificateConsent(consentResult)) throw new Error('O servidor não confirmou o aceite dos termos.');
           issueConsentForSession = true;
           const certification = await client.getCourseCertificationStatus(course.course_id);
+          if (!stillCurrent()) return;
           if (!certification || certification.courseId !== course.course_id || !hasOfficialFinalAssessmentProof(certification)) {
             certStatus.textContent = 'A emissão continua bloqueada: o servidor exige cadastro, aceite persistido e avaliação final oficial com nota mínima de 70%. Nenhum certificado foi emitido.';
             return;
           }
           const certificate = await client.issueCourseCertificate(course.course_id, name, true);
+          if (!stillCurrent()) return;
           if (!isSuccessfulCertificateResponse(certificate)) throw new Error('Resposta de emissão inválida ou não emitida.');
           rememberRevocationCredential(certificate);
           refreshPrivateCredentialPanel();
@@ -1152,9 +1167,10 @@
           print.disabled = false;
           certStatus.textContent = 'Certificado emitido pelo servidor. Você pode imprimir ou salvar em PDF.';
         } catch (error) {
+          if (!stillCurrent()) return;
           certStatus.textContent = `Não foi possível emitir: ${error && error.message ? error.message : 'o servidor recusou a solicitação'}. Nenhum sucesso local foi registrado.`;
         } finally {
-          show.disabled = false;
+          if (stillCurrent()) show.disabled = false;
         }
       });
       show.disabled = true;
@@ -1329,6 +1345,8 @@
   const clearButton = document.getElementById('clear-data');
   function clearLearningState(reason) {
     state = emptyState();
+    privateRevocationCredentials = [];
+    identityEpoch += 1;
     if (reason) saveStatus.textContent = reason;
     render();
     dispatchLearningChange('identity-clear', true);
