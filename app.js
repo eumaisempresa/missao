@@ -1410,6 +1410,8 @@
     clearLearningState: clearLearningState,
     replaceLearningState: replaceLearningState,
     getMode: function () { return accessMode; },
+    getAccountIdentity: function () { return accountIdentity || ''; },
+    getIdentityEpoch: function () { return identityEpoch; },
     normalizeLegacy: normalizeLegacyState
   };
   window.EUPlusCertificateDelivery = {

@@ -4,7 +4,7 @@ import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 INDEX = ROOT / "index.html"
-VERSION = "20261231-revocation-1"
+VERSION = "20261231-issue-context-2"
 ASSETS = (
     "app.js",
     "integrada/euplus-course-client.js",

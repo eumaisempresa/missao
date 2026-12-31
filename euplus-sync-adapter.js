@@ -72,10 +72,11 @@
       var issue = client[method];
       client[method] = function () {
         var issuanceIdentity = bridge.getAccountIdentity ? bridge.getAccountIdentity() : '';
+        var issuanceEpoch = bridge.getIdentityEpoch ? bridge.getIdentityEpoch() : undefined;
         var courseId = arguments[0];
         return issue.apply(client, arguments).then(function (result) {
           if (root.EUPlusCertificateDelivery && typeof root.EUPlusCertificateDelivery.receiveIssueResult === 'function') {
-            root.EUPlusCertificateDelivery.receiveIssueResult(result, courseId, issuanceIdentity);
+            root.EUPlusCertificateDelivery.receiveIssueResult(result, courseId, issuanceIdentity, issuanceEpoch);
           }
           return result;
         });
