@@ -19,7 +19,7 @@
     'mfSaveStudentProfile', 'mfGetStudentProfile', 'mfGetContactMaterialsConsent', 'mfSetContactMaterialsConsent', 'mfSaveCourseProgress',
     'mfGetCourseProgress', 'mfSetConsentPreferences', 'mfGetLearningState', 'mfSaveLearningState',
     'mfSetCertificateConsent', 'mfSetCertificateDisplayConsent', 'mfRevokeCertificateDisplayConsent', 'mfRevokeCertificateDisplayByToken',
-    'mfGetFinalAssessment', 'mfStartModuleQuiz', 'mfStartFinalAssessment', 'mfSubmitModuleQuiz', 'mfSubmitFinalAssessment',
+    'mfGetFinalAvailabilityReadOnly', 'mfGetFinalAssessment', 'mfStartModuleQuiz', 'mfStartFinalAssessment', 'mfSubmitModuleQuiz', 'mfSubmitFinalAssessment',
     'mfSaveLeadershipProfile', 'mfGetCourseCertificationStatus', 'mfSaveCertificateEvidence', 'mfIssueCourseCertificate', 'mfValidateCourseCertificate', 'mfDeleteMultiFrontData'
   ]);
   const API_ROUTE_BY_METHOD = Object.freeze({
@@ -332,6 +332,7 @@
     const settings = Object.assign({ enabled: false, bridgeUrl: '', frontId: '', sessionToken: '', consent: false }, options || {});
     if (!validFront(settings.frontId)) throw new Error('frontId deve ser uma das cinco frentes EU+: empreender, negocio, gestor, vida ou missao.');
     const transport = createTransport(settings);
+    const finalAvailabilityRequests = new Map();
     let optIn = settings.consent === true;
     let sessionToken = cleanString(settings.sessionToken, 240);
     let accountState = null;
@@ -436,6 +437,15 @@
       return payloadBase(token, settings.frontId, courseId);
     }
     function getFinalAssessment(courseId) { return transport.request('mfGetFinalAssessment', authenticatedCoursePayload(courseId)); }
+    function getFinalAvailabilityReadOnly(courseId) {
+      const cleanCourseId = cleanString(courseId, 120);
+      if (!validCourse(cleanCourseId)) return Promise.reject(new Error('courseId obrigatório.'));
+      if (finalAvailabilityRequests.has(cleanCourseId)) return finalAvailabilityRequests.get(cleanCourseId);
+      const request = transport.request('mfGetFinalAvailabilityReadOnly', { frontId: cleanString(settings.frontId, 40).toLowerCase(), courseId: cleanCourseId })
+        .catch((error) => { finalAvailabilityRequests.delete(cleanCourseId); throw error; });
+      finalAvailabilityRequests.set(cleanCourseId, request);
+      return request;
+    }
     function startModuleQuiz(courseId, moduleNumber) {
       if (!validModuleNumber(moduleNumber)) return Promise.reject(new Error('moduleNumber inválido.'));
       return transport.request('mfStartModuleQuiz', Object.assign(authenticatedCoursePayload(courseId), { moduleNumber }));
@@ -487,7 +497,7 @@
         return result;
       });
     }
-    return { channel: CHANNEL, frontId: settings.frontId, isEnabled: transport.enabled, isOptedIn: () => optIn, setOptIn, setSessionToken, clearSession, getSessionToken: () => sessionToken, getAccountState: () => accountState, requestRegistrationCode, registerAccount, requestEmailCode, confirmEmailCode, load, saveProfile, setContactMaterialsConsent, setConsentPreferences, getContactMaterialsConsent, setCertificateConsent, setCertificateDisplayConsent, revokeCertificateDisplayByToken, getProfile, saveCourseProgress, getCourseProgress, getFinalAssessment, startModuleQuiz, submitModuleQuiz, saveCertificateEvidence, getCourseCertificationStatus, startFinalAssessment, submitFinalAssessment, consentLearning, getLearningState, saveLearningState, issueCourseCertificate, validateCourseCertificate, deleteMultiFrontData, dispose: transport.dispose, hasIframe: transport.hasFrame, getTargetOrigin: transport.getTargetOrigin };
+    return { channel: CHANNEL, frontId: settings.frontId, isEnabled: transport.enabled, isOptedIn: () => optIn, setOptIn, setSessionToken, clearSession, getSessionToken: () => sessionToken, getAccountState: () => accountState, requestRegistrationCode, registerAccount, requestEmailCode, confirmEmailCode, load, saveProfile, setContactMaterialsConsent, setConsentPreferences, getContactMaterialsConsent, setCertificateConsent, setCertificateDisplayConsent, revokeCertificateDisplayByToken, getProfile, saveCourseProgress, getCourseProgress, getFinalAvailabilityReadOnly, getFinalAssessment, startModuleQuiz, submitModuleQuiz, saveCertificateEvidence, getCourseCertificationStatus, startFinalAssessment, submitFinalAssessment, consentLearning, getLearningState, saveLearningState, issueCourseCertificate, validateCourseCertificate, deleteMultiFrontData, dispose: transport.dispose, hasIframe: transport.hasFrame, getTargetOrigin: transport.getTargetOrigin };
   }
   return { CHANNEL, FRONTS: Array.from(FRONTS), DEFAULT_BRIDGE_ORIGIN, PROFILE_KEYS, PROGRESS_KEYS, DELETE_CONFIRMATION, API_ROUTE_BY_METHOD, SUPPORTED_ACTIONS: Array.from(ACTIONS), whitelistProfile, whitelistProgress, createTransport, createClient };
 });
