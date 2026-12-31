@@ -155,19 +155,19 @@
       '<p class="euplus-lead">Estudar é aberto, sem conta e sem código. O cadastro é opcional.</p>' +
       '<p class="euplus-help">Você pode continuar estudando neste dispositivo ou criar uma conta para escolher se deseja salvar seu progresso.</p>' +
       '<div data-entry><div class="euplus-form-actions"><button type="button" class="euplus-primary" data-action="study">Continuar estudando</button><button type="button" class="euplus-secondary" data-action="open-register">Criar cadastro opcional</button><button type="button" class="euplus-secondary" data-action="open-login">Entrar</button></div></div>' +
-      '<form data-register hidden><h3>Cadastro opcional</h3><label>Primeiro nome<input name="firstName" autocomplete="given-name" maxlength="60" required></label><label>Cargo atual<input name="currentRole" maxlength="120" required></label><label>Cargo desejado<input name="desiredRole" maxlength="120" required></label><label>E-mail<input name="email" type="email" autocomplete="email" maxlength="254" required></label><label>Código de cadastro<input name="registrationCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}"><span>Solicite o código e depois informe os 6 dígitos.</span></label><label>WhatsApp <span>(opcional)</span><input name="whatsapp" type="tel" autocomplete="tel" maxlength="30"></label><label class="euplus-consent-check"><input type="checkbox" name="saveProgress"><span>Quero salvar meu progresso, Books, respostas e textos na conta (opcional).</span></label><label class="euplus-consent-check"><input type="checkbox" name="materialsOptIn"><span>Autorizo receber novidades por e-mail (opcional).</span></label><div class="euplus-form-actions"><button type="button" class="euplus-primary" data-action="request-registration-code">Enviar código</button><button type="button" class="euplus-primary" data-action="create-account" disabled>Criar cadastro</button><button type="button" class="euplus-secondary" data-action="cancel">Voltar</button></div></form>' +
+      '<form data-register hidden><h3>Cadastro opcional</h3><label>Primeiro nome<input name="firstName" autocomplete="given-name" maxlength="60" required></label><label>Cargo atual<input name="currentRole" maxlength="120" required></label><label>Cargo desejado<input name="desiredRole" maxlength="120" required></label><label>E-mail<input name="email" type="email" autocomplete="email" maxlength="254" required></label><label>Código de cadastro<input name="registrationCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}"><span>Solicite o código e depois informe os 6 dígitos.</span></label><label>WhatsApp <span>(opcional)</span><input name="whatsapp" type="tel" autocomplete="tel" maxlength="30"></label><fieldset><legend>Escolhas opcionais de consentimento</legend><label class="euplus-consent-check"><input type="checkbox" name="saveProgress"><span>Quero salvar meu progresso, Books, respostas e textos na conta (opcional).</span></label><label class="euplus-consent-check"><input type="checkbox" name="materialsOptIn"><span>Autorizo receber novidades por e-mail (opcional).</span></label><label class="euplus-consent-check"><input type="checkbox" name="certificateIssueConsent"><span>Li os termos e autorizo a emissão do certificado, se eu cumprir os requisitos oficiais (opcional).</span></label><label class="euplus-consent-check"><input type="checkbox" name="certificateDisplayConsent"><span>Autorizo a exibição pública do certificado, separadamente e de forma opcional (opcional).</span></label></fieldset><div class="euplus-form-actions"><button type="button" class="euplus-primary" data-action="request-registration-code">Enviar código</button><button type="button" class="euplus-primary" data-action="create-account" disabled>Criar cadastro</button><button type="button" class="euplus-secondary" data-action="cancel">Voltar</button></div></form>' +
       '<form data-login hidden><h3>Entrar</h3><label>E-mail<input name="email" type="email" autocomplete="email" maxlength="254" required></label><label>Código de login<input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}"></label><div class="euplus-form-actions"><button type="submit" class="euplus-primary">Enviar código / entrar</button><button type="button" class="euplus-secondary" data-action="cancel">Voltar</button></div></form>' +
-      '<div data-account hidden><strong data-account-label></strong><label class="euplus-consent-check"><input type="checkbox" data-news><span>Autorizo receber novidades por e-mail (opcional).</span></label><button type="button" class="euplus-secondary" data-action="save-news">Salvar preferência</button><button type="button" class="euplus-secondary" data-action="logout">Sair da conta</button></div>' +
+      '<div data-account hidden><strong data-account-label></strong><label class="euplus-consent-check"><input type="checkbox" data-news><span>Autorizo receber novidades por e-mail (opcional).</span></label><button type="button" class="euplus-secondary" data-action="save-news">Salvar preferência</button><button type="button" class="euplus-secondary" data-action="retry-certificate-consents" hidden>Repetir consentimentos de certificado não confirmados</button><button type="button" class="euplus-secondary" data-action="logout">Sair da conta</button></div>' +
       '<div class="euplus-status" data-status role="status" aria-live="polite"></div>';
     root.appendChild(panel);
     panel.querySelector('#euplus-sync-title').textContent = text(o.title || 'Acesso e andamento opcional', 120);
-    var entry = panel.querySelector('[data-entry]'), registerForm = panel.querySelector('[data-register]'), loginForm = panel.querySelector('[data-login]'), account = panel.querySelector('[data-account]'), status = panel.querySelector('[data-status]'), requestRegistrationButton = panel.querySelector('[data-action="request-registration-code"]'), createAccountButton = panel.querySelector('[data-action="create-account"]'), epoch = 0, destroyed = false, registrationRequested = false, registrationBusy = false, loggedIn = false, accountIdentity = null;
+    var entry = panel.querySelector('[data-entry]'), registerForm = panel.querySelector('[data-register]'), loginForm = panel.querySelector('[data-login]'), account = panel.querySelector('[data-account]'), status = panel.querySelector('[data-status]'), requestRegistrationButton = panel.querySelector('[data-action="request-registration-code"]'), createAccountButton = panel.querySelector('[data-action="create-account"]'), epoch = 0, destroyed = false, registrationRequested = false, registrationBusy = false, loggedIn = false, accountIdentity = null, pendingCertificateConsents = null;
     function say(message, error) { status.textContent = escapeText(message); status.className = 'euplus-status' + (error ? ' is-error' : ''); }
     function current(e) { return !destroyed && e === epoch; }
     function showEntry() { entry.hidden = false; registerForm.hidden = true; loginForm.hidden = true; account.hidden = true; panel.querySelector('[data-badge]').hidden = true; }
     function showAccount() { entry.hidden = true; registerForm.hidden = true; loginForm.hidden = true; account.hidden = false; panel.querySelector('[data-badge]').hidden = false; panel.querySelector('[data-badge]').textContent = 'Conta ativa'; }
     function setRegistrationBusy(value) { registrationBusy = value === true; requestRegistrationButton.disabled = registrationBusy; createAccountButton.disabled = registrationBusy || !registrationRequested; }
-    function resetForms() { if (registerForm.reset) registerForm.reset(); if (loginForm.reset) loginForm.reset(); registrationRequested = false; setRegistrationBusy(false); }
+    function resetForms() { if (registerForm.reset) registerForm.reset(); if (loginForm.reset) loginForm.reset(); registrationRequested = false; pendingCertificateConsents = null; setRegistrationBusy(false); }
     function emitAccessMode(mode, identity, isNewAccount) {
       if (!target || typeof target.dispatchEvent !== 'function' || typeof target.CustomEvent !== 'function') return;
       target.dispatchEvent(new target.CustomEvent('euplus:access-mode-changed', { detail: { mode: mode, frontId: text(o.frontId, 40), identityKey: text(identity, 4096), isNewAccount: isNewAccount === true } }));
@@ -184,6 +184,30 @@
       emitAccessMode('temporary', '', false);
       say(message || 'Sessão encerrada. Você pode continuar estudando ou entrar novamente.');
     }
+    function validateCertificateConsent(result, consent) { return !!(result && result.saved === true && result.certificateConsent === consent && result.certificateIssueConsent === consent); }
+    function validateCertificateDisplayConsent(result, consent) { return !!(result && result.saved === true && result.certificateDisplayConsent === consent); }
+    function processCertificateConsents(e) {
+      var choices = pendingCertificateConsents;
+      if (!choices || !client || typeof client.getSessionToken !== 'function' || !client.getSessionToken()) return Promise.resolve();
+      var tasks = [];
+      if (choices.issue === true) tasks.push({ name: 'emissão', call: function () { if (typeof client.setCertificateConsent !== 'function') return Promise.reject(new Error('chamada oficial indisponível')); return client.setCertificateConsent(true); }, valid: function (r) { return validateCertificateConsent(r, true); } });
+      if (choices.display === true) tasks.push({ name: 'exibição pública', call: function () { if (typeof client.setCertificateDisplayConsent !== 'function') return Promise.reject(new Error('chamada oficial indisponível')); return client.setCertificateDisplayConsent(true); }, valid: function (r) { return validateCertificateDisplayConsent(r, true); } });
+      if (!tasks.length) return Promise.resolve();
+      return tasks.reduce(function (chain, task) { return chain.then(function () {
+        if (!current(e)) return null;
+        say('Salvando consentimento de ' + task.name + '…');
+        return Promise.resolve(task.call()).then(function (result) {
+          if (!task.valid(result)) throw new Error('O servidor não confirmou o consentimento de ' + task.name + '.');
+          if (pendingCertificateConsents) pendingCertificateConsents[task.name === 'emissão' ? 'issue' : 'display'] = false;
+          return result;
+        }).catch(function (error) {
+          if (current(e)) { panel.querySelector('[data-action="retry-certificate-consents"]').hidden = false; say('Consentimento de ' + task.name + ' não confirmado: ' + errorText(error) + ' Tente novamente sem refazer o cadastro.', true); }
+          return null;
+        });
+      }); }, Promise.resolve()).then(function () {
+        if (current(e) && pendingCertificateConsents && !pendingCertificateConsents.issue && !pendingCertificateConsents.display) { panel.querySelector('[data-action="retry-certificate-consents"]').hidden = true; say('Cadastro criado; escolhas de consentimento confirmadas pelo servidor.'); }
+      });
+    }
     function activateAccount(result, isNew, saveRequested) {
       var r = obj(result), resultState = obj(r.state), clientState = client && typeof client.getAccountState === 'function' ? obj(client.getAccountState()) : {}, state = Object.assign({}, clientState, resultState), canSync = state.saveProgressConsent === true || r.saveProgressConsent === true;
       var identity = text(r.accountId || r.accountEmail || r.email || resultState.email || (client && typeof client.getSessionToken === 'function' ? client.getSessionToken() : ''), 4096);
@@ -198,6 +222,7 @@
       var e = epoch;
       panel.querySelector('[data-news]').checked = state.newsConsent === true;
       if (canSync) coordinator.syncAll().then(function (x) { if (current(e) && x && x.saved) say(isNew ? 'Cadastro criado e andamento sincronizado.' : 'Login concluído e andamento sincronizado.'); }).catch(function (x) { if (current(e)) { if (isExpiredAccessError(x)) clearSession('A sessão da conta expirou ou é inválida. Você pode entrar novamente.'); else say('Conta ativa; sincronização não confirmada: ' + errorText(x), true); } });
+      if (isNew) processCertificateConsents(e);
     }
     panel.querySelector('[data-action="study"]').addEventListener('click', function () { say('Você pode estudar sem conta e sem código.'); });
     panel.querySelector('[data-action="open-register"]').addEventListener('click', function () { entry.hidden = true; registerForm.hidden = false; loginForm.hidden = true; registerForm.elements.firstName.focus(); });
@@ -227,7 +252,8 @@
       if (!client || !client.isEnabled || typeof client.registerAccount !== 'function') return say('Cadastro não configurado nesta cópia.', true);
       var e = ++epoch;
       setRegistrationBusy(true); say('Criando seu cadastro…');
-      return Promise.resolve(client.registerAccount(profile.email, code, profile, registerForm.elements.saveProgress.checked, registerForm.elements.materialsOptIn.checked)).then(function (r) { if (current(e)) { setRegistrationBusy(false); activateAccount(r, true, registerForm.elements.saveProgress.checked); } }).catch(function (x) { if (current(e)) { setRegistrationBusy(false); say('Não foi possível concluir o cadastro: ' + errorText(x), true); } });
+      pendingCertificateConsents = { issue: registerForm.elements.certificateIssueConsent.checked, display: registerForm.elements.certificateDisplayConsent.checked };
+      return Promise.resolve(client.registerAccount(profile.email, code, profile, registerForm.elements.saveProgress.checked, registerForm.elements.materialsOptIn.checked)).then(function (r) { if (current(e)) { setRegistrationBusy(false); activateAccount(r, true, registerForm.elements.saveProgress.checked); } }).catch(function (x) { if (current(e)) { pendingCertificateConsents = null; setRegistrationBusy(false); say('Não foi possível concluir o cadastro: ' + errorText(x), true); } });
     });
     registerForm.addEventListener('submit', function (event) { event.preventDefault(); say('Escolha “Enviar código” ou “Criar cadastro”.', true); });
     loginForm.addEventListener('submit', function (event) {
@@ -241,6 +267,7 @@
       Promise.resolve(client.confirmEmailCode(email, code)).then(function (r) { if (current(e)) activateAccount(r, false, false); }).catch(function (x) { if (current(e)) say('Código de login não validado: ' + errorText(x), true); });
     });
     panel.querySelector('[data-action="save-news"]').addEventListener('click', function () { var e = epoch, consent = panel.querySelector('[data-news]').checked, accountState = client && typeof client.getAccountState === 'function' ? obj(client.getAccountState()) : {}; if (!client || typeof client.setConsentPreferences !== 'function') return say('Preferência não configurada nesta cópia.', true); if (typeof accountState.saveProgressConsent !== 'boolean') return say('A preferência de salvamento não está disponível.', true); say('Salvando sua preferência…'); Promise.resolve(client.setConsentPreferences(accountState.saveProgressConsent, consent)).then(function () { if (current(e)) say(consent ? 'Autorização registrada.' : 'Autorização removida.'); }).catch(function (x) { if (current(e)) say('Preferência não salva: ' + errorText(x), true); }); });
+    panel.querySelector('[data-action="retry-certificate-consents"]').addEventListener('click', function () { if (!pendingCertificateConsents) return say('Não há consentimentos de certificado pendentes.', true); processCertificateConsents(epoch); });
     panel.querySelector('[data-action="logout"]').addEventListener('click', function () { clearSession('Você saiu da conta. Você pode continuar estudando ou entrar novamente.'); });
     o.onSaved = function (r) { if (r && r.saved === true) say(r.restored === true ? 'Andamento recuperado da conta.' : 'Andamento salvo na conta.'); };
     return { coordinator: coordinator, panel: panel, access: null, destroy: function () { if (destroyed) return; destroyed = true; epoch += 1; coordinator.close(); panel.remove(); } };

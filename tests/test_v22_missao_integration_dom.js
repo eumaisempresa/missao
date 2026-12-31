@@ -39,6 +39,14 @@ function strictClient(options = {}) {
       optedIn = saveProgressConsent;
       return Promise.resolve({ saved: true, saveProgressConsent, newsConsent });
     },
+    setCertificateConsent(consent) {
+      calls.push(['mfSetCertificateConsent', { sessionToken: account && account.sessionToken, consent }]);
+      return Promise.resolve(options.certificateConsentResult || { saved: true, certificateConsent: consent, certificateIssueConsent: consent });
+    },
+    setCertificateDisplayConsent(consent) {
+      calls.push(['mfSetCertificateDisplayConsent', { sessionToken: account && account.sessionToken, consent }]);
+      return Promise.resolve(options.certificateDisplayResult || { saved: true, certificateDisplayConsent: consent });
+    },
     getLearningState() { calls.push(['mfGetLearningState', { sessionToken: account && account.sessionToken, frontId: FRONT_ID }]); return Promise.resolve(typeof remote === 'function' ? remote() : remote); },
     saveLearningState(snapshot, expectedRevision) {
       calls.push(['mfSaveLearningState', { sessionToken: account && account.sessionToken, frontId: FRONT_ID, state: snapshot, expectedRevision }]);
@@ -46,7 +54,7 @@ function strictClient(options = {}) {
     },
     dispose() {},
   };
-  const allowed = new Set(['mfRequestRegistrationCode', 'mfRegisterAccount', 'mfRequestEmailCode', 'mfConfirmEmailCode', 'mfSetConsentPreferences', 'mfGetLearningState', 'mfSaveLearningState', 'clearSession']);
+  const allowed = new Set(['mfRequestRegistrationCode', 'mfRegisterAccount', 'mfRequestEmailCode', 'mfConfirmEmailCode', 'mfSetConsentPreferences', 'mfSetCertificateConsent', 'mfSetCertificateDisplayConsent', 'mfGetLearningState', 'mfSaveLearningState', 'clearSession']);
   for (const name of Object.keys(client)) {
     if (typeof client[name] === 'function' && !['setOptIn', 'isOptedIn', 'getAccountState', 'getSessionToken', 'dispose'].includes(name)) {
       const original = client[name];
@@ -95,6 +103,34 @@ test('registro com progresso false mantém conta ativa sem RPC de leitura/grava�
   assert.equal(client.calls.some((entry) => entry[0] === 'mfSaveLearningState'), false);
   assert.equal(mounted.panel.querySelector('[data-news]').checked, true);
   mounted.destroy(); dom.window.close();
+});
+
+test('cadastro exibe quatro escolhas opcionais desmarcadas e envia certificados somente após sessão', async () => {
+  const client = strictClient(); const { dom, mounted } = setup(client);
+  mounted.panel.querySelector('[data-action="open-register"]').click();
+  const form = fillRegistration(mounted.panel);
+  for (const name of ['saveProgress', 'materialsOptIn', 'certificateIssueConsent', 'certificateDisplayConsent']) assert.equal(form.elements[name].checked, false);
+  form.elements.certificateIssueConsent.checked = true; form.elements.certificateDisplayConsent.checked = true;
+  await requestCode(mounted.panel); form.elements.registrationCode.value = '234567'; await createAccount(mounted.panel); await tick();
+  const registration = client.calls.find((entry) => entry[0] === 'mfRegisterAccount')[1];
+  assert.deepEqual(Object.keys(registration).sort(), ['code', 'email', 'newsConsent', 'profile', 'saveProgressConsent'].sort());
+  assert.deepEqual(client.calls.filter((entry) => entry[0].startsWith('mfSetCertificate')).map((entry) => entry[0]), ['mfSetCertificateConsent', 'mfSetCertificateDisplayConsent']);
+  mounted.destroy(); dom.window.close();
+});
+
+test('falha de consentimento preserva apenas a chamada falhada e permite repetir sem novo cadastro', async () => {
+  let attempts = 0;
+  const client = strictClient({ certificateDisplayResult: { saved: false, certificateDisplayConsent: true } });
+  const original = client.setCertificateDisplayConsent;
+  client.setCertificateDisplayConsent = (...args) => { attempts += 1; return attempts === 1 ? Promise.reject(new Error('indisponível')) : original(...args); };
+  const { dom, mounted } = setup(client); mounted.panel.querySelector('[data-action="open-register"]').click();
+  const form = fillRegistration(mounted.panel); form.elements.certificateDisplayConsent.checked = true;
+  await requestCode(mounted.panel); form.elements.registrationCode.value = '345678'; await createAccount(mounted.panel); await tick();
+  assert.equal(client.calls.filter((entry) => entry[0] === 'mfRegisterAccount').length, 1);
+  assert.equal(mounted.panel.querySelector('[data-action="retry-certificate-consents"]').hidden, false);
+  mounted.panel.querySelector('[data-action="retry-certificate-consents"]').click(); await tick();
+  assert.equal(client.calls.filter((entry) => entry[0] === 'mfRegisterAccount').length, 1);
+  assert.equal(attempts, 2); mounted.destroy(); dom.window.close();
 });
 
 test('login, restauração remota, autosave, consentimento separado, logout e troca de conta não contaminam estado', async () => {
