@@ -1090,6 +1090,8 @@
       }
       function updatePaper(certificate) {
         const completionDate = new Date(certificate.issuedAt);
+        const estimatedWorkloadHours = Number(course.estimated_workload_hours);
+        if (!Number.isFinite(estimatedWorkloadHours) || estimatedWorkloadHours <= 0) return false;
         const watermark = el('div', 'certificate-watermark');
         watermark.setAttribute('aria-hidden', 'true');
         const wordmark = el('span', 'watermark-eu', 'EU');
@@ -1116,7 +1118,7 @@
           el('p', 'certificate-note', 'das atividades formativas do curso'),
           el('p', 'certificate-course', course.title),
           el('p', 'certificate-track', `Trilha de formação EU+ Missão · ${course.title}`),
-          el('p', 'certificate-workload', 'Carga horária estimada: 6h50–9h · 7 módulos'),
+          el('p', 'certificate-workload', `Carga horária estimada: ${estimatedWorkloadHours}h · ${course.modules.length} módulos`),
           el('p', 'certificate-date', `Data de conclusão registrada: ${completionDate.toLocaleDateString('pt-BR')}`),
           signature,
           verification,
@@ -1134,11 +1136,16 @@
           }),
         );
         learning.appendChild(preparedInvitation);
+        return true;
       }
       const show = actionButton('Solicitar certificado', 'button button-primary', async () => {
         const name = input.value.trim();
         if (!hasFullName(name)) { certStatus.textContent = 'Informe seu nome completo (nome e sobrenome).'; input.focus(); return; }
         if (!consent.checked) { certStatus.textContent = 'Marque o consentimento explícito antes de solicitar o certificado.'; consent.focus(); return; }
+        if (!Number.isFinite(Number(course.estimated_workload_hours)) || Number(course.estimated_workload_hours) <= 0) {
+          certStatus.textContent = 'A carga horária estimada deste curso não está informada; nenhum certificado foi emitido.';
+          return;
+        }
         const client = certificateClient();
         if (!CERTIFICATE_BACKEND_AVAILABLE || !client) {
           certStatus.textContent = 'O serviço de validação precisa ser ativado para emitir, imprimir ou exportar um certificado. Nenhum registro foi criado.';
@@ -1167,7 +1174,11 @@
           rememberRevocationCredential(certificate);
           refreshPrivateCredentialPanel();
           issuedCertificate = certificate;
-          updatePaper(certificate);
+          if (!updatePaper(certificate)) {
+            clearIssuedDocument();
+            certStatus.textContent = 'A carga horária estimada deste curso não está informada; nenhum certificado foi emitido.';
+            return;
+          }
           paper.classList.remove('hidden');
           learning.classList.remove('hidden');
           preparedInvitation.classList.remove('hidden');

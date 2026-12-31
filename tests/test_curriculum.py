@@ -111,7 +111,7 @@ class MissaoCurriculumTests(unittest.TestCase):
         self.assertIn("não equivale a diploma ou credencial acadêmica oficial", app)
         self.assertIn("assets/bruno-vieira-signature.png", app)
         self.assertIn("https://trilhas.eumaisempresa.com.br/missao/validar-certificado.html", app)
-        self.assertIn("Carga horária estimada: 6h50–9h · 7 módulos", app)
+        self.assertIn("Carga horária estimada: ${estimatedWorkloadHours}h · ${course.modules.length} módulos", app)
         self.assertIn("BOOK_MIN_CHARS = 80", progress)
         self.assertIn("ASSESSMENT_MIN_CHARS = 150", progress)
         self.assertIn("ASSESSMENT_JUSTIFICATION_MIN_CHARS = 80", progress)
@@ -119,6 +119,13 @@ class MissaoCurriculumTests(unittest.TestCase):
         self.assertIn("Todo o conteúdo abre diretamente, sem código de e-mail ou passe temporário.", index)
         self.assertNotIn("Sem cadastro", index)
         self.assertIn("window.addEventListener('hashchange', () =>", app)
+
+    def test_every_published_course_has_sustained_estimated_workload_for_certificate(self):
+        for course in self.manifest:
+            with self.subTest(course=course["course_id"]):
+                workload = course.get("estimated_workload_hours")
+                self.assertIsInstance(workload, (int, float), "lacuna: curso sem carga horária estimada sustentada")
+                self.assertGreater(workload, 0)
 
     def test_public_catalog_precedes_access_and_matches_course_manifest(self):
         index = (ROOT / "index.html").read_text(encoding="utf-8")

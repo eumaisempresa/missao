@@ -5,7 +5,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const APP = fs.readFileSync(path.join(__dirname, '..', 'app.js'), 'utf8');
-const COURSE = { course_id: 'curso-teste', title: 'Curso teste', summary: 'Resumo', objective: 'Objetivo', modules: Array.from({ length: 7 }, (_, i) => ({ number: i + 1, title: `M${i + 1}`, outcome: 'Resultado', lesson: 'Aula', activity: 'Atividade', book_prompt: 'Registro', quiz: { question: 'Q', options: ['A'], answer_index: 0 } })), final_assessment: { title: 'Avaliação', challenge: 'Desafio', deliverable: 'Entrega', rubric: ['Critério 1', 'Critério 2', 'Critério 3'] } };
+const COURSE = { course_id: 'curso-teste', title: 'Curso teste', summary: 'Resumo', objective: 'Objetivo', estimated_workload_hours: 9, modules: Array.from({ length: 7 }, (_, i) => ({ number: i + 1, title: `M${i + 1}`, outcome: 'Resultado', lesson: 'Aula', activity: 'Atividade', book_prompt: 'Registro', quiz: { question: 'Q', options: ['A'], answer_index: 0 } })), final_assessment: { title: 'Avaliação', challenge: 'Desafio', deliverable: 'Entrega', rubric: ['Critério 1', 'Critério 2', 'Critério 3'] } };
 const tick = () => new Promise((resolve) => setImmediate(resolve));
 const ATTEMPT = 'b'.repeat(64);
 const DISPLAY_TOKEN = 'd'.repeat(64);
