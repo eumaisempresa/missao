@@ -52,8 +52,8 @@ class ContributionInvitationTests(unittest.TestCase):
         self.assertIn("assets/bruno-vieira-signature.png", self.app)
         self.assertIn('Bruno Vieira', self.app)
         self.assertIn('Administrador · CRA-ES 28692 · registro em 22/09/2020', self.app)
-        self.assertIn('indisponível até a ativação do serviço de validação', self.app)
-        self.assertIn('Consulta pública: indisponível até a ativação do serviço de validação', self.app)
+        self.assertIn('https://trilhas.eumaisempresa.com.br/missao/validar-certificado.html', self.app)
+        self.assertIn("link('validar certificado', 'https://trilhas.eumaisempresa.com.br/missao/validar-certificado.html'", self.app)
         self.assertIn('trilha de formação', self.app)
         self.assertNotIn('verificationCode()', self.app)
 

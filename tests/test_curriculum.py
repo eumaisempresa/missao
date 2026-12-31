@@ -110,7 +110,7 @@ class MissaoCurriculumTests(unittest.TestCase):
         self.assertIn("Administrador · CRA-ES 28692 · registro em 22/09/2020", app)
         self.assertIn("não equivale a diploma ou credencial acadêmica oficial", app)
         self.assertIn("assets/bruno-vieira-signature.png", app)
-        self.assertIn("indisponível até a ativação do serviço de validação", app)
+        self.assertIn("https://trilhas.eumaisempresa.com.br/missao/validar-certificado.html", app)
         self.assertIn("Carga horária estimada: 6h50–9h · 7 módulos", app)
         self.assertIn("BOOK_MIN_CHARS = 80", progress)
         self.assertIn("ASSESSMENT_MIN_CHARS = 150", progress)

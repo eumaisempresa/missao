@@ -1103,7 +1103,9 @@
         signatureImage.className = 'signature-image';
         signature.append(signatureImage, el('div', 'certificate-signature-line'), el('strong', '', 'Bruno Vieira'), el('span', '', 'Administrador · CRA-ES 28692 · registro em 22/09/2020'));
         const verification = el('div', 'certificate-verification');
-        verification.append(el('div', '', `Código de verificação: ${certificate.verificationCode}`), el('div', '', 'Consulta pública: indisponível até a ativação do serviço de validação'));
+        const publicVerification = el('div');
+        publicVerification.append('Consulta pública: ', link('validar certificado', 'https://trilhas.eumaisempresa.com.br/missao/validar-certificado.html', 'certificate-verification-link'));
+        verification.append(el('div', '', `Código de verificação: ${certificate.verificationCode}`), publicVerification);
         paper.replaceChildren(
           watermark,
           el('p', 'certificate-title', 'Registro de conclusão · trilha de formação'),

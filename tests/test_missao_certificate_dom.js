@@ -222,6 +222,28 @@ test('resposta V23 entrega credencial privada fora do documento e não expõe li
   dom.window.close();
 });
 
+test('certificado renderizado oferece consulta pública clicável sem alterar escopos de consentimento', async () => {
+  const { client, calls } = makeClient();
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  const consent = win.document.querySelector('#certificate-consent-curso-teste');
+  const display = win.document.querySelector('#certificate-public-consent-curso-teste');
+  win.document.querySelector('#certificate-name-curso-teste').value = 'Pessoa Exemplo';
+  consent.checked = true;
+  consent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  await tick();
+  win.document.querySelector('.certificate-wrap button.button-primary').click();
+  await tick(); await tick(); await tick();
+  const verificationLink = win.document.querySelector('.certificate-paper .certificate-verification a');
+  assert.ok(verificationLink);
+  assert.equal(verificationLink.href, 'https://trilhas.eumaisempresa.com.br/missao/validar-certificado.html');
+  assert.equal(verificationLink.textContent, 'validar certificado');
+  assert.equal(display.checked, false, 'o link público não altera o consentimento público opcional');
+  assert.equal(calls.some((call) => call[0] === 'setCertificateDisplayConsent' && call[1] === true), false);
+  assert.match(win.document.querySelector('.certificate-paper').textContent, /Certificado emitido nos termos do art\. 42 da Lei nº 9\.394\/1996 \(LDB\)/);
+  dom.window.close();
+});
+
 test('emissão privada aceita resposta sem token de display com a escolha pública desmarcada', async () => {
   const privateIssue = { issued: true, replayed: false, verificationCode: 'PRIVATE-EU-123', issuedAt: '2099-01-01T00:00:00Z', printedName: 'Pessoa Exemplo' };
   const { client, calls } = makeClient({ issue: privateIssue });
