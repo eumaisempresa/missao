@@ -1064,6 +1064,7 @@
       const learning = el('section', 'certificate-learning print-document hidden');
       learning.setAttribute('aria-label', 'Registro de aprendizagem dos sete módulos');
       let issueConsentForSession = false;
+      let issueRequestPending = false;
       let issuedCertificate = null;
       const print = actionButton('Imprimir ou salvar em PDF', 'button button-secondary', () => {
         if (!issueConsentForSession || !issuedCertificate) {
@@ -1083,6 +1084,9 @@
         preparedInvitation.classList.add('hidden');
         print.classList.add('hidden');
         print.disabled = true;
+      }
+      function updateIssueButton() {
+        show.disabled = issueRequestPending || !hasFullName(input.value) || consent.checked !== true || issueConsentForSession !== true;
       }
       function updatePaper(certificate) {
         const completionDate = new Date(certificate.issuedAt);
@@ -1138,7 +1142,8 @@
           certStatus.textContent = 'O serviço de validação precisa ser ativado para emitir, imprimir ou exportar um certificado. Nenhum registro foi criado.';
           return;
         }
-        show.disabled = true;
+        issueRequestPending = true;
+        updateIssueButton();
         certStatus.textContent = 'Registrando o aceite dos termos e consultando a avaliação final oficial…';
         const issueContext = currentIdentityContext();
         const stillCurrent = () => isCurrentIdentityContext(issueContext);
@@ -1147,6 +1152,7 @@
           if (!stillCurrent()) return;
           if (!isPersistedCertificateConsent(consentResult)) throw new Error('O servidor não confirmou o aceite dos termos.');
           issueConsentForSession = true;
+          updateIssueButton();
           const certification = await client.getCourseCertificationStatus(course.course_id);
           if (!stillCurrent()) return;
           if (!certification || certification.courseId !== course.course_id || !hasOfficialFinalAssessmentProof(certification)) {
@@ -1170,10 +1176,14 @@
           if (!stillCurrent()) return;
           certStatus.textContent = `Não foi possível emitir: ${error && error.message ? error.message : 'o servidor recusou a solicitação'}. Nenhum sucesso local foi registrado.`;
         } finally {
-          if (stillCurrent()) show.disabled = false;
+          if (stillCurrent()) {
+            issueRequestPending = false;
+            updateIssueButton();
+          }
         }
       });
       show.disabled = true;
+      updateIssueButton();
       print.disabled = true;
       consent.addEventListener('change', async () => {
         const client = certificateClient();
@@ -1187,11 +1197,11 @@
           if (!isPersistedCertificateConsent(result, consent.checked)) throw new Error('O servidor não confirmou a preferência dos termos.');
           if (consent.checked) {
             issueConsentForSession = true;
-            show.disabled = false;
+            updateIssueButton();
             certStatus.textContent = 'Aceite dos termos de emissão persistido no servidor; a avaliação final oficial ainda é obrigatória.';
           } else {
             clearIssuedDocument();
-            show.disabled = true;
+            updateIssueButton();
             certStatus.textContent = 'Aceite dos termos revogado no servidor. O documento privado foi removido desta página.';
           }
         } catch (error) {
@@ -1219,7 +1229,8 @@
       });
       input.addEventListener('input', () => {
         clearIssuedDocument();
-        show.disabled = true;
+        consent.checked = false;
+        updateIssueButton();
         certStatus.textContent = 'O nome foi alterado; confirme novamente o consentimento antes de solicitar o certificado.';
       });
       const actions = el('div', 'actions-row no-print');

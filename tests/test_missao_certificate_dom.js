@@ -328,6 +328,30 @@ test('nome de uma só palavra é rejeitado quando o serviço está ativo', async
   dom.window.close();
 });
 
+test('botão de emissão permanece desabilitado sem nome completo ou aceite persistido', async () => {
+  const { client, calls } = makeClient();
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  const input = win.document.querySelector('#certificate-name-curso-teste');
+  const consent = win.document.querySelector('#certificate-consent-curso-teste');
+  const show = win.document.querySelector('.certificate-wrap button.button-primary');
+  assert.equal(show.disabled, true);
+  consent.checked = true;
+  consent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  await tick();
+  assert.equal(show.disabled, true, 'aceite persistido não libera emissão com nome vazio');
+  assert.equal(calls.some((call) => call[0] === 'issueCourseCertificate'), false);
+  input.value = 'Pessoa Exemplo';
+  input.dispatchEvent(new win.Event('input', { bubbles: true }));
+  assert.equal(consent.checked, false, 'alterar o nome exige novo aceite explícito');
+  assert.equal(show.disabled, true);
+  consent.checked = true;
+  consent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  await tick();
+  assert.equal(show.disabled, false, 'nome completo e aceite persistido liberam o pedido');
+  dom.window.close();
+});
+
 test('credencial entregue fica no painel privado, pode revogar sem sessão e não entra no progresso', async () => {
   const { client } = makeClient({ hasSession: false });
   const { dom, win } = await setup({ client });
