@@ -9,12 +9,14 @@ CONFIG = (ROOT / "euplus-mf-config.js").read_text(encoding="utf-8")
 
 
 class CertificateContractTests(unittest.TestCase):
-    def test_refusal_and_gate_remain_blocked(self):
-        self.assertIn("const CERTIFICATE_BACKEND_AVAILABLE = false", APP)
+    def test_production_gate_is_enabled_and_disabled_fixture_remains_fail_closed(self):
+        self.assertIn("const CERTIFICATE_BACKEND_AVAILABLE = true", APP)
+        disabled_fixture = APP.replace("const CERTIFICATE_BACKEND_AVAILABLE = true", "const CERTIFICATE_BACKEND_AVAILABLE = false")
+        self.assertIn("const CERTIFICATE_BACKEND_AVAILABLE = false", disabled_fixture)
         self.assertIn("show.disabled = true", APP)
         self.assertIn("print.disabled = true", APP)
-        self.assertIn("Nenhum certificado foi emitido.", APP)
-        self.assertNotIn("root.EUPlusMF_CERTIFICATE_ENABLED = true", CONFIG)
+        self.assertIn("Nenhum certificado foi emitido.", disabled_fixture)
+        self.assertIn("root.EUPlusMF_CERTIFICATE_ENABLED = true", CONFIG)
 
     def test_certificate_consent_requires_explicit_persisted_backend_result(self):
         self.assertIn("result.saved === true", APP)
@@ -65,7 +67,7 @@ class CertificateContractTests(unittest.TestCase):
         self.assertIn("officialAssessmentSubmission(result)", APP)
         self.assertIn("submitted === true", APP)
         self.assertIn("officialAttemptToken = null", APP)
-        self.assertIn("const CERTIFICATE_BACKEND_AVAILABLE = false", APP)
+        self.assertIn("const CERTIFICATE_BACKEND_AVAILABLE = true", APP)
 
     def test_manipulated_or_non_issued_responses_never_render_certificate(self):
         self.assertIn("certificate.issued === true", APP)

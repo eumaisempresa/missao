@@ -8,7 +8,7 @@
   const saveStatus = document.getElementById('save-status');
   let courses = [];
   // O conteúdo é aberto; cadastro/sincronização são opcionais e dependem de backend comprovado.
-  const CERTIFICATE_BACKEND_AVAILABLE = false;
+  const CERTIFICATE_BACKEND_AVAILABLE = true;
   let accessMode = 'temporary';
   let accountIdentity = null;
   // Invalida operações de conta pendentes após logout ou troca de identidade.
@@ -434,7 +434,7 @@
     const totalText = el('strong', '', `${totalPassed} de ${totalModules} testes de módulo aprovados`);
     const percent = totalModules ? Math.round((totalPassed / totalModules) * 100) : 0;
     overviewTop.append(totalText, el('span', '', `${percent}% da trilha`));
-    summary.append(overviewTop, progressBar(percent, 'Progresso total dos testes de módulo'), el('p', 'progress-label', 'Cada curso inclui uma mini-prova aplicada. A emissão de certificados está bloqueada até que o serviço de validação seja ativado e testado.'));
+    summary.append(overviewTop, progressBar(percent, 'Progresso total dos testes de módulo'), el('p', 'progress-label', 'Cada curso inclui uma mini-prova aplicada. A emissão de certificados depende de cadastro autenticado, consentimento explícito e avaliação final oficial.'));
     page.appendChild(summary);
 
     const content = el('div', 'content-wrap');
@@ -462,7 +462,7 @@
       top.append(el('span', 'course-number', `CURSO ${String(index + 1).padStart(2, '0')} · ${course.modules.length} MÓDULOS`), el('span', 'pill', progress.complete ? 'Concluído' : `${progress.modules}/${progress.total} testes`));
       card.append(top, el('h3', '', course.title), el('p', '', course.summary));
       const mini = el('div', 'progress-mini');
-      const activityStatus = progress.complete ? 'Atividades concluídas. O certificado ainda não está disponível para emissão.' : `${progress.books}/7 atividades do Book · mini-prova ${progress.assessment ? 'concluída' : 'pendente'}`;
+      const activityStatus = progress.complete ? 'Atividades concluídas. Consulte os requisitos para emissão do certificado.' : `${progress.books}/7 atividades do Book · mini-prova ${progress.assessment ? 'concluída' : 'pendente'}`;
       mini.append(progressBar(Math.round(progress.modules / progress.total * 100), `Progresso em ${course.title}`), el('p', 'progress-label', activityStatus));
       card.append(mini, link(progress.complete ? 'Revisar curso' : 'Abrir curso →', courseHref, 'button button-secondary'));
       grid.appendChild(card);
@@ -1029,7 +1029,7 @@
       el('p', '', 'Avaliação final no servidor: nota mínima de 70%.'),
       el('p', '', 'Books, testes de módulo, outras atividades e a mini-prova local são progresso opcional e não condicionam o certificado.'),
     );
-    const status = el('p', 'feedback error', 'O serviço de certificado está indisponível. Solicitar, emitir, imprimir ou salvar o certificado está desabilitado; nenhum registro foi criado.');
+    const status = el('p', 'feedback', 'A emissão exige cadastro autenticado, consentimento explícito persistido e avaliação final oficial aprovada pelo servidor.');
     req.appendChild(status);
     wrap.append(heading, req, privateCredentialPanel());
     {
@@ -1220,7 +1220,7 @@
       input.addEventListener('input', () => {
         clearIssuedDocument();
         show.disabled = true;
-        certStatus.textContent = 'O serviço está indisponível; o nome não será salvo nem usado para emitir certificado.';
+        certStatus.textContent = 'O nome foi alterado; confirme novamente o consentimento antes de solicitar o certificado.';
       });
       const actions = el('div', 'actions-row no-print');
       actions.append(show, print);

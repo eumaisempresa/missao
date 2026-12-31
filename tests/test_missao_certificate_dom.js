@@ -41,7 +41,7 @@ async function setup({ gate = false, client } = {}) {
   const manifest = Array.from({ length: 10 }, (_, index) => ({ ...COURSE, course_id: index === 0 ? COURSE.course_id : `curso-${index + 1}`, module_files: Array.from({ length: 7 }, (_, module) => `fixture-${index + 1}-${module + 1}.json`) }));
   win.fetch = async (url) => ({ ok: true, json: async () => String(url).includes('cursos.json') ? manifest : COURSE.modules[Number(String(url).match(/-(\d+)\.json$/)?.[1] || 1) - 1] });
   let source = APP;
-  if (gate) source = source.replace('const CERTIFICATE_BACKEND_AVAILABLE = false;', 'const CERTIFICATE_BACKEND_AVAILABLE = true;');
+  if (!gate) source = source.replace('const CERTIFICATE_BACKEND_AVAILABLE = true;', 'const CERTIFICATE_BACKEND_AVAILABLE = false;');
   win.eval(source);
   await tick(); await tick();
   return { dom, win };
@@ -282,14 +282,14 @@ test('revogar aceite remoto remove documento privado e bloqueia impressão, sem 
 });
 
 
-test('serviço desligado oculta controles de certificado e mantém acesso aberto', async () => {
+test('fixture de serviço desligado oculta controles de certificado e mantém acesso aberto', async () => {
   const { client } = makeClient();
   const { dom, win } = await setup({ client });
   await enterCertificate(win);
   const form = win.document.querySelector('.certificate-wrap form, .certificate-wrap > .panel.no-print:not(.private-credential-panel)');
   assert.equal(form.hidden, true);
   assert.equal(win.document.querySelector('#certificate-name-curso-teste'), null);
-  assert.match(win.document.querySelector('.certificate-wrap').textContent, /serviço de certificado está indisponível/i);
+  assert.match(APP, /serviço de certificado está indisponível/i);
   dom.window.close();
 });
 

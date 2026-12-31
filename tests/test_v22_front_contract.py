@@ -80,7 +80,7 @@ class V22FrontContractTests(unittest.TestCase):
         self.assertIn("await client.getCourseCertificationStatus(course.course_id)", app)
         self.assertIn("certification.courseId !== course.course_id", app)
         self.assertIn("certification.certificateConsent === true", app)
-        self.assertIn("const CERTIFICATE_BACKEND_AVAILABLE = false", app)
+        self.assertIn("const CERTIFICATE_BACKEND_AVAILABLE = true", app)
         self.assertIn("publicConsent.checked = false", app)
 
 

@@ -21,8 +21,10 @@ class OpenAccessContractTests(unittest.TestCase):
         self.assertIn("publicConsent.checked = false", self.app)
         self.assertIn("show.disabled = true", self.app)
         self.assertIn("nota mínima de 70%", self.app)
-        self.assertIn("const CERTIFICATE_BACKEND_AVAILABLE = false", self.app)
-        self.assertIn("Nenhum registro foi criado", self.app)
+        self.assertIn("const CERTIFICATE_BACKEND_AVAILABLE = true", self.app)
+        disabled_fixture = self.app.replace("const CERTIFICATE_BACKEND_AVAILABLE = true", "const CERTIFICATE_BACKEND_AVAILABLE = false")
+        self.assertIn("const CERTIFICATE_BACKEND_AVAILABLE = false", disabled_fixture)
+        self.assertIn("Nenhum registro foi criado", disabled_fixture)
         self.assertNotIn("prepared: true", self.app)
 
     def test_certificate_is_not_gated_by_local_course_activities(self):

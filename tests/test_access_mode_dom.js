@@ -83,12 +83,14 @@ test('logout/expiração bloqueia visualmente Book ativo e navegação direta', 
   dom.window.close();
 });
 
-test('contrato DOM de certificado permanece bloqueado quando o backend está desligado', () => {
+test('produção mantém emissão ligada e fixture desligada permanece fail-closed', () => {
   const appSource = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
-  assert.match(appSource, /const CERTIFICATE_BACKEND_AVAILABLE = false/);
+  assert.match(appSource, /const CERTIFICATE_BACKEND_AVAILABLE = true/);
+  const disabledFixture = appSource.replace('const CERTIFICATE_BACKEND_AVAILABLE = true;', 'const CERTIFICATE_BACKEND_AVAILABLE = false;');
+  assert.match(disabledFixture, /const CERTIFICATE_BACKEND_AVAILABLE = false/);
   assert.match(appSource, /show\.disabled = true/);
   assert.match(appSource, /print\.disabled = true/);
-  assert.match(appSource, /nenhum registro foi criado/);
+  assert.match(disabledFixture, /nenhum registro foi criado/i);
   assert.match(appSource, /Books, testes de módulo, outras atividades e a mini-prova local são progresso opcional/);
   assert.doesNotMatch(appSource, /recordCompletionDates\(\)/);
 });

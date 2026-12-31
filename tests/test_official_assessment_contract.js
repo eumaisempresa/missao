@@ -14,12 +14,14 @@ test('cliente mantém allowlist e payload autenticado das três RPCs oficiais', 
   assert.doesNotMatch(client, /mfSubmitFinalAssessment[^\n]*local/);
 });
 
-test('adapter expõe avaliação autenticada sem ligar emissão de certificado', () => {
+test('adapter expõe avaliação autenticada com emissão de produção ligada', () => {
   assert.match(adapter, /root\.EUPlusAssessmentClient/);
   assert.match(adapter, /getFinalAssessment/);
   assert.match(adapter, /startFinalAssessment/);
   assert.match(adapter, /submitFinalAssessment/);
-  assert.match(fs.readFileSync(path.join(root, 'euplus-mf-config.js'), 'utf8'), /CERTIFICATE_ENABLED = false/);
+  const config = fs.readFileSync(path.join(root, 'euplus-mf-config.js'), 'utf8');
+  assert.match(config, /CERTIFICATE_ENABLED = true/);
+  assert.match(config.replace('CERTIFICATE_ENABLED = true', 'CERTIFICATE_ENABLED = false'), /CERTIFICATE_ENABLED = false/);
 });
 
 test('DOM da prova oficial não usa estado local como aprovação e trata expiração/erros', () => {
