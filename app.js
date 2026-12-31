@@ -1021,6 +1021,7 @@
       certificateDocument.append(paper, learning);
       if (!CERTIFICATE_BACKEND_AVAILABLE) {
         form.hidden = true;
+        form.replaceChildren();
       }
       wrap.append(form, certificateDocument);
       const savedCertificate = null;
