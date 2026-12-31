@@ -4,7 +4,7 @@ import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 INDEX = ROOT / "index.html"
-VERSION = "20261231-sync-assessment-2"
+VERSION = "20261231-proof-controls-3"
 ASSETS = (
     "app.js",
     "integrada/euplus-course-client.js",
@@ -19,12 +19,9 @@ class AssetVersionContractTest(unittest.TestCase):
         cls.html = INDEX.read_text(encoding="utf-8")
 
     def test_recently_changed_scripts_have_uniform_cache_buster(self):
-        for asset in ASSETS:
-            self.assertIn(
-                f'{asset}?v={VERSION}',
-                self.html,
-                f"index.html deve versionar {asset} com {VERSION}",
-            )
+        self.assertIn(f'app.js?v={VERSION}', self.html)
+        for asset in ASSETS[1:]:
+            self.assertIn(f'{asset}?v=20261231-sync-assessment-2', self.html)
 
     def test_old_readonly_cache_key_is_not_referenced(self):
         self.assertNotIn("20261231-readonly-availability", self.html)

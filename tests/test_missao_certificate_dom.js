@@ -92,6 +92,64 @@ test('start/submit aceitam formato legacy_written V23 e enviam rubricSelections 
   dom.window.close();
 });
 
+test('botão oficial permanece desabilitado até tentativa, campos mínimos e rubrica preenchidos', async () => {
+  const { client, calls } = makeClient();
+  const { dom, win } = await setup({ gate: true, client });
+  const buttons = win.document.querySelectorAll('.official-assessment button');
+  buttons[0].click(); await tick();
+  assert.equal(buttons[2].disabled, true);
+  buttons[1].click(); await tick();
+  assert.equal(buttons[2].disabled, true);
+  fillAssessment(win);
+  win.document.querySelector(`#assessment-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
+  win.document.querySelector(`#assessment-justification-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
+  win.document.querySelectorAll('.official-assessment input[data-official-rubric]').forEach((input) => { input.checked = true; input.dispatchEvent(new win.Event('change', { bubbles: true })); });
+  assert.equal(buttons[2].disabled, false, 'campos locais válidos e tentativa iniciada liberam o envio');
+  win.document.querySelector(`#assessment-curso-teste`).value = 'curto';
+  win.document.querySelector(`#assessment-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
+  assert.equal(buttons[2].disabled, true, 'reduzir a entrega desabilita novamente');
+  assert.equal(calls.some((call) => call[0] === 'submitFinalAssessment'), false);
+  dom.window.close();
+});
+
+test('autoavaliação local não permite concluir vazia e revalida ao editar', async () => {
+  const { client } = makeClient();
+  const { dom, win } = await setup({ client });
+  const finish = win.document.querySelector('.assessment-card > button.button-primary');
+  assert.equal(finish.disabled, true);
+  fillAssessment(win);
+  win.document.querySelector(`#assessment-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
+  win.document.querySelector(`#assessment-justification-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
+  win.document.querySelectorAll('.assessment-card > .rubric input').forEach((input) => input.dispatchEvent(new win.Event('change', { bubbles: true })));
+  assert.equal(finish.disabled, false);
+  win.document.querySelector(`#assessment-justification-curso-teste`).value = '';
+  win.document.querySelector(`#assessment-justification-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
+  assert.equal(finish.disabled, true);
+  dom.window.close();
+});
+
+test('rubrica oficial criteria_scaled envia notas 0–10 e aceita reprovação confirmada', async () => {
+  const { client, calls } = makeClient({
+    content: { available: true, mode: 'legacy_written', challenge: 'Desafio oficial', deliverable: 'Entrega oficial', rubric: ['C1', 'C2', 'C3'], minTextChars: 150, minJustificationChars: 80, rubricScoring: { mode: 'criteria_scaled', criterionCount: 3, minScore: 0, maxScorePerCriterion: 10, step: 1 } },
+    submit: { submitted: true, replayed: false, score: 0, passed: false, feedback: 'Não aprovada.' }
+  });
+  const { dom, win } = await setup({ gate: true, client });
+  fillAssessment(win);
+  const buttons = win.document.querySelectorAll('.official-assessment button');
+  buttons[0].click(); await tick();
+  buttons[1].click(); await tick();
+  const scores = win.document.querySelectorAll('.official-assessment select[data-official-rubric]');
+  [0, 10, 5].forEach((value, index) => { scores[index].value = String(value); scores[index].dispatchEvent(new win.Event('change', { bubbles: true })); });
+  win.document.querySelector(`#assessment-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
+  win.document.querySelector(`#assessment-justification-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
+  assert.equal(buttons[2].disabled, false);
+  buttons[2].click(); await tick();
+  const submission = calls.find((call) => call[0] === 'submitFinalAssessment');
+  assert.deepEqual(Array.from(submission[3].rubricScores), [0, 10, 5]);
+  assert.match(win.document.querySelector('.official-assessment [role="status"]').textContent, /Não aprovada/);
+  dom.window.close();
+});
+
 test('score oficial acima de 100 não é apresentado como aprovação', async () => {
   const { client, calls } = makeClient({ submit: { submitted: true, replayed: false, score: 101, passed: true } });
   const { dom, win } = await setup({ gate: true, client });
@@ -99,6 +157,7 @@ test('score oficial acima de 100 não é apresentado como aprovação', async ()
   const buttons = win.document.querySelectorAll('.official-assessment button');
   buttons[0].click(); await tick();
   buttons[1].click(); await tick();
+  win.document.querySelectorAll('.official-assessment input[data-official-rubric]').forEach((input) => { input.checked = true; input.dispatchEvent(new win.Event('change', { bubbles: true })); });
   buttons[2].click(); await tick();
   assert.equal(calls.some((call) => call[0] === 'submitFinalAssessment'), true);
   assert.doesNotMatch(win.document.querySelector('.official-assessment [role="status"]').textContent, /aprovada pelo servidor/i);

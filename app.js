@@ -172,7 +172,7 @@
     return Boolean(result && typeof result === 'object' && !Array.isArray(result)
       && result.submitted === true
       && typeof result.passed === 'boolean'
-      && typeof result.score === 'number' && Number.isFinite(result.score) && result.score >= 70 && result.score <= 100);
+      && typeof result.score === 'number' && Number.isFinite(result.score) && result.score >= 0 && result.score <= 100);
   }
 
   function minimumRubricSelections(count) {
@@ -695,6 +695,7 @@
     status.setAttribute('role', 'status');
     let finish;
     let officialAttemptToken = null;
+    let updateFinishState = () => {};
     const updateDraft = (field, value) => {
       const assessment = ensureObject(state, 'assessments');
       assessment[course.course_id] = { ...assessment[course.course_id], [field]: value, completed: false };
@@ -750,6 +751,7 @@
         officialAttemptToken = started.attemptToken.trim();
         startOfficial.hidden = true;
         submitOfficial.hidden = false;
+        updateOfficialSubmitState();
         officialStatus.textContent = 'Tentativa oficial iniciada. Ela expira em 15 minutos; preencha os campos e submeta uma única vez.';
       } catch (error) {
         officialAttemptToken = null;
@@ -762,24 +764,49 @@
       const justification = panel.querySelector(`#assessment-justification-${course.course_id}`).value.trim();
       const rubricSelections = Array.from(officialContent.querySelectorAll('input[data-official-rubric]')).map((input) => input.checked);
       if (!officialAttemptToken || !client) { officialStatus.textContent = 'Inicie uma tentativa oficial confirmada pelo servidor antes de submeter.'; return; }
-      if (!EUPlusProgress.hasMinimumText(text, Number(officialContentData.minTextChars) || MIN_ASSESSMENT_CHARS) || !EUPlusProgress.hasMinimumText(justification, Number(officialContentData.minJustificationChars) || EUPlusProgress.ASSESSMENT_JUSTIFICATION_MIN_CHARS) || rubricSelections.length !== 3) {
+      const officialRubric = officialContent.querySelectorAll('[data-official-rubric]');
+      const numericScoring = officialContentData.rubricScoring && officialContentData.rubricScoring.mode === 'criteria_scaled';
+      const rubricReady = numericScoring
+        ? Array.from(officialRubric).every((input) => input.value !== '')
+        : rubricSelections.length === officialContentData.rubric.length;
+      if (!EUPlusProgress.hasMinimumText(text, Number(officialContentData.minTextChars) || MIN_ASSESSMENT_CHARS) || !EUPlusProgress.hasMinimumText(justification, Number(officialContentData.minJustificationChars) || EUPlusProgress.ASSESSMENT_JUSTIFICATION_MIN_CHARS) || !rubricReady) {
         officialStatus.textContent = 'A submissão oficial exige entrega e justificativa nos mínimos oficiais e exatamente os critérios retornados pelo servidor.'; return;
       }
       submitOfficial.disabled = true;
       officialStatus.textContent = 'Submetendo a tentativa oficial ao servidor…';
       try {
-        const result = await client.submitFinalAssessment(course.course_id, officialAttemptToken, { text, justification, rubricSelections });
+        const fields = numericScoring
+          ? { text, justification, rubricScores: Array.from(officialRubric).map((input) => Number(input.value)) }
+          : { text, justification, rubricSelections };
+        const result = await client.submitFinalAssessment(course.course_id, officialAttemptToken, fields);
         if (!officialAssessmentSubmission(result)) throw new Error('O servidor não confirmou submitted=true com uma pontuação oficial válida.');
         officialAttemptToken = null;
         submitOfficial.disabled = true;
         officialStatus.textContent = `Avaliação oficial submetida pelo servidor: nota ${Number(result.score)}. ${result.passed ? 'Aprovada.' : 'Não aprovada.'}`;
       } catch (error) {
         officialStatus.textContent = `A avaliação oficial não foi submetida: ${error && error.message ? error.message : 'resposta inválida do servidor'}`;
-        submitOfficial.disabled = false;
+        updateOfficialSubmitState();
       }
     });
     submitOfficial.hidden = true;
     let officialContentData = null;
+    const updateOfficialSubmitState = () => {
+      const client = assessmentClient();
+      const textInput = panel.querySelector(`#assessment-${course.course_id}`);
+      const justificationInput = panel.querySelector(`#assessment-justification-${course.course_id}`);
+      const rubricInputs = Array.from(officialContent.querySelectorAll('[data-official-rubric]'));
+      const numericScoring = officialContentData && officialContentData.rubricScoring && officialContentData.rubricScoring.mode === 'criteria_scaled';
+      const rubricReady = numericScoring
+        ? rubricInputs.length === (officialContentData?.rubric?.length || 0) && rubricInputs.every((input) => input.value !== '')
+        : rubricInputs.length === (officialContentData?.rubric?.length || 0);
+      const sessionValid = Boolean(client && (typeof client.hasSession !== 'function' || client.hasSession() === true));
+      submitOfficial.disabled = !officialAttemptToken || !sessionValid || !textInput || !justificationInput
+        || !EUPlusProgress.hasMinimumText(textInput.value, Number(officialContentData?.minTextChars) || MIN_ASSESSMENT_CHARS)
+        || !EUPlusProgress.hasMinimumText(justificationInput.value, Number(officialContentData?.minJustificationChars) || EUPlusProgress.ASSESSMENT_JUSTIFICATION_MIN_CHARS)
+        || !rubricReady;
+    };
+    panel.querySelector(`#assessment-${course.course_id}`).addEventListener('input', updateOfficialSubmitState);
+    panel.querySelector(`#assessment-justification-${course.course_id}`).addEventListener('input', updateOfficialSubmitState);
     const loadOfficial = actionButton('Carregar conteúdo oficial', 'button button-secondary', async () => {
       const client = assessmentClient();
       if (!client || (typeof client.hasSession === 'function' && !client.hasSession())) { officialStatus.textContent = 'Faça login ou cadastro para carregar a prova oficial.'; return; }
@@ -790,14 +817,35 @@
         officialContentData = result;
         officialContent.replaceChildren(el('p', 'field-help', result.challenge || course.final_assessment.challenge), el('p', 'field-help', `Entregável oficial: ${result.deliverable || course.final_assessment.deliverable}`));
         const list = el('div', 'rubric');
-        result.rubric.forEach((criterion, index) => { const label = el('label', ''); const input = document.createElement('input'); input.type = 'checkbox'; input.dataset.officialRubric = String(index); label.append(input, el('span', '', typeof criterion === 'string' ? criterion : JSON.stringify(criterion))); list.appendChild(label); });
+        const numericScoring = result.rubricScoring && result.rubricScoring.mode === 'criteria_scaled';
+        result.rubric.forEach((criterion, index) => {
+          const label = el('label', '');
+          label.appendChild(el('span', '', typeof criterion === 'string' ? criterion : JSON.stringify(criterion)));
+          if (numericScoring) {
+            const input = document.createElement('select');
+            input.dataset.officialRubric = String(index);
+            const blank = el('option', '', 'Selecione uma nota'); blank.value = ''; input.appendChild(blank);
+            const min = Number.isSafeInteger(result.rubricScoring.minScore) ? result.rubricScoring.minScore : 0;
+            const max = Number.isSafeInteger(result.rubricScoring.maxScorePerCriterion) ? result.rubricScoring.maxScorePerCriterion : 10;
+            const step = Number.isSafeInteger(result.rubricScoring.step) && result.rubricScoring.step > 0 ? result.rubricScoring.step : 1;
+            for (let score = min; score <= max; score += step) { const option = el('option', '', `${score} / ${max}`); option.value = String(score); input.appendChild(option); }
+            input.addEventListener('change', updateOfficialSubmitState);
+            label.appendChild(input);
+          } else {
+            const input = document.createElement('input'); input.type = 'checkbox'; input.dataset.officialRubric = String(index); input.addEventListener('change', updateOfficialSubmitState); label.prepend(input);
+          }
+          list.appendChild(label);
+        });
         officialContent.appendChild(list);
         startOfficial.disabled = false;
+        updateOfficialSubmitState();
         officialStatus.textContent = 'Conteúdo oficial carregado. A pontuação será calculada somente pelo servidor.';
         loadOfficial.hidden = true;
       } catch (error) { officialStatus.textContent = `Não foi possível carregar a prova oficial: ${error && error.message ? error.message : 'resposta inválida do servidor'}`; loadOfficial.disabled = false; }
     });
     startOfficial.disabled = true;
+    submitOfficial.disabled = true;
+    officialContent.addEventListener('input', updateOfficialSubmitState);
     official.append(officialStatus, officialContent, loadOfficial, startOfficial, submitOfficial);
     panel.appendChild(official);
     const assessmentComplete = courseProgress(course).assessment;
@@ -817,6 +865,19 @@
       status.textContent = 'Mini-prova concluída e salva como progresso local. Ela não é, por si só, requisito de emissão: o certificado depende de cadastro, termos explícitos e avaliação final no servidor com nota mínima de 70%.';
       renderAssessment(course);
     });
+    updateFinishState = () => {
+      const textInput = panel.querySelector(`#assessment-${course.course_id}`);
+      const justificationInput = panel.querySelector(`#assessment-justification-${course.course_id}`);
+      const checks = Array.from(rubric.querySelectorAll('input[type="checkbox"]'));
+      finish.disabled = !textInput || !justificationInput
+        || !EUPlusProgress.hasMinimumText(textInput.value, MIN_ASSESSMENT_CHARS)
+        || !EUPlusProgress.hasMinimumText(justificationInput.value, EUPlusProgress.ASSESSMENT_JUSTIFICATION_MIN_CHARS)
+        || checks.filter((input) => input.checked).length < minimumRubricSelections(checks.length);
+    };
+    panel.querySelector(`#assessment-${course.course_id}`).addEventListener('input', updateFinishState);
+    panel.querySelector(`#assessment-justification-${course.course_id}`).addEventListener('input', updateFinishState);
+    rubric.addEventListener('change', updateFinishState);
+    updateFinishState();
     panel.append(status, finish);
     const certificate = link('Ver requisitos do certificado →', `#certificado/${course.course_id}`, 'button button-secondary');
     const actionsRow = el('div', 'actions-row no-print');
