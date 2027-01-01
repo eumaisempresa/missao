@@ -26,7 +26,7 @@
     requestRegistrationCode: 'mfRequestRegistrationCode', registerAccount: 'mfRegisterAccount',
     requestEmailCode: 'mfRequestEmailCode', confirmEmailCode: 'mfConfirmEmailCode', issueCourseCertificate: 'mfIssueCourseCertificate'
   });
-  const SYNC_ACTIONS = new Set(['mfSetConsentPreferences', 'mfGetLearningState', 'mfSaveLearningState', 'mfSaveCourseProgress', 'mfGetCourseProgress', 'mfSaveLeadershipProfile']);
+  const SYNC_ACTIONS = new Set(['mfGetLearningState', 'mfSaveLearningState', 'mfSaveCourseProgress', 'mfGetCourseProgress', 'mfSaveLeadershipProfile']);
 
   function object(value) { return value && typeof value === 'object' && !Array.isArray(value) ? value : {}; }
   function cleanString(value, max) { return typeof value === 'string' ? value.trim().slice(0, max) : ''; }
@@ -327,19 +327,14 @@
     }
     function setOptIn(value) {
       optIn = value === true && accountState && accountState.saveProgressConsent === true;
-      if (!optIn) {
-        if (accountState) accountState = Object.assign({}, accountState, { saveProgressConsent: false });
-        sessionGeneration += 1;
-        transport.cancelPending(new Error('Sincronização desativada.'));
-        // Recusar progresso não encerra a sessão autenticada.
-      }
       return optIn;
     }
     function setSessionToken(token, state) {
       sessionGeneration += 1;
       transport.cancelPending(new Error('Identidade alterada.'));
       sessionToken = cleanString(token, 240);
-      if (state && typeof state === 'object') accountState = state;
+      accountState = state && typeof state === 'object' ? state : null;
+      optIn = Boolean(accountState && accountState.saveProgressConsent === true);
       return sessionToken;
     }
     function clearSession() {
@@ -347,11 +342,15 @@
       transport.cancelPending(new Error('Sessão encerrada.'));
       sessionToken = '';
       accountState = null;
+      optIn = false;
     }
     function rememberAccount(result, generation) {
       if (generation !== sessionGeneration) return result;
       sessionToken = cleanString(result && result.sessionToken, 240) || sessionToken;
-      if (result && result.state && typeof result.state === 'object') { accountState = result.state; if (accountState.saveProgressConsent === true) optIn = true; }
+      if (result && result.state && typeof result.state === 'object') {
+        accountState = result.state;
+        optIn = accountState.saveProgressConsent === true;
+      }
       return result;
     }
     function requestRegistrationCode(email) {
@@ -387,9 +386,11 @@
       if (newsConsent !== true && newsConsent !== false) return Promise.reject(new Error('Escolha explicitamente se deseja receber novidades.'));
       const generation = sessionGeneration;
       return transport.request('mfSetConsentPreferences', { sessionToken, saveProgressConsent, newsConsent }).then((result) => {
-        if (generation !== sessionGeneration) return result;
-        accountState = Object.assign({}, accountState || {}, { saveProgressConsent: result.saveProgressConsent, newsConsent: result.newsConsent });
-        optIn = result.saved === true && result.saveProgressConsent === true;
+        if (generation !== sessionGeneration) { const error = new Error('A sessão mudou durante o salvamento; a resposta obsoleta foi ignorada.'); error.code = 'STALE_SESSION'; error.stale = true; throw error; }
+        if (result && result.saved === true && result.saveProgressConsent === saveProgressConsent && result.newsConsent === newsConsent) {
+          accountState = Object.assign({}, accountState || {}, { saveProgressConsent, newsConsent });
+          optIn = saveProgressConsent;
+        }
         return result;
       });
     }
@@ -475,7 +476,7 @@
       if (!sessionToken) return Promise.reject(new Error('Sessão autenticada necessária para apagar os dados multifrente.'));
       if (confirmation !== DELETE_CONFIRMATION) return Promise.reject(new Error('Digite a confirmação exata: APAGAR MULTIFRENTE.'));
       return call('mfDeleteMultiFrontData', { sessionToken, confirmation: DELETE_CONFIRMATION }).then((result) => {
-        setOptIn(false);
+        clearSession();
         return result;
       });
     }

@@ -26,7 +26,7 @@ function makeClient(overrides = {}) {
   return { client, calls };
 }
 
-async function setup({ gate = false, client } = {}) {
+async function setup({ gate = true, client } = {}) {
   const dom = new JSDOM('<!doctype html><div id="app"></div><div id="save-status"></div><button id="export-backup"></button><button id="clear-data"></button>', { url: 'https://example.test/#prova/curso-teste', runScripts: 'outside-only' });
   const win = dom.window;
   win.HTMLElement.prototype.scrollIntoView = () => {};
@@ -38,6 +38,7 @@ async function setup({ gate = false, client } = {}) {
     isValidOptionOrder: () => false, shuffleOptionOrder: () => [0],
   };
   win.EUPlusCertificateClient = client;
+  win.EUPlusFinalAvailabilityClient = { getFinalAvailabilityReadOnly: async () => ({ available: gate }) };
   const manifest = Array.from({ length: 10 }, (_, index) => ({ ...COURSE, course_id: index === 0 ? COURSE.course_id : `curso-${index + 1}`, module_files: Array.from({ length: 7 }, (_, module) => `fixture-${index + 1}-${module + 1}.json`) }));
   win.fetch = async (url) => ({ ok: true, json: async () => String(url).includes('cursos.json') ? manifest : COURSE.modules[Number(String(url).match(/-(\d+)\.json$/)?.[1] || 1) - 1] });
   let source = APP;
@@ -51,6 +52,13 @@ function fillAssessment(win) {
   win.document.querySelector(`#assessment-curso-teste`).value = 'x'.repeat(160);
   win.document.querySelector(`#assessment-justification-curso-teste`).value = 'y'.repeat(90);
   win.document.querySelectorAll('.rubric input').forEach((input) => { input.checked = true; });
+}
+
+function fillOfficial(win) {
+  win.document.querySelector('#official-assessment-curso-teste').value = 'x'.repeat(160);
+  win.document.querySelector('#official-assessment-justification-curso-teste').value = 'y'.repeat(90);
+  win.document.querySelector('#official-assessment-curso-teste').dispatchEvent(new win.Event('input', { bubbles: true }));
+  win.document.querySelector('#official-assessment-justification-curso-teste').dispatchEvent(new win.Event('input', { bubbles: true }));
 }
 
 async function enterCertificate(win) {
@@ -73,10 +81,10 @@ test('avaliação oficial exige sessão e conteúdo do servidor, sem usar autoav
 test('start/submit aceitam formato legacy_written V23 e enviam rubricSelections booleano', async () => {
   const { client, calls } = makeClient();
   const { dom, win } = await setup({ gate: true, client });
-  fillAssessment(win);
   const buttons = win.document.querySelectorAll('.official-assessment button');
   buttons[0].click(); await tick();
   assert.equal(calls[0][0], 'getFinalAssessment');
+  fillOfficial(win);
   win.document.querySelectorAll('.official-assessment input[data-official-rubric]').forEach((input) => { input.checked = true; });
   buttons[1].click(); await tick();
   assert.equal(calls[1][0], 'startFinalAssessment');
@@ -100,13 +108,11 @@ test('botão oficial permanece desabilitado até tentativa, campos mínimos e ru
   assert.equal(buttons[2].disabled, true);
   buttons[1].click(); await tick();
   assert.equal(buttons[2].disabled, true);
-  fillAssessment(win);
-  win.document.querySelector(`#assessment-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
-  win.document.querySelector(`#assessment-justification-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
+  fillOfficial(win);
   win.document.querySelectorAll('.official-assessment input[data-official-rubric]').forEach((input) => { input.checked = true; input.dispatchEvent(new win.Event('change', { bubbles: true })); });
-  assert.equal(buttons[2].disabled, false, 'campos locais válidos e tentativa iniciada liberam o envio');
-  win.document.querySelector(`#assessment-curso-teste`).value = 'curto';
-  win.document.querySelector(`#assessment-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
+  assert.equal(buttons[2].disabled, false, 'campos oficiais válidos e tentativa iniciada liberam o envio');
+  win.document.querySelector(`#official-assessment-curso-teste`).value = 'curto';
+  win.document.querySelector(`#official-assessment-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
   assert.equal(buttons[2].disabled, true, 'reduzir a entrega desabilita novamente');
   assert.equal(calls.some((call) => call[0] === 'submitFinalAssessment'), false);
   dom.window.close();
@@ -134,14 +140,12 @@ test('rubrica oficial criteria_scaled envia notas 0–10 e aceita reprovação c
     submit: { submitted: true, replayed: false, score: 0, passed: false, feedback: 'Não aprovada.' }
   });
   const { dom, win } = await setup({ gate: true, client });
-  fillAssessment(win);
   const buttons = win.document.querySelectorAll('.official-assessment button');
   buttons[0].click(); await tick();
+  fillOfficial(win);
   buttons[1].click(); await tick();
   const scores = win.document.querySelectorAll('.official-assessment select[data-official-rubric]');
   [0, 10, 5].forEach((value, index) => { scores[index].value = String(value); scores[index].dispatchEvent(new win.Event('change', { bubbles: true })); });
-  win.document.querySelector(`#assessment-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
-  win.document.querySelector(`#assessment-justification-curso-teste`).dispatchEvent(new win.Event('input', { bubbles: true }));
   assert.equal(buttons[2].disabled, false);
   buttons[2].click(); await tick();
   const submission = calls.find((call) => call[0] === 'submitFinalAssessment');
@@ -153,9 +157,9 @@ test('rubrica oficial criteria_scaled envia notas 0–10 e aceita reprovação c
 test('score oficial acima de 100 não é apresentado como aprovação', async () => {
   const { client, calls } = makeClient({ submit: { submitted: true, replayed: false, score: 101, passed: true } });
   const { dom, win } = await setup({ gate: true, client });
-  fillAssessment(win);
   const buttons = win.document.querySelectorAll('.official-assessment button');
   buttons[0].click(); await tick();
+  fillOfficial(win);
   buttons[1].click(); await tick();
   win.document.querySelectorAll('.official-assessment input[data-official-rubric]').forEach((input) => { input.checked = true; input.dispatchEvent(new win.Event('change', { bubbles: true })); });
   buttons[2].click(); await tick();
@@ -306,7 +310,7 @@ test('revogar aceite remoto remove documento privado e bloqueia impressão, sem 
 
 test('fixture de serviço desligado oculta controles de certificado e mantém acesso aberto', async () => {
   const { client } = makeClient();
-  const { dom, win } = await setup({ client });
+  const { dom, win } = await setup({ gate: false, client });
   await enterCertificate(win);
   const form = win.document.querySelector('.certificate-wrap form, .certificate-wrap > .panel.no-print:not(.private-credential-panel)');
   assert.equal(form.hidden, true);
@@ -370,7 +374,7 @@ test('botão de emissão permanece desabilitado sem nome completo ou aceite pers
   consent.checked = true;
   consent.dispatchEvent(new win.Event('change', { bubbles: true }));
   await tick();
-  assert.equal(show.disabled, false, 'nome completo e aceite persistido liberam o pedido');
+  assert.equal(show.disabled, false, 'consentimento persistido renova a elegibilidade oficial remota e libera o pedido');
   dom.window.close();
 });
 
@@ -425,5 +429,220 @@ test('resposta tardia de emissão não atravessa logout/troca de identidade', as
   win.document.querySelector('.private-credential-panel button').click();
   await tick();
   assert.deepEqual(revoked, [DISPLAY_TOKEN], 'credencial guardada continua utilizável manualmente após a troca');
+  dom.window.close();
+});
+
+
+test('gate remoto de disponibilidade bloqueia conteúdo e início quando indisponível', async () => {
+  const { client, calls } = makeClient();
+  const { dom, win } = await setup({ gate: false, client });
+  const official = win.document.querySelector('.official-assessment');
+  const buttons = official.querySelectorAll('button');
+  assert.equal(buttons[0].disabled, true);
+  assert.equal(buttons[1].disabled, true);
+  buttons[0].click();
+  await tick();
+  assert.equal(calls.length, 0);
+  assert.match(win.document.body.textContent, /não está disponível/i);
+  dom.window.close();
+});
+
+test('troca do e-mail invalida a solicitação OTP anterior e exige novo pedido', async () => {
+  const calls = [];
+  const client = {
+    isEnabled: true,
+    requestRegistrationCode: async (email) => { calls.push(['request', email]); return { sent: true }; },
+    registerAccount: async (...args) => { calls.push(['register', ...args]); return { accountId: args[0], state: { email: args[0] } }; }
+  };
+  const dom = new JSDOM('<!doctype html><div id="root"></div>', { url: 'https://example.test/' });
+  const ui = require('../integrada/euplus-sync-ui.js');
+  const mounted = ui.mount({ root: dom.window.document.querySelector('#root'), client, frontId: 'missao', eventTarget: dom.window });
+  const panel = mounted.panel;
+  panel.querySelector('[data-action="open-register"]').click();
+  const form = panel.querySelector('[data-register]');
+  for (const [name, value] of [['firstName', 'Ana'], ['currentRole', 'Analista'], ['desiredRole', 'Gestora'], ['email', 'a@example.com']]) form.elements[name].value = value;
+  form.querySelector('[data-action="request-registration-code"]').click();
+  await tick();
+  assert.equal(form.querySelector('[data-action="create-account"]').disabled, false);
+  form.elements.email.value = 'b@example.com';
+  form.elements.email.dispatchEvent(new dom.window.Event('input', { bubbles: true }));
+  assert.equal(form.querySelector('[data-action="create-account"]').disabled, true);
+  form.elements.registrationCode.value = '123456';
+  form.querySelector('[data-action="create-account"]').click();
+  await tick();
+  assert.equal(calls.filter((call) => call[0] === 'register').length, 0);
+  assert.match(panel.querySelector('[data-status]').textContent, /e-mail corrente|novo código/i);
+  assert.deepEqual(calls, [['request', 'a@example.com']]);
+  mounted.destroy(); dom.window.close();
+});
+
+test('consentimento de emissão expõe o link central de termos e privacidade', async () => {
+  const { client } = makeClient();
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  const link = win.document.querySelector('#certificate-consent-curso-teste ~ span a');
+  assert.ok(link);
+  assert.equal(link.href, 'https://ails.eumaisempresa.com.br/privacidade/');
+  dom.window.close();
+});
+
+
+test('conta nova com certificateConsent falso renova elegibilidade após consentimento e habilita somente com confirmação remota', async () => {
+  let consentPersisted = false;
+  const { client, calls } = makeClient();
+  client.setCertificateConsent = async (value) => {
+    calls.push(['setCertificateConsent', value]);
+    consentPersisted = value === true;
+    return { saved: true, certificateConsent: value, certificateIssueConsent: value };
+  };
+  client.getCourseCertificationStatus = async (courseId) => {
+    calls.push(['getCourseCertificationStatus', courseId]);
+    return { courseId, eligible: consentPersisted, certificateConsent: consentPersisted,
+      finalAssessment: { submitted: true, complete: true, passed: true, score: 85 } };
+  };
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  const input = win.document.querySelector('#certificate-name-curso-teste');
+  const consent = win.document.querySelector('#certificate-consent-curso-teste');
+  const show = win.document.querySelector('.certificate-wrap button.button-primary');
+  input.value = 'Pessoa Exemplo';
+  assert.equal(show.disabled, true, 'estado inicial sem consentimento remoto deve permanecer bloqueado');
+  consent.checked = true;
+  consent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  await tick(); await tick();
+  assert.equal(calls.filter((call) => call[0] === 'getCourseCertificationStatus').length >= 2, true);
+  assert.equal(show.disabled, false, 'o novo status oficial confirmado após o consentimento deve liberar');
+  show.click();
+  await tick(); await tick();
+  assert.equal(calls.some((call) => call[0] === 'issueCourseCertificate'), true);
+  dom.window.close();
+});
+
+test('consentimento local não habilita emissão quando RPC de elegibilidade não confirma', async () => {
+  const { client, calls } = makeClient({ status: { courseId: 'curso-teste', eligible: false, certificateConsent: true,
+    finalAssessment: { submitted: true, complete: true, passed: true, score: 90 } } });
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  win.document.querySelector('#certificate-name-curso-teste').value = 'Pessoa Exemplo';
+  const consent = win.document.querySelector('#certificate-consent-curso-teste');
+  consent.checked = true; consent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  await tick(); await tick();
+  assert.equal(win.document.querySelector('.certificate-wrap button.button-primary').disabled, true);
+  assert.equal(calls.some((call) => call[0] === 'issueCourseCertificate'), false);
+  dom.window.close();
+});
+
+test('gravação de aceite bloqueia consentimento público e emissão até a resposta do servidor', async () => {
+  let resolveConsent;
+  const pendingConsent = new Promise((resolve) => { resolveConsent = resolve; });
+  const { client, calls } = makeClient();
+  client.setCertificateConsent = async (value) => { calls.push(['setCertificateConsent', value]); return pendingConsent; };
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  const issueConsent = win.document.querySelector('#certificate-consent-curso-teste');
+  const displayConsent = win.document.querySelector('#certificate-public-consent-curso-teste');
+  const show = win.document.querySelector('.certificate-wrap button.button-primary');
+  win.document.querySelector('#certificate-name-curso-teste').value = 'Pessoa Exemplo';
+
+  issueConsent.checked = true;
+  issueConsent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  assert.equal(issueConsent.disabled, true);
+  assert.equal(displayConsent.disabled, true);
+  assert.equal(show.disabled, true);
+  displayConsent.checked = true;
+  displayConsent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  show.click();
+  assert.deepEqual(calls.filter((call) => ['setCertificateConsent', 'setCertificateDisplayConsent', 'issueCourseCertificate'].includes(call[0])), [['setCertificateConsent', true]]);
+  assert.equal(displayConsent.checked, false, 'uma alteração tentada durante a trava não vira consentimento local');
+
+  resolveConsent({ saved: true, certificateConsent: true, certificateIssueConsent: true });
+  await tick(); await tick();
+  assert.equal(issueConsent.checked, true);
+  assert.equal(issueConsent.disabled, false);
+  assert.equal(displayConsent.disabled, false);
+  assert.equal(show.disabled, false, 'a elegibilidade só libera depois da confirmação remota do aceite');
+  displayConsent.checked = true;
+  displayConsent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  await tick();
+  assert.equal(calls.filter((call) => call[0] === 'setCertificateDisplayConsent').length, 1);
+  dom.window.close();
+});
+
+test('emissão em andamento bloqueia revogação concorrente de emissão e exibição pública', async () => {
+  let resolveIssue;
+  const pendingIssue = new Promise((resolve) => { resolveIssue = resolve; });
+  const { client, calls } = makeClient();
+  client.issueCourseCertificate = async (...args) => { calls.push(['issueCourseCertificate', ...args]); return pendingIssue; };
+  const { dom, win } = await setup({ gate: true, client });
+  await enterCertificate(win);
+  const issueConsent = win.document.querySelector('#certificate-consent-curso-teste');
+  const displayConsent = win.document.querySelector('#certificate-public-consent-curso-teste');
+  const show = win.document.querySelector('.certificate-wrap button.button-primary');
+  win.document.querySelector('#certificate-name-curso-teste').value = 'Pessoa Exemplo';
+  issueConsent.checked = true;
+  issueConsent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  await tick(); await tick();
+  displayConsent.checked = true;
+  displayConsent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  await tick();
+
+  show.click();
+  await tick(); await tick();
+  assert.equal(calls.some((call) => call[0] === 'issueCourseCertificate'), true);
+  assert.equal(issueConsent.disabled, true);
+  assert.equal(displayConsent.disabled, true);
+  assert.equal(show.disabled, true);
+  issueConsent.checked = false;
+  issueConsent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  displayConsent.checked = false;
+  displayConsent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  assert.equal(issueConsent.checked, true, 'revogação em disputa não contradiz o aceite em processamento');
+  assert.equal(displayConsent.checked, true, 'revogação pública em disputa não altera a autorização confirmada');
+  assert.equal(calls.some((call) => call[0] === 'setCertificateConsent' && call[1] === false), false);
+  assert.equal(calls.some((call) => call[0] === 'setCertificateDisplayConsent' && call[1] === false), false);
+
+  resolveIssue(ISSUE);
+  await tick(); await tick();
+  assert.equal(issueConsent.disabled, false);
+  assert.equal(displayConsent.disabled, false);
+  assert.match(win.document.querySelector('.certificate-paper').textContent, /TESTE-EU-123/);
+  dom.window.close();
+});
+
+test('resposta pendente de elegibilidade é ignorada após logout e troca de conta', async () => {
+  let resolveA;
+  const pendingA = new Promise((resolve) => { resolveA = resolve; });
+  const { client, calls } = makeClient();
+  let statusCalls = 0;
+  const currentStatus = { courseId: 'curso-teste', eligible: true, certificateConsent: true, finalAssessment: { submitted: true, complete: true, passed: true, score: 85 } };
+  client.getCourseCertificationStatus = async (courseId) => {
+    calls.push(['getCourseCertificationStatus', courseId]);
+    statusCalls += 1;
+    return statusCalls === 1 ? pendingA : { ...currentStatus };
+  };
+  const { dom, win } = await setup({ gate: true, client });
+  win.dispatchEvent(new win.CustomEvent('euplus:access-mode-changed', {
+    detail: { mode: 'account', identityKey: 'conta-a', frontId: 'missao' }
+  }));
+  await tick();
+  await enterCertificate(win);
+  assert.ok(statusCalls >= 1, 'a consulta A deve permanecer pendente');
+
+  win.dispatchEvent(new win.CustomEvent('euplus:access-mode-changed', {
+    detail: { mode: 'temporary', frontId: 'missao' }
+  }));
+  win.dispatchEvent(new win.CustomEvent('euplus:access-mode-changed', {
+    detail: { mode: 'account', identityKey: 'conta-b', frontId: 'missao' }
+  }));
+  await tick(); await tick();
+  const statusBefore = win.document.querySelector('.certificate-wrap [role="status"]').textContent;
+  const showBefore = win.document.querySelector('.certificate-wrap button.button-primary').disabled;
+  const consentBefore = win.document.querySelector('#certificate-consent-curso-teste').checked;
+
+  resolveA(currentStatus);
+  await tick(); await tick();
+  assert.equal(win.document.querySelector('.certificate-wrap [role="status"]').textContent, statusBefore);
+  assert.equal(win.document.querySelector('.certificate-wrap button.button-primary').disabled, showBefore);
+  assert.equal(win.document.querySelector('#certificate-consent-curso-teste').checked, consentBefore);
   dom.window.close();
 });

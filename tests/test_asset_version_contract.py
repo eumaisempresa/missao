@@ -4,7 +4,7 @@ import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 INDEX = ROOT / "index.html"
-VERSION = "20261231-public-validation-link-1"
+VERSION = "20270101-p0-official-consent-1"
 ASSETS = (
     "app.js",
     "integrada/euplus-course-client.js",
@@ -30,7 +30,7 @@ class AssetVersionContractTest(unittest.TestCase):
         self.assertNotIn("20261231-readonly-availability", self.html)
 
     def test_progress_script_remains_unversioned_only_because_it_was_not_changed(self):
-        self.assertIn('<script src="progress.js" defer></script>', self.html)
+        self.assertIn(f'<script src="progress.js?v={VERSION}" defer></script>', self.html)
 
 
 if __name__ == "__main__":

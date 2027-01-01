@@ -25,6 +25,7 @@ async function setup() {
   win.EUPlusMF_STAGING_ENABLED = true;
   win.EUPlusMF_CERTIFICATE_ENABLED = false;
   win.EUPlusMF_SITE_ORIGIN = 'https://trilhas.eumaisempresa.com.br';
+  win.EUPlusFinalAvailabilityClient = { getFinalAvailabilityReadOnly: async () => ({ available: true }) };
   win.EUPlusMF_BRIDGE_URL = 'https://script.google.com/macros/s/test/exec';
   win.EUPlusMF_BRIDGE_ORIGIN = 'https://script.google.com';
   const calls = [];
@@ -56,14 +57,14 @@ async function setup() {
 }
 
 function fillOfficial(win) {
-  win.document.querySelector('#assessment-curso-01').value = 'x'.repeat(160);
-  win.document.querySelector('#assessment-justification-curso-01').value = 'y'.repeat(90);
+  win.document.querySelector('#official-assessment-curso-01').value = 'x'.repeat(160);
+  win.document.querySelector('#official-assessment-justification-curso-01').value = 'y'.repeat(90);
   win.document.querySelectorAll('.official-assessment input[data-official-rubric]').forEach((input) => {
     input.checked = true;
     input.dispatchEvent(new win.Event('change', { bubbles: true }));
   });
-  win.document.querySelector('#assessment-curso-01').dispatchEvent(new win.Event('input', { bubbles: true }));
-  win.document.querySelector('#assessment-justification-curso-01').dispatchEvent(new win.Event('input', { bubbles: true }));
+  win.document.querySelector('#official-assessment-curso-01').dispatchEvent(new win.Event('input', { bubbles: true }));
+  win.document.querySelector('#official-assessment-justification-curso-01').dispatchEvent(new win.Event('input', { bubbles: true }));
 }
 
 test('adapter real mantém certificado desligado e executa get/start/submit autenticados no DOM', async () => {

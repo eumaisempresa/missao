@@ -51,7 +51,9 @@ class V22FrontContractTests(unittest.TestCase):
         self.assertNotIn("accessToken", block)
         self.assertNotIn("frontId", block)
         self.assertIn("mfSetConsentPreferences", CLIENT)
-        self.assertIn("client.setConsentPreferences(accountState.saveProgressConsent, consent)", UI)
+        self.assertIn("var saveConsent = accountState.saveProgressConsent", UI)
+        self.assertIn("client.setConsentPreferences(saveConsent, consent)", UI)
+        self.assertIn("result.saveProgressConsent !== saveConsent || result.newsConsent !== consent", UI)
 
     def test_learning_state_payload_has_no_extra_consent_and_enforces_size(self):
         start = CLIENT.index("function getLearningState(")
@@ -76,7 +78,8 @@ class V22FrontContractTests(unittest.TestCase):
         app = (ROOT / "app.js").read_text(encoding="utf-8")
         self.assertIn("Li os termos de emissão e autorizo explicitamente", app)
         self.assertIn("await client.setCertificateConsent(true)", app)
-        self.assertIn("await client.setCertificateDisplayConsent(publicConsent.checked)", app)
+        self.assertIn("const requested = publicConsent.checked", app)
+        self.assertIn("await client.setCertificateDisplayConsent(requested)", app)
         self.assertIn("await client.getCourseCertificationStatus(course.course_id)", app)
         self.assertIn("certification.courseId !== course.course_id", app)
         self.assertIn("certification.certificateConsent === true", app)

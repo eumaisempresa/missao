@@ -35,12 +35,12 @@ test('progresso local completo reúne atividades, sem definir elegibilidade do c
   assert.deepEqual(result, { modules: 7, books: 7, total: 7, assessment: true, complete: true });
 });
 
-test('resposta do Book abaixo do mínimo impede conclusão sem apagar o texto', () => {
+test('resposta do Book abaixo do mínimo não impede conclusão nem apaga o texto', () => {
   const state = fullState();
   state.books['curso-01']['4'] = 'x'.repeat(BOOK_MIN_CHARS - 1);
   const result = courseProgress(course, state);
   assert.equal(result.books, 6);
-  assert.equal(result.complete, false);
+  assert.equal(result.complete, true);
   assert.equal(state.books['curso-01']['4'].length, BOOK_MIN_CHARS - 1);
 });
 

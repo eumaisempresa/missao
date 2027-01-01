@@ -26,12 +26,14 @@ class CertificateContractTests(unittest.TestCase):
         self.assertIn("await client.setCertificateConsent(true)", APP)
 
     def test_public_display_consent_is_separate_and_persistence_failure_is_rejected(self):
-        self.assertIn("await client.setCertificateDisplayConsent(publicConsent.checked)", APP)
+        self.assertIn("const requested = publicConsent.checked", APP)
+        self.assertIn("await client.setCertificateDisplayConsent(requested)", APP)
         self.assertIn("publicConsent.checked = false", APP)
         self.assertIn("result.certificateDisplayConsent === consent", APP)
         self.assertIn("Array.isArray(result.revocationTokens)", APP)
         self.assertNotIn("result.revocationTokens.length === 0", APP)
-        self.assertIn("publicConsent.checked = !publicConsent.checked", APP)
+        self.assertIn("publicConsent.checked = confirmedDisplayConsent", APP)
+        self.assertIn("const locked = issueRequestPending || consentWritePending", APP)
         self.assertNotIn("setCertificateDisplayConsent(true);\n          await client.setCertificateConsent", APP)
 
     def test_eligibility_uses_exact_v23_final_assessment_and_course_status(self):

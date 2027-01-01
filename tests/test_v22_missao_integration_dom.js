@@ -180,3 +180,98 @@ test('cadastro separa etapas, não afirma envio, mostra erro e ignora duplo cliq
   assert.equal(request.disabled, false); assert.equal(create.disabled, true);
   mounted.destroy(); dom.window.close();
 });
+
+test('alteração autenticada de salvamento emite saveConsent após confirmação e preserva sessão', async () => {
+  const client = strictClient({ loginSaveProgressConsent: false });
+  const { dom, mounted } = setup(client);
+  const events = [];
+  dom.window.addEventListener('euplus:access-mode-changed', (event) => events.push(event.detail));
+  mounted.panel.querySelector('[data-action="open-login"]').click();
+  const form = mounted.panel.querySelector('[data-login]'); form.elements.email.value = 'aluno@example.com';
+  await submit(form, dom); form.elements.code.value = '111222'; await submit(form, dom);
+  const checkbox = mounted.panel.querySelector('[data-save-progress]');
+  checkbox.checked = true; mounted.panel.querySelector('[data-action="save-progress"]').click(); await tick();
+  assert.equal(client.calls.at(-1)[0], 'mfSetConsentPreferences');
+  assert.equal(events.at(-1).saveConsent, true);
+  checkbox.checked = false; mounted.panel.querySelector('[data-action="save-progress"]').click(); await tick();
+  assert.equal(events.at(-1).saveConsent, false);
+  assert.equal(client.getSessionToken(), 'session-aluno@example.com');
+  mounted.destroy(); dom.window.close();
+});
+
+test('falha ao alterar salvamento desfaz checkbox e não emite saveConsent', async () => {
+  const client = strictClient({ loginSaveProgressConsent: false });
+  client.setConsentPreferences = () => Promise.reject(new Error('indisponível'));
+  const { dom, mounted } = setup(client);
+  const events = [];
+  dom.window.addEventListener('euplus:access-mode-changed', (event) => events.push(event.detail));
+  mounted.panel.querySelector('[data-action="open-login"]').click();
+  const form = mounted.panel.querySelector('[data-login]'); form.elements.email.value = 'aluno@example.com';
+  await submit(form, dom); form.elements.code.value = '111222'; await submit(form, dom);
+  const checkbox = mounted.panel.querySelector('[data-save-progress]');
+  checkbox.checked = true; mounted.panel.querySelector('[data-action="save-progress"]').click(); await tick();
+  assert.equal(checkbox.checked, false);
+  assert.deepEqual(events.map((event) => event.saveConsent), [false]);
+  mounted.destroy(); dom.window.close();
+});
+
+test('OTP pendente permanece associado ao mesmo e-mail do perfil até criar cadastro', async () => {
+  const client = strictClient(); const { dom, mounted } = setup(client);
+  mounted.panel.querySelector('[data-action="open-register"]').click();
+  const form = fillRegistration(mounted.panel, { email: 'same@example.com' });
+  await requestCode(mounted.panel);
+  form.elements.firstName.value = 'Beatriz';
+  form.elements.registrationCode.value = '456789';
+  await createAccount(mounted.panel);
+  const registration = client.calls.find((entry) => entry[0] === 'mfRegisterAccount')[1];
+  assert.equal(registration.email, 'same@example.com');
+  assert.equal(client.calls.find((entry) => entry[0] === 'mfRequestRegistrationCode')[1].email, 'same@example.com');
+  mounted.destroy(); dom.window.close();
+});
+
+
+test('login com saveProgressConsent false emite estado inicial saveConsent:false e indica andamento local', async () => {
+  const client = strictClient({ loginSaveProgressConsent: false });
+  const { dom, mounted } = setup(client);
+  const events = [];
+  dom.window.addEventListener('euplus:access-mode-changed', (event) => events.push(event.detail));
+  mounted.panel.querySelector('[data-action="open-login"]').click();
+  const form = mounted.panel.querySelector('[data-login]'); form.elements.email.value = 'local@example.com';
+  await submit(form, dom); form.elements.code.value = '123456'; await submit(form, dom);
+  assert.equal(events.at(-1).saveConsent, false);
+  assert.match(mounted.panel.querySelector('[data-account-label]').textContent, /somente neste navegador|não autorizado/i);
+  mounted.destroy(); dom.window.close();
+});
+
+test('callback de login atrasado após logout ou troca de conta não ativa identidade antiga', async () => {
+  let resolveFirst;
+  const first = new Promise((resolve) => { resolveFirst = resolve; });
+  const client = strictClient();
+  client.confirmEmailCode = (email, code) => {
+    client.calls.push(['mfConfirmEmailCode', { email, code }]);
+    return email === 'old@example.com' ? first : Promise.resolve({ signedIn: true, sessionToken: 'session-' + email, state: { email, emailVerified: true, saveProgressConsent: false, newsConsent: false } });
+  };
+  const { dom, mounted } = setup(client);
+  const form = mounted.panel.querySelector('[data-login]');
+  mounted.panel.querySelector('[data-action="open-login"]').click();
+  form.elements.email.value = 'old@example.com'; await submit(form, dom); form.elements.code.value = '111111'; await submit(form, dom);
+  mounted.panel.querySelector('[data-action="logout"]').click();
+  mounted.panel.querySelector('[data-action="open-login"]').click();
+  const current = mounted.panel.querySelector('[data-login]'); current.elements.email.value = 'new@example.com'; await submit(current, dom); current.elements.code.value = '222222'; await submit(current, dom);
+  resolveFirst({ signedIn: true, sessionToken: 'session-old@example.com', state: { email: 'old@example.com', emailVerified: true, saveProgressConsent: true, newsConsent: false } });
+  await tick(); await tick();
+  assert.equal(mounted.panel.querySelector('[data-account-label]').textContent.includes('somente neste navegador'), true);
+  assert.equal(client.calls.some((entry) => entry[0] === 'mfConfirmEmailCode' && entry[1].email === 'new@example.com'), true);
+  mounted.destroy(); dom.window.close();
+});
+
+test('login exige novo OTP quando o endereço exato é alterado', async () => {
+  const client = strictClient(); const { dom, mounted } = setup(client);
+  mounted.panel.querySelector('[data-action="open-login"]').click();
+  const form = mounted.panel.querySelector('[data-login]'); form.elements.email.value = 'a@example.com';
+  await submit(form, dom); form.elements.email.value = 'b@example.com'; form.elements.email.dispatchEvent(new dom.window.Event('input', { bubbles: true }));
+  form.elements.code.value = '123456'; await submit(form, dom);
+  assert.equal(client.calls.some((entry) => entry[0] === 'mfConfirmEmailCode'), false);
+  assert.match(mounted.panel.querySelector('[data-status]').textContent, /novo código|e-mail corrente/i);
+  mounted.destroy(); dom.window.close();
+});

@@ -72,7 +72,7 @@
       books: completedBooks,
       total: modules.length,
       assessment,
-      complete: modules.length > 0 && passedModules === modules.length && completedBooks === modules.length && assessment,
+      complete: modules.length > 0 && passedModules === modules.length && assessment,
     };
   }
 
