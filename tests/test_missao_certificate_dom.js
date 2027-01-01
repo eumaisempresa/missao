@@ -26,7 +26,7 @@ function makeClient(overrides = {}) {
   return { client, calls };
 }
 
-async function setup({ gate = true, client } = {}) {
+async function setup({ gate = true, client, availability } = {}) {
   const dom = new JSDOM('<!doctype html><div id="app"></div><div id="save-status"></div><button id="export-backup"></button><button id="clear-data"></button>', { url: 'https://example.test/#prova/curso-teste', runScripts: 'outside-only' });
   const win = dom.window;
   win.HTMLElement.prototype.scrollIntoView = () => {};
@@ -38,7 +38,10 @@ async function setup({ gate = true, client } = {}) {
     isValidOptionOrder: () => false, shuffleOptionOrder: () => [0],
   };
   win.EUPlusCertificateClient = client;
-  win.EUPlusFinalAvailabilityClient = { getFinalAvailabilityReadOnly: async () => ({ available: gate }) };
+  win.EUPlusFinalAvailabilityClient = { getFinalAvailabilityReadOnly: async () => {
+    if (availability instanceof Error) throw availability;
+    return availability || { available: gate };
+  } };
   const manifest = Array.from({ length: 10 }, (_, index) => ({ ...COURSE, course_id: index === 0 ? COURSE.course_id : `curso-${index + 1}`, module_files: Array.from({ length: 7 }, (_, module) => `fixture-${index + 1}-${module + 1}.json`) }));
   win.fetch = async (url) => ({ ok: true, json: async () => String(url).includes('cursos.json') ? manifest : COURSE.modules[Number(String(url).match(/-(\d+)\.json$/)?.[1] || 1) - 1] });
   let source = APP;
@@ -447,6 +450,19 @@ test('gate remoto de disponibilidade bloqueia conteúdo e início quando indispo
   dom.window.close();
 });
 
+test('falha transiente de disponibilidade mantém carregar conteúdo desabilitado e não chama backend oficial', async () => {
+  const { client, calls } = makeClient();
+  const { dom, win } = await setup({ client, availability: Error('backend temporariamente indisponível') });
+  const official = win.document.querySelector('.official-assessment');
+  const buttons = official.querySelectorAll('button');
+  assert.equal(buttons[0].disabled, true);
+  assert.equal(buttons[1].disabled, true);
+  assert.match(win.document.querySelector('.page-heading [role="status"]').textContent, /Não foi possível confirmar a disponibilidade/i);
+  buttons[0].click();
+  await tick();
+  assert.equal(calls.length, 0);
+  dom.window.close();
+});
 test('troca do e-mail invalida a solicitação OTP anterior e exige novo pedido', async () => {
   const calls = [];
   const client = {

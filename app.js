@@ -987,6 +987,7 @@
         loadOfficial.hidden = true;
       } catch (error) { officialStatus.textContent = `Não foi possível carregar a prova oficial: ${error && error.message ? error.message : 'resposta inválida do servidor'}`; loadOfficial.disabled = false; }
     });
+    loadOfficial.disabled = true;
     startOfficial.disabled = true;
     submitOfficial.disabled = true;
     officialContent.addEventListener('input', updateOfficialSubmitState);
