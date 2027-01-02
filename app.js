@@ -14,6 +14,7 @@
   // Invalida operações de conta pendentes após logout ou troca de identidade.
   let identityEpoch = 0;
   let renderGeneration = 0;
+  let pendingRouteFocusHash = location.hash && location.hash !== '#trilha' ? location.hash : null;
   let state = emptyState();
   // Credenciais de revogação são entregues somente em memória. Nunca entram no
   // progresso, exportação, URL, telemetria ou mensagens de diagnóstico.
@@ -405,11 +406,21 @@
         accessRoot.scrollIntoView({ block: 'start', behavior: 'instant' });
         accessRoot.setAttribute('tabindex', '-1');
         accessRoot.focus({ preventScroll: true });
+        pendingRouteFocusHash = null;
         return;
       }
-    } else if (location.hash && location.hash !== '#trilha') app.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      if (!content.classList.contains('loading-panel')) {
+        app.focus({ preventScroll: true });
+        pendingRouteFocusHash = null;
+      }
+      return;
+    }
+    if (location.hash && location.hash !== '#trilha') app.scrollIntoView({ block: 'start', behavior: 'smooth' });
     else window.scrollTo({ top: 0, behavior: 'smooth' });
-    app.focus({ preventScroll: true });
+    if (pendingRouteFocusHash === location.hash && !content.classList.contains('loading-panel')) {
+      app.focus({ preventScroll: true });
+      pendingRouteFocusHash = null;
+    }
   }
 
   function renderHome() {
@@ -1535,6 +1546,7 @@
   });
   window.addEventListener('hashchange', () => {
     if (saveStatus.textContent.includes('Teste aprovado')) saveStatus.textContent = accessMode === 'account' ? 'Seu andamento está associado à sua conta.' : `Conteúdo aberto. ${TEMPORARY_PROGRESS_WARNING}`;
+    pendingRouteFocusHash = location.hash;
     render();
   });
   let curriculumLoading = false;

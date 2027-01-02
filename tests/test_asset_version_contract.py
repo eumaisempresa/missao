@@ -4,7 +4,7 @@ import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 INDEX = ROOT / "index.html"
-APP_VERSION = "20270101-p0-official-consent-2"
+APP_VERSION = "20270101-mobile-focus-1"
 SHARED_VERSION = "20270101-p0-official-consent-1"
 ASSETS = (
     "app.js",
